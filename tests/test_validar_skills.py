@@ -355,6 +355,7 @@ def _gerada(gabarito: str = "B", **extra: Any) -> dict[str, Any]:
     }
     item: dict[str, Any] = {
         "conteudo": "Atividades do estabelecimento",
+        "banca": "Cesgranrio",
         "nivel_alvo": 1,
         "enunciado": "A criação de animais para produção de carne ou leite é atividade:",
         "alternativas": alternativas,
@@ -390,6 +391,7 @@ def test_geracao_nao_e_lista():
     "campo",
     [
         "conteudo",
+        "banca",
         "nivel_alvo",
         "enunciado",
         "alternativas",
@@ -404,6 +406,10 @@ def test_geracao_campo_ausente(campo: str):
     item = _gerada()
     del item[campo]
     assert not validar_geracao([item]).ok
+
+
+def test_geracao_banca_vazia():
+    assert _contem(validar_geracao([_gerada(banca="  ")]).erros, "banca")
 
 
 def test_geracao_trecho_vazio():
