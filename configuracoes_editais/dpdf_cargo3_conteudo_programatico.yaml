@@ -1,0 +1,86 @@
+cargo: "Cargo 3: Informática - Banco de Dados"
+fonte_edital: "EDITAL Nº 1 - DPDF, DE 26 DE OUTUBRO DE 2026"
+
+# Texto copiado do Anexo I do edital, sem resumo. Cada matéria é um bloco único porque
+# o edital numera os tópicos dentro de um parágrafo corrido.
+
+materias:
+  "Língua Portuguesa":
+    peso: 5
+    conteudos:
+      - "1 Compreensão e interpretação de textos de gêneros variados. 2 Reconhecimento de tipos e gêneros textuais. 3 Domínio da ortografia oficial. 4 Domínio dos mecanismos de coesão textual. 4.1 Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual. 4.2 Emprego de tempos e modos verbais. 5 Domínio da estrutura morfossintática do período. 5.1 Emprego das classes de palavras. 5.2 Relações de coordenação entre orações e entre termos da oração. 5.3 Relações de subordinação entre orações e entre termos da oração. 5.4 Emprego dos sinais de pontuação. 5.5 Concordância verbal e nominal. 5.6 Regência verbal e nominal. 5.7 Emprego do sinal indicativo de crase. 5.8 Colocação dos pronomes átonos. 6 Reescrita de frases e parágrafos do texto. 6.1 Significação das palavras. 6.2 Substituição de palavras ou de trechos de texto. 6.3 Reorganização da estrutura de orações e de períodos do texto. 6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade."
+
+  "Lei Orgânica do Distrito Federal e Lei Complementar Distrital nº 828/2010":
+    peso: 4
+    conteudos:
+      - "1 Lei Orgânica do Distrito Federal. 1.1 Organização do Distrito Federal (LODF). 1.2 Organização dos poderes. 1.3 Administração pública. 1.4 Das funções essenciais à justiça: arts. 114 a 116 da LODF (Da Defensoria Pública). 2 Lei Complementar Distrital nº 828/2010 e suas alterações. 2.1 Princípios institucionais e funções da Defensoria Pública do Distrito Federal. 2.2 Estrutura orgânica. 2.3 Assistência jurídica integral e gratuita: destinatários, direitos dos assistidos e hipóteses de atuação."
+
+  "Regime Jurídico dos Servidores Públicos do Distrito Federal":
+    peso: 3
+    conteudos:
+      - "1 Lei Complementar nº 840/2011 (Regime Jurídico dos Servidores Públicos Civis do Distrito Federal, das Autarquias e das Fundações Públicas Distritais). 1.1 Carreiras, regime e jornada de trabalho. 1.2 Direitos. 1.3 Deveres. 1.4 Regime disciplinar."
+
+  "Conhecimentos Acerca do Distrito Federal e da Política para Mulheres":
+    peso: 2
+    conteudos:
+      - "1 Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE) (Lei Complementar Federal nº 94/1998 e Decreto Federal nº 7.469/2011). 2 Plano Distrital de Política para Mulheres. 3 Lei Distrital nº 7.462/2024: políticas de proteção à mulher e de igualdade de gênero no âmbito da administração pública direta, autárquica e fundacional do Distrito Federal."
+
+  "Lei Maria da Penha":
+    peso: 3
+    conteudos:
+      - "1 Lei Federal nº 11.340/2006 – Lei Maria da Penha. 1.1 Disposições preliminares; conceito e formas de violência doméstica e familiar contra a mulher. 1.2 Assistência à mulher em situação de violência doméstica e familiar. 1.3 Atendimento pela autoridade policial. 1.4 Medidas protetivas de urgência. 1.5 Atuação do Ministério Público e da Defensoria Pública; assistência judiciária. 1.6 Equipe de atendimento multidisciplinar. 1.7 Disposições finais."
+
+  "Noções de Informática":
+    peso: 2
+    conteudos:
+      - "1 Sistemas operacionais e ambiente de trabalho. 2 Edição de textos, planilhas e apresentações. 3 Navegadores e correio eletrônico. 4 Organização e gerenciamento de arquivos. 5 Noções de segurança da informação: cópias de segurança, códigos maliciosos e phishing. 6 Noções de processo administrativo eletrônico e de assinatura eletrônica. 7 Noções básicas da Lei Federal nº 13.709/2018."
+
+  "Noções de Primeiros Socorros":
+    peso: 2
+    conteudos:
+      - "1 Princípios básicos e procedimentos iniciais em situações de emergência. 2 Avaliação e segurança da vítima. 3 Suporte básico de vida. 4 Atendimento em casos de desmaios, engasgos, hemorragias, ferimentos, queimaduras, fraturas, convulsões, intoxicações e acidentes. 5 Acionamento dos serviços de emergência."
+
+  "Fundamentos e Linguagens de Bancos de Dados":
+    peso: 5
+    conteudos:
+      - "1 Fundamentos de bancos de dados. 1.1 Conceitos, características e arquitetura de bancos de dados. 1.2 Modelos de dados: conceitual, lógico e físico. 1.3 Modelo entidade- relacionamento. 1.4 Modelo relacional. 1.5 Normalização e desnormalização. 1.6 Integridade referencial e restrições de integridade. 2 Linguagem SQL. 2.1 Linguagem de definição de dados (DDL). 2.2 Linguagem de manipulação de dados (DML). 2.3 Linguagem de controle de dados (DCL). 2.4 Linguagem de controle de transações (TCL). 2.5 Consultas, junções, subconsultas, funções, procedimentos armazenados, gatilhos e visões. 3 Transações e controle de concorrência. 3.1 Propriedades ACID. 3.2 Níveis de isolamento. 3.3 Bloqueios e controle de concorrência. 3.4 Deadlocks: identificação, prevenção e tratamento. 3.5 Recuperação de transações."
+
+  "Administração e Segurança de Bancos de Dados":
+    peso: 6
+    conteudos:
+      - "1 Sistemas gerenciadores de bancos de dados (SGBDs). 1.1 Arquitetura e componentes. 1.2 Instalação, configuração, administração, monitoramento e manutenção de SGBDs. 1.3 Gerenciamento de instâncias, bancos de dados, arquivos de dados e arquivos de log. 1.4 Gerenciamento de memória, processamento, armazenamento e entrada e saída (I/O). 1.5 Atualizações, patches, releases, upgrades e downgrades. 2 Estruturas de armazenamento e acesso aos dados. 2.1 Arquivos de dados e de log. 2.2 Índices: conceitos, tipos, criação, manutenção e utilização. 2.3 Particionamento de dados. 2.4 Gerenciamento de espaço e capacidade. 3 Administração e segurança de bancos de dados. 3.1 Autenticação e autorização. 3.2 Usuários, grupos, perfis, papéis e privilégios. 3.3 Princípio do menor privilégio. 3.4 Criptografia de dados em repouso e em trânsito. 3.5 Auditoria e rastreabilidade de acessos e operações. 3.6 Proteção e mascaramento de dados."
+
+  "Disponibilidade, Recuperação e Desempenho de Bancos de Dados":
+    peso: 6
+    conteudos:
+      - "1 Backup, restore e recuperação de bancos de dados. 1.1 Conceitos, tipos e estratégias de backup. 1.2 Backup completo, diferencial e incremental. 1.3 Recuperação e restauração de bancos de dados. 1.4 Testes e validação de restauração. 1.5 Objetivo de ponto de recuperação (RPO) e objetivo de tempo de recuperação (RTO). 1.6 Planejamento de continuidade e recuperação de desastres. 2 Alta disponibilidade, escalabilidade e replicação. 2.1 Arquiteturas de alta disponibilidade. 2.2 Clustering, redundância e balanceamento de carga. 2.3 Failover e failback. 2.4 Replicação de dados: conceitos, modelos e estratégias. 2.5 Escalabilidade vertical e horizontal. 3 Monitoramento, diagnóstico e desempenho de bancos de dados. 3.1 Monitoramento de memória, processador, discos, entrada e saída (I/O), conexões, sessões, bloqueios e volume de dados. 3.2 Monitoramento e análise de consultas. 3.3 Planos de execução. 3.4 Estatísticas e índices. 3.5 Identificação de gargalos. 3.6 Otimização de consultas e ajuste de desempenho (tuning). 3.7 Monitoramento de aplicações e análise da interação entre aplicações e bancos de dados."
+
+  "Migração, Automação e Suporte de Bancos de Dados":
+    peso: 6
+    conteudos:
+      - "1 Migração e movimentação de dados. 1.1 Planejamento e execução de migrações de bancos de dados. 1.2 Importação e exportação de dados. 1.3 Migração entre versões, plataformas e ambientes. 1.4 Replicação, cópia e atualização de bases entre ambientes de produção, homologação e desenvolvimento. 1.5 Validação, consistência e integridade dos dados em processos de migração. 2 Automação e administração de rotinas. 2.1 Automação de tarefas administrativas. 2.2 Agendamento e execução de jobs. 2.3 Monitoramento e tratamento de falhas de rotinas automatizadas. 3 Documentação e suporte de bancos de dados. 3.1 Documentação de arquitetura, configuração, procedimentos, rotinas e controles. 3.2 Registro de mudanças e procedimentos operacionais. 3.3 Diagnóstico de problemas e suporte técnico a usuários e desenvolvedores."
+
+  "Bancos de Dados em Nuvem e Sistemas de Suporte à Decisão":
+    peso: 6
+    conteudos:
+      - "1 Bancos de dados em ambientes de computação em nuvem. 1.1 Conceitos e características. 1.2 Serviços gerenciados de bancos de dados. 1.3 Alta disponibilidade, escalabilidade, segurança, backup e recuperação em ambientes de nuvem. 2 Sistemas de suporte à decisão. 2.1 Arquitetura e aplicações de Data Warehouse. 2.2 Processos ETL e ELT. 2.3 OLAP. 2.4 Modelagem dimensional. 2.5 Técnicas de modelagem e otimização de bases de dados multidimensionais."
+
+  "Bancos de Dados NoSQL":
+    peso: 5
+    conteudos:
+      - "1 Bancos de dados NoSQL. 1.1 Conceitos, características e modelos. 1.2 Bancos de dados orientados a documentos, chave-valor, colunares e orientados a grafos. 1.3 Aplicabilidade e diferenças em relação aos bancos de dados relacionais."
+
+  "Arquitetura de Software":
+    peso: 6
+    conteudos:
+      - "1 Arquitetura cliente-servidor e arquitetura em camadas. 2 Arquitetura de aplicações para ambiente web: servidor de aplicações, servidor web, balanceador de carga e proxy reverso. 3 Arquiteturas de integração. 3.1 Arquitetura orientada a serviços (SOA). 3.2 Web services. 3.3 REST e APIs RESTful. 4 Arquitetura de microsserviços. 4.1 Conceitos, características e padrões de comunicação. 4.2 Persistência de dados em arquiteturas de microsserviços. 5 Integração entre aplicações e bancos de dados. 5.1 Pools de conexões. 5.2 Persistência e acesso a dados. 5.3 Mapeamento objeto-relacional (ORM). 5.4 Transações em aplicações. 6 Monitoramento e ajuste de desempenho (tuning) de aplicações. 6.1 Identificação e análise de gargalos de desempenho. 6.2 Interação entre desempenho de aplicações, infraestrutura e bancos de dados. 7 Desenvolvimento seguro de software. 7.1 Princípios de segurança aplicados ao acesso a bancos de dados. 7.2 Prevenção de vulnerabilidades relacionadas ao acesso e à manipulação de dados. 8 Computação em nuvem. 8.1 Conceitos, características e modelos de serviço: IaaS, PaaS e SaaS. 8.2 Arquiteturas de aplicações e bancos de dados em nuvem. 8.3 Contêineres e conceitos de orquestração de contêineres."
+
+  "Gestão e Governança de Tecnologia da Informação":
+    peso: 5
+    conteudos:
+      - "1 Planejamento e gestão estratégicos de TI. 1.1 Plano Estratégico de Tecnologia da Informação (PETI), Plano Diretor de Tecnologia da Informação (PDTI) e indicadores de desempenho de TI. 2 Gerenciamento de projetos. 2.1 PMBOK 7ª edição: princípios, domínios de desempenho e conceitos fundamentais. 3 Gerenciamento de serviços de TI. 3.1 ITIL 4: conceitos, princípios orientadores e sistema de valor de serviço. 3.2 Gerenciamento de incidentes. 3.3 Gerenciamento de problemas. 3.4 Gerenciamento de mudanças. 3.5 Gerenciamento de configuração. 3.6 Gerenciamento de disponibilidade. 3.7 Gerenciamento de capacidade e desempenho. 3.8 Gerenciamento de continuidade de serviços de TI. 4 Governança de TI. 4.1 COBIT 2019: conceitos, princípios, componentes, objetivos de governança e de gestão. 5 Segurança da informação e proteção de dados. 5.1 Confidencialidade, integridade, disponibilidade, autenticidade e rastreabilidade. 5.2 Gestão de acessos e privilégios. 5.3 Gestão de riscos e continuidade de negócios. 6 Lei Federal nº 12.527/2011 (Lei de Acesso à Informação). 7 Lei Distrital nº 4.990/2012 (Lei de Acesso à Informação no Distrito Federal). 8 Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). 8.1 Princípios e fundamentos. 8.2 Tratamento de dados pessoais. 8.3 Direitos dos titulares. 8.4 Segurança e boas práticas. 8.5 Incidentes de segurança envolvendo dados pessoais."
+
+  "Fiscalização de Contratos de Tecnologia da Informação":
+    peso: 4
+    conteudos:
+      - "1 Planejamento, gestão e fiscalização de contratações de soluções de tecnologia da informação e comunicação. 1.1 Planejamento da contratação. 1.2 Seleção do fornecedor. 1.3 Gestão e fiscalização contratual. 1.4 Gerenciamento de riscos. 1.5 Acordos de níveis de serviço e indicadores de desempenho. 2 Legislação aplicável à contratação de bens e serviços de tecnologia da informação e comunicação e suas alterações. 2.1 Lei Federal nº 14.133/2021 (Lei de Licitações e Contratos Administrativos). 2.2 Instrução Normativa SGD/ME nº 94/2022. 2.3 Instrução Normativa SEGES/ME nº 65/2021."

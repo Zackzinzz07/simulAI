@@ -1,0 +1,129 @@
+# Questões de provas de TI que não são de TI (revisão manual de 04/11/2026).
+# Entraram como Informática por erro de seção; o importador não as grava de novo.
+# content_hash  início do enunciado
+62a8b37db6120b52116064ab403f29ca  A NBR no 7.195 é uma norma regulamentadora, relacionada à segurança do
+b72bf66f7968ed09e53b44ac6ce89437  Para indicação à vaga de Desembargador pelo quinto constitucional devi
+1e2bd0ee1aae08011ff76ecea021b543  São deveres do servidor, EXCETO:
+2acada230ea8df0cd5edee839759c1de  Analise a tirinha a seguir. (Disponível em: https://vidadesuporte.com.
+42e72fe4bcf69afd7220774939448a99  O presidente brasileiro, Jair Bolsonaro, e o primeiro- -ministro da Ín
+648e92c02913d3909e0c06db7a298ebd  Releia o segmento a seguir “Em janeiro, a fabricante de antivírus Kasp
+3f29c288ca663d2c23811c222aa6bea1  No segmento “O monitoramento da Palo Alto Networks apontou que as tent
+a043c674e23e6189ab2b7777df2873c3  A Declaração Universal dos Direitos Humanos (DUDH) foi aprovada atravé
+ed5e4fd7cb5c816b7d68b1430ce65f8b  Leia a tirinha a seguir. (Disponível em: https://www1.folha.uol.com.br
+821f770a7492c26cac3203e414423aaf  Inflação e desemprego devem agravar fome no Brasil, diz economista Nil
+afbf65d4be0c8f4dd3014e62d1e0e3e1  Embora o tema da segurança cibernética tenha sido abordado pela comiti
+77a68850c9c89eed58b512a8b5b21897  O Nazismo, abreviação de Nacional Socialismo, é o nome de uma ideologi
+27daafb4cae9d03e64f8d49a903ace46  (Disponível em: https://www.google.com/search?q=lembra+de+ quando+eu+n
+700db78276f5e379ade4770beeea4bc3  Considere a sequência formada de 5 códigos: • 15E7, 37G9, 59I11, 711K1
+a61070159a7b01f8bf3b24846cfbecfc  (Disponível em: https://brasil.elpais.com/internacional/2020-09-07/bla
+18e438ef0dc70b9bb8563938b7094ab6  Eu entrei no governo com um objetivo: transformar o país, de uma socie
+e47bfcdb93610e166a786dd7883b946c  O dramaturgo alemão Bertolt Brecht, no epílogo da peça ‘A resistível a
+6f92fbb5ad20a60fe752bb2835e6088e  O ano de 2022 irá celebrar o bicentenário de nossa independência (07/0
+ef35b37173dec3f806645fe7a38b4895  Lançado em 1962 e relançado com novos episódios em 1985, o clássico de
+99b10a191bdd2178e7017430d4369d2c  Eu me lembro muito bem do dia em que eu cheguei Jovem que desce do nor
+744e69d2d451e00be36976bad67c096d  Autorretrato na fronteira entre o México e os Estados Unidos (1932) (D
+1441f371b41203821d4360b1f68d2c6e  Em 2021, Caetano Veloso lançou a música “Anjos Tronchos”, cuja letra d
+73f89a42fad024d1534098de8036bee3  O que está por trás do ‘Baile de Favela’ apresentado por Rebeca Andrad
+4fc7d768cac9d486b895d3fd98d3a770  Tecendo a manhã Um galo sozinho não tece uma manhã: ele precisará semp
+aafb69eef56e02813651187d216277a9  São encapsulamentos utilizados em tecnologia SMD, EXCETO:
+368cd00f53e7ef50cafbfcb4258756ea  Sobre as PCIs (Placas de Circuito Impresso), marque V para as afirmati
+29549fb9d5ec2862a4b8c18994823c13  Assinale, a uma seguir, prática ruim no aspecto mecânico de construção
+6add396cbc04d4454213562f1a1d1a0e  São classificações das placas de circuito impresso, EXCETO:
+854ef2c76f7856bd29a641ce1636a865  Considere as etapas de um projeto eletrônico com Placas de Circuito Im
+2e08e43aa6ba56b7da4f58855d127fd3  Sobre o processo de soldagem em uma PCI (Placa de Circuito Impresso), 
+232829595b0056511b6c3aeafd45571d  São consequências de temperatura excessiva no processo de soldagem, EX
+4a75042e1d5cb37540695c58048e2026  Sobre os capacitores de desacoplamento em uma PCI (Placa de Circuito I
+da54cb7946c24d86bb9382496c28be67  Uma Placa de Circuito Impresso (PCI) com tecnologia Stripline possui u
+6e1fa61d98e7e37d877a905eddf64643  São consideradas funções do setor de pesquisa e desenvolvimento (P&D) 
+19a1264a53131c5ce41c676bc020b042  Ainda que o cinema hollywoodiano tenha construído uma narrativa vitori
+60226f15f7a53bc01d10a8886de8b9ec  O ano de 2021 assinalou os 30 anos de fundação do MERCOSUL. O bloco ec
+7605e6b244ecc1dd874d2e1f26de0b64  (Disponível em: http://www.juniao.com.br/wpcontent/uploads/2014/02/xCh
+d14e1a1013b8e19d220eb91ffff7dd50  (Disponível em: https://blogdoenem.com.br/.) A charge apresentada faz 
+6c2a8e3c1bced7936bfb42dccad5362f  A surreal inauguração do primeiro McDonald’s em Moscou nos anos 1990 N
+b81b1f18c03834e1c3b8de62e2b67fce  “[Os laureados] são representantes de todos os jornalistas que defende
+737748e02a7ed3db81fae8117a6fb537  O Centro de Segurança Cibernética (CSC) da Fundação Parque Tecnológico
+fff68c36184a95b9ff7aeccfb54f4753  A Semana de Arte Moderna, evento organizado por um grupo de intelectua
+f44646803f87eabf76f8f45ee7ac2c1a  O Comitê de Política Monetária (Copom) do Banco Central (BC) estimou q
+8c0bce256468385899f05709c96d5cdb  A NASA (National Aeronautics and Space Administration – Administração 
+7002837b9240114d33835d36e3a21e02  Considerando o trecho “Como este, sempre maravilhoso, em que no bojo d
+7c6d3f86d7933fd3ffeac54026e02135  Três técnicos de informática: Sérgio, Rubens e Igor, foram contratados
+79b317c1b1cdd9dac70a5f95914816e1  “Tubos com junta elástica para esgoto sanitário devem ter suas proprie
+c6a242d8d1f6b4523988af71d2eb332e  As tarifas portuárias são funções de fatores específicos como a nature
+adefd17189321ff13950797f3f8fd104  Nos contratos por Administração, a contratada encarrega-se da execução
+f42bd6e673b14aac0cab1b4293f91902  “Em determinados tipos de obras de médio e grande porte, é possível ap
+834b78e571ce71b36f07cd9392db2591  De acordo com o normativo em desenho técnico, o conjunto de elementos 
+2e10d98a9168ef5d51267b168e568ed8  Para proteção contra quedas e faltas de tensão, devem ser tomadas prec
+f0cf21084133619b8410941f26838ef2  “Em um ensaio de solo, para expressar o limite de plasticidade, deve-s
+1e71bfb4ff4376e4ad81d02e14a61da7  Na utilização das tintas para a construção civil, a seleção adequada d
+e35ffe3400f14958d5a3694e55a3d258  “Na caracterização dos modelos de organização de portos, um aspecto pa
+31978b32fb804fe727e7ccea2bffce25  Produto intermediário do cimento Portland, constituído em sua maior pa
+e5d0ddf1c582ef7b9fdfa9477a395bad  A seção mínima de qualquer condutor de proteção, que não faça parte do
+bc613486d70c269fed7b0aa26f3bd699  A ética está presente em todos os lugares onde há um convívio social. 
+a98882ef690dc6771b2eb1bb83ab205a  Ética é a ciência que estuda, questiona e reflete os comportamentos fí
+25ab1b1650880d1769f868c47d805b71  Manchete Todos os dias o jornal surgia por baixo da porta, exatamente 
+1d588eaccb094e5c66f850f56d909f32  (Disponível em: https://www.uol.com.br/laerte/tiras. Acesso em: 12/04/
+0f6514562b0ebaba815d49c6e1b5e236  Telejornais, jornais, discursos políticos, tuítes – avessos a oferecer
+a6db2f80a5aed753cb11463e5dce707d  (SEJUSP. Em Minas, Semana do Trânsito será de atividades de conscienti
+d8e82e77839ad256ecdd9b73f88ba2e1  Considerando-se a manutenção da correção semântica e gramatical do tre
+664d5057628a68cf79e238fd310a7867  A Convenção Interamericana contra o Racismo, a Discriminação Racial e 
+31c8114e8bd4babe0ee50e6a8e42df95  A tabela representa a distribuição das notas de desempenho dos candida
+215cb3b69556e34f586aad8614aeec25  Sabemos que um estudo estatístico pode ser feito com todos os elemento
+0633c756eee353f7db941a6f463a0ad0  Na legislação acerca de direitos humanos, a proibição da discriminação
+43ea1eaf7b67731d886421e684b374f4  Painel solar que imita telhas de terracota preserva desenho arquitetôn
+8d92e14b5ccee28a45e4627270b9522b  Rio Grande do Sul bate recorde ao embarcar 25 mil cabeças de gado em n
+433bf87e96e0d12b66527777eb05945b  Rondônia registra aumento de 42% nas exportações em 2022 As exportaçõe
+7d6b2bdbcad3947d4360df5ba12a0a63  A expansão da fronteira agrícola em Rondônia foi determinante para o d
+e1f939f3eae9ee186454c43791a1ad21  A análise, o diagnóstico ou a avaliação da situação estratégica (ou po
+c37d49d62ea656accad45154f4ddb9b1  A cultura pode ser analisada em vários níveis diferentes, com o termo 
+ede5a30211c345b6325ec2e8b4b41ac5  O planejamento formal engloba a definição dos objetivos e dos planos. 
+196c29e2bbc20603e88f7b2496c6307e  As questões de poder e autoridade estão diretamente ligadas ao conceit
+642593175f62591f5364789eade7857b  Para sua estratégia organizacional, o Balanced Scorecard (BSC) habilit
+38084f08d87d428f511e6ada95cc5678  O propósito de decifrar ou avaliar uma cultura pode variar desde a pes
+88daab77da2278a22ced5507c5a04daa  “A comunicação tem aplicação em todas as funções administrativas, mas 
+276b4cbf14cf96536a2b9ba1b47c6720  “O ciclo da gestão de pessoas, segundo Chiavenato, se fecha em cinco p
+d7ccdd4afea5bf799832a1ae2aa10af2  De acordo com as características do gênero textual apresentado a segui
+f46b596ccf59cdf72aa6e8bd2b536116  Após ser nomeado na DPE-PR, Rogério chegou ao órgão para trabalhar em 
+77ae54da182958084791382ea6d1806a  Mato Grosso: parque com maior concentração de onças do mundo registra 
+e7351466bcbc1a1cf24a2d89990f27c8  Escola é condenada a indenizar mãe de criança que foi expulsa por ser 
+7b848b53d5737bda4f5b9e4e78237f0f  De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE)
+b04198bba8801376d646949a50128c73  De acordo com o dicionário on-line Priberam, “bolha” apresenta, entre 
+89ab2730470f55ef65712dad3b76eb3d  Pela leitura do primeiro trecho do texto “Você se lembra daqueles pers
+0a5bf865b3a7153ade9c467d3424d3a4  According to what text clues validate, proper content is NOT present i
+71afb2ab357ce75e46bb3aa8c7a87ba7  Having as reference the text that follows, there is consistent informa
+9cf89309d47acc72c0883671ea6c5402  Considering usage of the highlighted words, the item that offers compa
+98731182a745a2549c4a17e984290505  Moacir, Norberto, Orlando, Patrick e Sandro são estagiários no setor d
+703a8785181f5a7d661b6791f46f1cfc  Sobre as linguagens de programação de conhecimento do analista de sist
+f06e14439ac0a6714e7ff78edfd88960  Jean Piaget se formou em psicologia em uma faculdade fora do Brasil. P
+cb164087aed60c895d8c3d6e251369d7  O Conselho Federal de Psicologia (CFP) resolveu fazer uma alteração no
+f048cb8da4a484ea5f923fc19209915f  Sigmund Freud da Silva acabou de se formar em psicologia por uma insti
+3b95ca9b8a5b31b67a232723ff9885af  Assim como outros órgãos, o Conselho Regional de Psicologia (CRP-03) p
+363c2abf4a4895b3644fd099c0317ce7  A Resolução no 11/2019 institui o código de processamento disciplinar 
+400365df6d2a1d2e2d0305832b127218  Moacyr Scliar, em sua narrativa, nos propõe uma reflexão cuja temática
+c0cee97981c35fe08557cda63dbe4cd8  Determinado site de streaming observou que, após o lançamento de uma n
+e1be4de4926c6cee86038f5045146d71  Na elaboração do projeto de Lei Orçamentária Anual do município Delta,
+4fe5d1752bfa3c87cf5548be622a32e0  A dengue faz parte de um grupo de doenças denominadas arboviroses, que
+5efbdfba14590f128a2cd64b9e3e5250  “As chamadas línguas neolatinas (português, espanhol, francês, italian
+ea5c370959658e00969467b560206ce2  Neologismo é o processo de criação de uma nova palavra na língua devid
+32a9beeef24080353f7dbc83d3bbd77d  Em uma reunião no Banco X, o diretor de operações pergunta ao Chefe do
+9b8c0f498cf63bd4a0c880426e3caa85  Em uma empresa de tecnologia há 12 analistas de TI que trabalham com p
+aec6347d04141b33eb8ae0650c350be2  Em um banco sabe-se que todo desenvolvedor de sistemas é programador e
+77fbcb2d8a715204f71a4aa035294790  “CVM rejeita Termo de Compromisso com ex-diretores da Americanas S.A. 
+e3ac75b704c670393b22e2bbd2afdc55  “Mercado de criptoativos vem se tornando importante aliado da globaliz
+07934e7c908d8a2a47b5d17179a27fbf  “CVM rejeita Termo de Compromisso com ex-diretores da Americanas S.A. 
+27dd0b053d636287c92cc593b9b503a9  O Tratado de Petrópolis (1903) representou uma solução diplomática sui
+a8bd8670aa82365af511800cdaee1169  Considerando as especificidades hidrográficas do estado do Acre, a con
+c661e951fb9bc3b05a6e931eabde7fc7  A transformação do Território Federal do Acre em estado da federação (
+a2380fdf37c18408befbf3da0e4e6b51  A transição entre o primeiro e o segundo ciclos da borracha no Acre en
+ad19df7f52e1323fd67dd41dff6df95f  A criação das Reservas Extrativistas (RESEX) no Acre representa um mod
+# Auditoria e controle interno gravados como Raciocínio Lógico: a seção mudou sem título detectado.
+8e36c5f25f1056ed1c1c982e4aa4cccc  O município Kappa, buscando reforçar o equilíbrio fiscal, estuda reali
+8a60452234b01ba8a4bf3edb4565ce1a  No município Lambda, a Controladoria-Geral do Município (CGM), no exer
+55933149ea3a4e92b347fcc71c8e95e0  No município Sigma, a Controladoria-Geral do Município (CGM), ao reali
+e377db5212d52d30c166086e5c3a3290  No município Ômega, a Controladoria-Geral do Município (CGM), no exerc
+da0f0cae3e33993083bcc58aa7629e2f  Tendo por base, exclusivamente, as disposições contidas no Decreto Mun
+b46a874fb932cc897aa498b64ad19a39  Tendo por base conhecimentos relativos às Normas Internacionais para o
+c57b08e7936bbf77120232485470badd  Considerando as disposições contidas nos Decretos municipais que trata
+0c005858e3a72738a5b161b170a924bb  Ao chefe do Poder Executivo municipal cabem funções que estimulem e or
+b36fc9dcde7c12c5125bb3dd85becb2a  Sobre a participação, a proteção e a defesa dos usuários de serviços p
+2dc902a237999662bd1b25745f20c7cc  Sobre a adaptação do novo Modelo das Três linhas 2020 do Institute of 
+9a953bb9bb30ef991b20452cc767be0d  Quanto aos conceitos relativos à auditoria interna, ao sistema de cont

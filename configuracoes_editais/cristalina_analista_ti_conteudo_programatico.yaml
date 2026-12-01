@@ -1,0 +1,87 @@
+cargo: "Analista de Tecnologia da Informação"
+fonte_edital: "EDITAL Nº 1, DE 30 DE SETEMBRO DE 2026 E RETIFICAÇÃO I, DE 22 DE OUTUBRO DE 2026"
+
+# Distribuição oficial (Quadro II do item 5.1.1, p. 13):
+# - Conhecimentos Básicos: Língua Portuguesa (10 questões, peso 1.0), RLM (5 questões, peso 1.0), Informática Básica (5 questões, peso 1.0)
+# - Conhecimentos Específicos:
+#     Direito Administrativo e Constitucional: 10 questões no grupo (divididas 5 cada # CONFERIR)
+#     Legislação Específica: 10 questões (peso 1.0)
+#     Conhecimentos do Cargo (TI): 10 questões (peso 2.0)
+# Total: 50 questões, 60 pontos.
+
+materias:
+  "Língua Portuguesa":
+    peso: 10
+    conteudos:
+      - "Compreensão e interpretação de textos."
+      - "Denotação e conotação; figuras."
+      - "Coesão e coerência."
+      - "Tipologia e gênero textual."
+      - "Significação das palavras."
+      - "Emprego das classes de palavras."
+      - "Sintaxe da oração e do período."
+      - "Pontuação."
+      - "Concordância verbal e nominal."
+      - "Regência verbal e nominal."
+      - "Estudo da crase."
+      - "Semântica e estilística."
+
+  "Raciocínio Lógico":
+    peso: 5
+    conteudos:
+      - "Princípio da Regressão ou Reversão."
+      - "Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa."
+      - "Sequências lógicas envolvendo números, letras e figuras."
+      - "Regra de três simples e compostas. Razões especiais."
+      - "Análise combinatória e probabilidade."
+      - "Progressões aritmética e geométrica."
+      - "Conjuntos: as relações de pertinência, inclusão e igualdade; operações entre conjuntos, união, interseção e diferença."
+      - "Geometria plana e espacial. Trigonometria."
+      - "Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau."
+      - "Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios."
+
+  "Informática Básica":
+    peso: 5
+    conteudos:
+      - "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365)."
+      - "Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet."
+      - "Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais."
+      - "Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas."
+      - "Segurança da informação: noções de malware; aplicativos para segurança (antivírus, firewall, anti-spyware etc.)."
+
+  "Conhecimentos do Cargo (TI)":
+    peso: 10
+    conteudos:
+      - "1. Tecnologia da Informação. Conceitos de tecnologia da informação: gestão, planejamento, implementação e administração; sistemas de informação: conceitos, classificação e gerenciamento; gestão de dados: warehousing, análise, garimpagem e visualização; gestão da cadeia de suprimentos e de sistemas integrados de gestão. Administração de recursos de informação. Segurança da informação."
+      - "2. Gerenciamento de serviços de Tecnologia da Informação. Processo; serviço; gerenciamento de processos; gerenciamento de configuração, incidente, problema, mudança, liberação, nível de serviço, capacidade, disponibilidade, continuidade e financeiro. Fundamentos de Zabbix, Cacti e Nagios. Conceitos gerais sobre ITIL e COBIT."
+      - "3. Bancos de dados. Conceitos e fundamentos. Modelo relacional. Linguagem de consulta estruturada (SQL). Normalização de dados. Projeto de banco de dados relacional. Noções de MySQL e PostgreSQL."
+      - "4. Fundamentos sobre aplicações web. Conceitos gerais sobre Java, Python, PHP, HTML, XML e JavaScript."
+      - "5. Fundamentos sobre servidores web. Conceitos gerais sobre Apache, NGINX, e Apache Tomcat. Redes de computadores. Topologias de rede. Transmissão de dados: meios, controle de acesso ao meio, enlace. Modelo OSI. Arquitetura TCP/IP e seus principais protocolos. Interconexão de redes. Equipamentos (gateways, hubs, repetidores, bridges, switches, roteadores). Noções de Roteamento (Estático, RIP, OSPF). Estrutura da Internet global. Noções de Multicast. Domínios, servidores DNS e entidades de registro. Funcionamento dos principais serviços de rede. Servidores de e-mail, servidores Web, servidores proxy, servidores de impressão, servidores de arquivos, servidores de banco de dados. NAT. DHCP. LDAP. SAMBA. RADIUS. Redes sem fio: conceitos, instalação, configuração, criptografia e segurança. Redes VPN. Telefonia sobre IP. Protocolos de streaming. Princípios de redes peer-to peer. Gerenciamento e monitoração de redes. Protocolo SNMP. Sniffer de rede. Interpretação de pacotes. Formato de pacotes dos principais protocolos pertencentes à família TCP/IP. Anomalias. Análise de desempenho e otimização. Tipos de serviço e QoS."
+      - "6. Sistemas operacionais. Conceitos, funções, estrutura, administração. Gerência de processos. Processos: escalonamento, comunicação interprocessos. Gerência de recursos, deadlocks. Gerência de memória. Sistemas operacionais GNU/Linux e Windows. Instalação e configuração dos principais serviços. Gerenciamento de usuários. Acessos, compartilhamento e segurança. Programação shell script. Logs dos sistemas, dos serviços e dos eventos. Sistemas de arquivos EXT3, EXT4, XFS, NTFS e FAT32. Registro do Windows."
+      - "7. Organização e arquitetura de computadores. Processadores: monoprocessamento, multiprocessamento. Hierarquia de memória. Entrada e saída. Lógica digital. Solução de virtualização e principais hypervisors. Segurança. Conceitos de segurança da informação. Classificação da informação, segurança física e segurança lógica. Análise e gerenciamento de riscos. Ameaça, tipos de ataques e vulnerabilidade. Ataques e proteções relativos a hardware, sistemas operacionais, aplicações, bancos de dados e redes. Antivírus, antispam, firewall, DMZ, proxies, IDS. Vírus de computador, cavalo de Tróia, worm, spoofing e negação de serviço. Sistemas de Backup. Tipos de backup. Planos de contingência. Meios de armazenamento para backups. Certificação digital: assinatura digital, autenticação, conceitos básicos de criptografia, sistemas criptográficos simétricos e assimétricos, protocolos criptográficos e legislação."
+      - "8. Fundamentos sobre Computação em Nuvem e DevOps. Armazenamento S3, Block Storage, Contêineres, Docker, Kubernetes, CI/CD, Infraestrutura como código."
+
+  "Direito Administrativo":
+    peso: 5  # CONFERIR - divisão do grupo Conhecimentos de Direito Administrativo e Constitucional (10 questões)
+    conteudos:
+      - "Organização Administrativa: centralização e descentralização; autarquia, fundação, empresa pública e sociedade de economia mista."
+      - "Lei de Improbidade Administrativa (Lei nº 8.429/1992)."
+      - "Licitações e Contratos Administrativos (Lei nº 14.133/2021): princípios, definições, modalidades, limites, inexigibilidade, dispensa e contratos."
+      - "Processo Administrativo na Administração Federal (Lei nº 9.784/1999)."
+      - "Lei de Acesso à Informação (Lei nº 12.527/2011)."
+      - "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)."
+
+  "Direito Constitucional":
+    peso: 5  # CONFERIR - divisão do grupo Conhecimentos de Direito Administrativo e Constitucional (10 questões)
+    conteudos:
+      - "Constituição Federal de 1988: Princípios Fundamentais."
+      - "Direitos e Garantias Fundamentais, Direitos Sociais."
+      - "Organização do Estado e Administração Pública."
+      - "Organização dos Poderes e Ordem Social."
+
+  "Legislação Específica":
+    peso: 10
+    conteudos:
+      - "Lei Orgânica do Município de Cristalina-GO - nº 1/1990."
+      - "Regimento Interno da Câmara Municipal de Cristalina-GO."
+      - "Estatuto dos Servidores Públicos do Município de Cristalina-GO - Lei Municipal nº 1.207/94."

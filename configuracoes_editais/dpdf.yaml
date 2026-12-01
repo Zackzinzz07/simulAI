@@ -1,0 +1,54 @@
+dpdf:
+  nome: "Concurso DPDF 2026 - Analista de Apoio à Assistência Judiciária"
+  banca: "Instituto ACCESS"
+  ano: 2026
+  orgao: "Defensoria Pública do Distrito Federal"
+  formato: "Multipla_Escolha"
+  opcoes: 5
+  total_questoes: 70
+  tempo_minutos: 270
+
+  # Pesos dos itens 10.1, 10.4 e 10.5 do edital. Todos explícitos, por isso nada de # CONFERIR.
+  cargos:
+    "Cargo 3: Informática - Banco de Dados":
+      nivel: "superior"
+      fonte_edital: "EDITAL Nº 1 - DPDF, DE 26 DE OUTUBRO DE 2026"
+      materias:
+        "Língua Portuguesa": 5
+        "Lei Orgânica do Distrito Federal e Lei Complementar Distrital nº 828/2010": 4
+        "Regime Jurídico dos Servidores Públicos do Distrito Federal": 3
+        "Conhecimentos Acerca do Distrito Federal e da Política para Mulheres": 2
+        "Lei Maria da Penha": 3
+        "Noções de Informática": 2
+        "Noções de Primeiros Socorros": 2
+        "Fundamentos e Linguagens de Bancos de Dados": 5
+        "Administração e Segurança de Bancos de Dados": 6
+        "Disponibilidade, Recuperação e Desempenho de Bancos de Dados": 6
+        "Migração, Automação e Suporte de Bancos de Dados": 6
+        "Bancos de Dados em Nuvem e Sistemas de Suporte à Decisão": 6
+        "Bancos de Dados NoSQL": 5
+        "Arquitetura de Software": 6
+        "Gestão e Governança de Tecnologia da Informação": 5
+        "Fiscalização de Contratos de Tecnologia da Informação": 4
+
+    "Cargo 4: Informática - Desenvolvimento de Sistemas":
+      nivel: "superior"
+      fonte_edital: "EDITAL Nº 1 - DPDF, DE 26 DE OUTUBRO DE 2026"
+      materias:
+        "Língua Portuguesa": 5
+        "Lei Orgânica do Distrito Federal e Lei Complementar Distrital nº 828/2010": 4
+        "Regime Jurídico dos Servidores Públicos do Distrito Federal": 3
+        "Conhecimentos Acerca do Distrito Federal e da Política para Mulheres": 2
+        "Lei Maria da Penha": 3
+        "Noções de Informática": 2
+        "Noções de Primeiros Socorros": 2
+        "Engenharia de Software e Engenharia de Requisitos": 6
+        "Desenvolvimento de Sistemas": 8
+        "Arquitetura de Software": 5
+        "Banco de Dados e Gestão de Dados": 4
+        "Qualidade e Testes de Software": 4
+        "DevOps e Entrega de Software": 5
+        "Segurança da Informação e Desenvolvimento Seguro": 4
+        "Documentação, Manutenção e Suporte de Sistemas": 4
+        "Gestão e Governança de Tecnologia da Informação": 5
+        "Fiscalização de Contratos de Tecnologia da Informação": 4

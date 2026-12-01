@@ -1,0 +1,118 @@
+ibge:
+  nome: "IBGE - Processo Seletivo Simplificado para Recenseador do 12º Censo Agropecuário, Florestal e Aquícola"
+  banca: "Fundação Cesgranrio"
+  ano: 2027
+  orgao: "IBGE"
+  formato: "Multipla_Escolha"
+  opcoes: 5
+  total_questoes: 60
+  tempo_minutos: 240
+
+  cargos:
+    # Fonte real: EDITAL N.º 03/2026 (IBGE), item 10.6 (quadro de disciplinas) e
+    # Anexo III. Prova objetiva em 31/01/2027, 60 questões de A a E, todas peso 1,
+    # aprovação com 18 pontos (30%). Os pesos de cada matéria vêm explícitos no
+    # quadro do item 10.6, nada aqui é estimativa.
+    "Recenseador":
+      nivel: "fundamental"
+      vagas: 27279
+      fonte_edital: "EDITAL N.º 03/2026 (IBGE, PSS Recenseador do 12º Censo Agropecuário, Florestal e Aquícola)"
+      materias:
+        "Língua Portuguesa": 15
+        "Matemática": 15
+        "Conhecimentos Técnicos": 30
+      # Conhecimentos Técnicos é o conteúdo da apostila do 12º Censo Agro. O acervo
+      # geral não tem isso: as questões vêm de provas anteriores do IBGE para funções
+      # de campo, ligadas por `questoes_edital` (scripts/importar_vinculos_ibge.py).
+      selecao:
+        "Língua Portuguesa":
+          materias: ["Língua Portuguesa"]
+          fonte: "pci"
+          temas:
+            - "Noções Gerais de Compreensão e Interpretação de Texto"
+            - "vocabulario"
+            - "sinonimos"
+            - "sinonimos-antonimos"
+            - "Significação Contextual de Palavras e Expressões. Sinônimos e Antônimos."
+            - "pontuacao"
+            - "Uso da Vírgula"
+            - "coesao-coerencia"
+            - "Coesão e coerência"
+            - "ortografia"
+            - "gramatica-ortografia"
+            - "acentuacao-grafica"
+            - "Acentuação Gráfica: Proparoxítonas, Paroxítonas, Oxítonas e Hiatos"
+            - "classes-de-palavras"
+            - "morfologia"
+            - "gramatica-morfologia"
+            - "Adjetivos"
+            - "Substantivos"
+            - "concordancia-verbal"
+            - "concordancia-verbal-e-nominal"
+            - "Concordância verbal, Concordância nominal"
+            - "regencia-verbal"
+            - "uso-da-crase"
+            - "Flexão verbal de tempo (presente, pretérito, futuro)"
+            - "colocacao-pronominal"
+            - "concordancia-verbal-nominal"
+            - "gramatica-concordancia-verbal"
+            - "regencia-verbal-nominal"
+            - "gramatica-verbos"
+            - "morfologia-verbo"
+            - "voz-verbal"
+            - "tempos-verbais"
+            - "Morfologia - Verbos"
+            - "Flexão verbal de modo (indicativo, subjuntivo, imperativo)"
+            - "Flexão verbal de número (singular, plural)"
+            - "Flexão de voz (ativa, passiva, reflexiva)"
+            - "Locução Verbal"
+            - "Formas nominais do verbo (particípio, gerúndio, infinitivo)"
+            - "Classificação dos verbos (Regulares, Irregulares, Defectivos, Abundantes, Unipessoais, Pronominais)"
+            - "gramatica-pronomes"
+            - "pronomes"
+            - "Colocação Pronominal"
+            - "Morfologia - Pronomes"
+            - "Pronomes demonstrativos"
+            - "Pronomes pessoais retos"
+            - "Pronomes pessoais oblíquos"
+            - "Pronomes Indefinidos"
+            - "Pronomes possessivos"
+            - "Pronomes relativos"
+            - "Pronome de tratamento"
+        "Matemática":
+          materias: ["Matemática"]
+          fonte: "pci"
+          temas:
+            - "operacoes-basicas"
+            - "aritmetica-basica"
+            - "aritmetica"
+            - "numeros-e-operacoes"
+            - "problemas-aritmeticos"
+            - "resolucao-de-problemas"
+            - "resolucao-problemas"
+            - "mmc-e-mdc"
+            - "divisibilidade"
+            - "divisao"
+            - "numeros-primos"
+            - "teoria-dos-numeros"
+            - "conjuntos-numericos"
+            - "numeros-inteiros"
+            - "numeros-decimais"
+            - "fracoes"
+            - "razao-proporcao"
+            - "proporcionalidade"
+            - "regra-de-tres"
+            - "regra-de-tres-simples"
+            - "porcentagem"
+            - "algebra-basica"
+            - "algebra-elementar"
+            - "algebra-equacoes"
+            - "equacoes"
+            - "unidades-de-medida"
+            - "unidades-medida"
+            - "conversao-unidades"
+            - "geometria-plana"
+            - "geometria-espacial"
+            - "geometria"
+            - "estatistica-basica"
+            - "escalas"

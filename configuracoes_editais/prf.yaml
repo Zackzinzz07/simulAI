@@ -1,0 +1,34 @@
+prf:
+  nome: "PRF - Policial Rodoviário Federal (2026)"
+  banca: "Cebraspe"
+  ano: 2026
+  orgao: "Polícia Rodoviária Federal"
+  formato: "Certo_Errado"
+  total_questoes: 120
+  tempo_minutos: 270
+
+  cargos:
+    "Policial Rodoviário Federal":
+      nivel: "superior"
+      vagas: 533
+      # Distribuição levantada item a item na prova objetiva REAL do PRF 2021
+      # (Cebraspe), classificando cada um dos 120 itens pelo conteúdo:
+      #   Bloco I  = itens 1-55  | Bloco II = itens 56-85 | Bloco III = 86-120
+      # Não é estimativa: 1-8 inglês, 9-21 interpretação/gramática, 22-26
+      # redação oficial, 27-32 RLM, 33-39 informática, 40-44 física, 45-50
+      # ética/legislação PRF, 51-55 geopolítica; 86-92 adm., 93-99 const.,
+      # 100-104 penal, 105-110 proc. penal, 111-116 leg. especial, 117-120
+      # direitos humanos.
+      materias:
+        "Língua Portuguesa (Bloco I)": 18
+        "Raciocínio Lógico-Matemático (Bloco I)": 6
+        "Noções de Informática e Fluência em Dados (Bloco I)": 7
+        "Noções de Física Aplicada (Bloco I)": 5
+        "Ética no Serviço Público e Legislação PRF (Bloco I)": 6
+        "Geopolítica Brasileira (Bloco I)": 5
+        "Língua Estrangeira - Inglês ou Espanhol (Bloco I)": 8
+        "Legislação Especial de Trânsito - CTB e CONTRAN (Bloco II)": 30
+        "Direito Administrativo (Bloco III)": 7
+        "Direito Constitucional (Bloco III)": 7
+        "Direito Penal e Processual Penal (Bloco III)": 11
+        "Legislação Especial e Direitos Humanos (Bloco III)": 10

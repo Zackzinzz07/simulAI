@@ -1,0 +1,91 @@
+cargo: "Cargo 4: Informática - Desenvolvimento de Sistemas"
+fonte_edital: "EDITAL Nº 1 - DPDF, DE 26 DE OUTUBRO DE 2026"
+
+# Texto copiado do Anexo I do edital, sem resumo. Cada matéria é um bloco único porque
+# o edital numera os tópicos dentro de um parágrafo corrido.
+
+materias:
+  "Língua Portuguesa":
+    peso: 5
+    conteudos:
+      - "1 Compreensão e interpretação de textos de gêneros variados. 2 Reconhecimento de tipos e gêneros textuais. 3 Domínio da ortografia oficial. 4 Domínio dos mecanismos de coesão textual. 4.1 Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual. 4.2 Emprego de tempos e modos verbais. 5 Domínio da estrutura morfossintática do período. 5.1 Emprego das classes de palavras. 5.2 Relações de coordenação entre orações e entre termos da oração. 5.3 Relações de subordinação entre orações e entre termos da oração. 5.4 Emprego dos sinais de pontuação. 5.5 Concordância verbal e nominal. 5.6 Regência verbal e nominal. 5.7 Emprego do sinal indicativo de crase. 5.8 Colocação dos pronomes átonos. 6 Reescrita de frases e parágrafos do texto. 6.1 Significação das palavras. 6.2 Substituição de palavras ou de trechos de texto. 6.3 Reorganização da estrutura de orações e de períodos do texto. 6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade."
+
+  "Lei Orgânica do Distrito Federal e Lei Complementar Distrital nº 828/2010":
+    peso: 4
+    conteudos:
+      - "1 Lei Orgânica do Distrito Federal. 1.1 Organização do Distrito Federal (LODF). 1.2 Organização dos poderes. 1.3 Administração pública. 1.4 Das funções essenciais à justiça: arts. 114 a 116 da LODF (Da Defensoria Pública). 2 Lei Complementar Distrital nº 828/2010 e suas alterações. 2.1 Princípios institucionais e funções da Defensoria Pública do Distrito Federal. 2.2 Estrutura orgânica. 2.3 Assistência jurídica integral e gratuita: destinatários, direitos dos assistidos e hipóteses de atuação."
+
+  "Regime Jurídico dos Servidores Públicos do Distrito Federal":
+    peso: 3
+    conteudos:
+      - "1 Lei Complementar nº 840/2011 (Regime Jurídico dos Servidores Públicos Civis do Distrito Federal, das Autarquias e das Fundações Públicas Distritais). 1.1 Carreiras, regime e jornada de trabalho. 1.2 Direitos. 1.3 Deveres. 1.4 Regime disciplinar."
+
+  "Conhecimentos Acerca do Distrito Federal e da Política para Mulheres":
+    peso: 2
+    conteudos:
+      - "1 Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE) (Lei Complementar Federal nº 94/1998 e Decreto Federal nº 7.469/2011). 2 Plano Distrital de Política para Mulheres. 3 Lei Distrital nº 7.462/2024: políticas de proteção à mulher e de igualdade de gênero no âmbito da administração pública direta, autárquica e fundacional do Distrito Federal."
+
+  "Lei Maria da Penha":
+    peso: 3
+    conteudos:
+      - "1 Lei Federal nº 11.340/2006 – Lei Maria da Penha. 1.1 Disposições preliminares; conceito e formas de violência doméstica e familiar contra a mulher. 1.2 Assistência à mulher em situação de violência doméstica e familiar. 1.3 Atendimento pela autoridade policial. 1.4 Medidas protetivas de urgência. 1.5 Atuação do Ministério Público e da Defensoria Pública; assistência judiciária. 1.6 Equipe de atendimento multidisciplinar. 1.7 Disposições finais."
+
+  "Noções de Informática":
+    peso: 2
+    conteudos:
+      - "1 Sistemas operacionais e ambiente de trabalho. 2 Edição de textos, planilhas e apresentações. 3 Navegadores e correio eletrônico. 4 Organização e gerenciamento de arquivos. 5 Noções de segurança da informação: cópias de segurança, códigos maliciosos e phishing. 6 Noções de processo administrativo eletrônico e de assinatura eletrônica. 7 Noções básicas da Lei Federal nº 13.709/2018."
+
+  "Noções de Primeiros Socorros":
+    peso: 2
+    conteudos:
+      - "1 Princípios básicos e procedimentos iniciais em situações de emergência. 2 Avaliação e segurança da vítima. 3 Suporte básico de vida. 4 Atendimento em casos de desmaios, engasgos, hemorragias, ferimentos, queimaduras, fraturas, convulsões, intoxicações e acidentes. 5 Acionamento dos serviços de emergência."
+
+  "Engenharia de Software e Engenharia de Requisitos":
+    peso: 6
+    conteudos:
+      - "1 Engenharia de software: conceitos, princípios, ciclo de vida e processos de desenvolvimento. 1.1 Levantamento, análise, especificação, validação e gerenciamento de requisitos funcionais e não funcionais. 1.2 Casos de uso, histórias de usuário, critérios de aceitação, rastreabilidade e prototipação. 1.3 Análise e projeto orientados a objetos. 1.4 UML e principais diagramas. 1.5 Princípios SOLID e padrões de projeto (design patterns). 1.6 Métodos ágeis: Scrum e Kanban. 1.7 Documentação técnica, funcional e de usuários."
+
+  "Desenvolvimento de Sistemas":
+    peso: 8
+    conteudos:
+      - "1 Fundamentos de programação e orientação a objetos. 2 Plataforma Java: Java SE em versões LTS suportadas, Jakarta EE, JPA, Hibernate, JDBC, Spring Framework e Spring Boot. Desenvolvimento web: HTML5, CSS3, JavaScript, TypeScript, aplicações SPA, desenvolvimento responsivo, noções de experiência do usuário (UX) e interface do usuário (UI), usabilidade, acessibilidade e prototipação de interfaces. 4 Desenvolvimento e integração de APIs e serviços: HTTP/HTTPS, REST, APIs RESTful, JSON, XML, autenticação, autorização, versionamento e documentação de APIs. 5 Integração de sistemas: serviços web, mensageria e comunicação síncrona e assíncrona. 6 Manutenção e evolução de sistemas: manutenção corretiva, adaptativa, perfectiva e preventiva, refatoração, gerenciamento de dependências e diagnóstico de falhas."
+
+  "Arquitetura de Software":
+    peso: 5
+    conteudos:
+      - "1 Arquiteturas cliente-servidor, em camadas, MVC, orientada a serviços (SOA), microsserviços e orientada a eventos. 2 Arquitetura de aplicações web: servidores web e de aplicações, proxy reverso e balanceamento de carga. 3 Integração de aplicações, APIs e mensageria. 4 Princípios de arquitetura de software: coesão, acoplamento, escalabilidade, resiliência e tolerância a falhas. 5 Monitoramento e ajuste de desempenho (tuning) de aplicações. 6 Computação em nuvem: conceitos e modelos de serviço IaaS, PaaS e SaaS. 7 Contêineres e orquestração: Docker e conceitos de Kubernetes."
+
+  "Banco de Dados e Gestão de Dados":
+    peso: 4
+    conteudos:
+      - "1 Modelagem conceitual, lógica e física de dados. Modelo entidade- relacionamento, modelo relacional, normalização e integridade de dados. 2 SQL: DDL, DML, DCL e TCL; consultas, junções, subconsultas, funções, visões, procedimentos armazenados e gatilhos. 3 Transações, controle de concorrência, índices e otimização de consultas. 4 Persistência de dados em aplicações: JDBC, ORM, JPA e Hibernate. 5 Noções de bancos de dados NoSQL. 6 Gestão de dados: modelo corporativo de dados, governança, qualidade, metadados, catálogo e dicionário de dados."
+
+  "Qualidade e Testes de Software":
+    peso: 4
+    conteudos:
+      - "1 Qualidade de software e de código: métricas, padrões de codificação, Clean Code, refatoração, dívida técnica, revisão e análise estática de código. 2 SonarQube. 3 Testes de software: unitários, integração, funcionais, sistema, regressão, aceitação, desempenho e segurança. 4 Automação de testes, JUnit, testes de APIs e cobertura de código. 5 Planejamento, especificação, execução e documentação de testes."
+
+  "DevOps e Entrega de Software":
+    peso: 5
+    conteudos:
+      - "1 Controle de versão com Git: repositórios, branching, merging e revisão de código. 2 Integração contínua, entrega e implantação contínuas (CI/CD). 3 Pipelines de construção, testes e implantação. 4 DevOps e DevSecOps. 5 Observabilidade de aplicações: logs, métricas, rastreamento e monitoramento."
+
+  "Segurança da Informação e Desenvolvimento Seguro":
+    peso: 4
+    conteudos:
+      - "1 Fundamentos de segurança da informação: confidencialidade, integridade, disponibilidade, autenticidade, ameaças, vulnerabilidades, riscos e controles. 2 Identificação, autenticação, autorização e controle de acesso. 3 Criptografia, certificados digitais e protocolos seguros. 4 Desenvolvimento seguro de software: SSDLC, validação de entradas, gerenciamento de credenciais e segredos, segurança de APIs e gestão de dependências. 5 Principais vulnerabilidades de aplicações web e APIs. 6 OWASP Top 10 e OWASP ASVS. 7 Análise estática e dinâmica de segurança (SAST e DAST) e análise de composição de software (SCA). 8 Gestão de segurança da informação, riscos e continuidade de negócios."
+
+  "Documentação, Manutenção e Suporte de Sistemas":
+    peso: 4
+    conteudos:
+      - "1 Documentação técnica e funcional de sistemas, arquitetura, APIs, implantação, operação e manutenção. 2 Gestão de componentes reutilizáveis, bibliotecas, dependências e repositórios de software. 3 Manutenção, diagnóstico, correção e avaliação de desempenho de sistemas. 4 Suporte técnico, orientação e treinamento de usuários. 5 Elaboração de relatórios, pareceres e documentação técnica."
+
+  "Gestão e Governança de Tecnologia da Informação":
+    peso: 5
+    conteudos:
+      - "1 Planejamento e gestão estratégicos de TI. 1.1 Plano Estratégico de Tecnologia da Informação (PETI), Plano Diretor de Tecnologia da Informação (PDTI) e indicadores de desempenho de TI. 2 Gerenciamento de projetos. 2.1 PMBOK 7ª edição: princípios, domínios de desempenho e conceitos fundamentais. 3 Gerenciamento de serviços de TI. 3.1 ITIL 4: conceitos, princípios orientadores e sistema de valor de serviço. 3.2 Gerenciamento de incidentes. 3.3 Gerenciamento de problemas. 3.4 Gerenciamento de mudanças. 3.5 Gerenciamento de configuração. 3.6 Gerenciamento de disponibilidade. 3.7 Gerenciamento de capacidade e desempenho. 3.8 Gerenciamento de continuidade de serviços de TI. 4 Governança de TI. 4.1 COBIT 2019: conceitos, princípios, componentes, objetivos de governança e de gestão. 5 Segurança da informação e proteção de dados. 5.1 Confidencialidade, integridade, disponibilidade, autenticidade e rastreabilidade. 5.2 Gestão de acessos e privilégios. 5.3 Gestão de riscos e continuidade de negócios. 6 Lei Federal nº 12.527/2011 (Lei de Acesso à Informação). 7 Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). 7.1 Princípios e fundamentos. 7.2 Tratamento de dados pessoais. 7.3 Direitos dos titulares. 7.4 Segurança e boas práticas. 7.5 Incidentes de segurança envolvendo dados pessoais."
+
+  "Fiscalização de Contratos de Tecnologia da Informação":
+    peso: 4
+    conteudos:
+      - "1 Planejamento, gestão e fiscalização de contratações de soluções de tecnologia da informação e comunicação. 1.1 Planejamento da contratação. 1.2 Seleção do fornecedor. 1.3 Gestão e fiscalização contratual. 1.4 Gerenciamento de riscos. 1.5 Acordos de níveis de serviço e indicadores de desempenho. 2 Legislação aplicável à contratação de bens e serviços de tecnologia da informação e comunicação e suas alterações. 2.1 Lei Federal nº 14.133/2021 (Lei de Licitações e Contratos Administrativos). 2.2 Instrução Normativa SGD/ME nº 94/2022. 2.3 Instrução Normativa SEGES/ME nº 65/2021."

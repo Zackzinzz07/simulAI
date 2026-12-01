@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#080c14">
+    <title>Banco de Questões</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="connection-status" class="sem-conexao" role="alert" hidden>
+        Sem conexão com o servidor. Confira se ele está rodando neste computador.
+    </div>
+
+    <header class="topo">
+        <div>
+            <h1>Banco de Questões</h1>
+            <p id="total-banco" class="topo-total"></p>
+        </div>
+        <button type="button" id="theme-toggle" class="botao-texto">Tema claro</button>
+    </header>
+
+    <nav class="modos" role="tablist" aria-label="Tipo de simulado">
+        <button type="button" class="modo ativo" id="tab-edital" role="tab" aria-selected="true">Simulado por edital</button>
+        <button type="button" class="modo" id="tab-materia" role="tab" aria-selected="false">Treino por matéria</button>
+    </nav>
+
+    <main class="area">
+        <form id="simulado-form" class="coluna-principal" onsubmit="return false;">
+            <div id="section-edital">
+                <div class="escolhas">
+                    <div class="campo">
+                        <label for="orgao">Concurso</label>
+                        <select id="orgao" name="orgao">
+                            <option value="">Carregando...</option>
+                        </select>
+                    </div>
+                    <div class="campo" id="cargo-group" hidden>
+                        <label for="cargo">Cargo</label>
+                        <select id="cargo" name="cargo"></select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="section-materia" hidden>
+                <div class="escolhas">
+                    <div class="campo">
+                        <label for="filtro-concurso-materia">Concurso (opcional)</label>
+                        <select id="filtro-concurso-materia">
+                            <option value="todas">Todas as matérias do banco</option>
+                        </select>
+                    </div>
+                    <div class="campo" id="filtro-cargo-group" hidden>
+                        <label for="filtro-cargo-materia">Cargo</label>
+                        <select id="filtro-cargo-materia"></select>
+                    </div>
+                    <div class="campo campo-largo">
+                        <label for="materia-select">Matéria</label>
+                        <select id="materia-select">
+                            <option value="">Escolha uma matéria</option>
+                        </select>
+                        <p id="materia-disponivel" class="detalhe"></p>
+                    </div>
+                    <div class="campo">
+                        <label for="quantidade">Quantidade</label>
+                        <input type="number" id="quantidade" name="quantidade" value="30" min="1" max="500" inputmode="numeric">
+                        <div class="atalhos" id="atalhos-treino">
+                            <button type="button" class="botao-texto" data-qtd="15">15</button>
+                            <button type="button" class="botao-texto" data-qtd="30">30</button>
+                            <button type="button" class="botao-texto" data-qtd="50">50</button>
+                            <button type="button" class="botao-texto" data-qtd="100">100</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="opcoes">
+                <fieldset class="formato">
+                    <legend>Formato</legend>
+                    <div class="formato-opcoes">
+                    <label class="formato-opcao">
+                        <input type="radio" name="formato_layout" value="multipla_escolha" checked>
+                        <span>Múltipla escolha</span>
+                    </label>
+                    <label class="formato-opcao">
+                        <input type="radio" name="formato_layout" value="certo_errado">
+                        <span>Certo ou errado</span>
+                    </label>
+                    </div>
+                </fieldset>
+
+                <label class="autorais" for="incluir-autorais">
+                    <input type="checkbox" id="incluir-autorais" name="incluir_autorais">
+                    <span>
+                        <span class="autorais-titulo">Completar com questões autorais</span>
+                        <span class="detalhe" id="autorais-detalhe">Não são de prova. Só entram onde faltar questão real e vêm identificadas no PDF.</span>
+                    </span>
+                </label>
+            </div>
+
+            <section id="stats-section" class="quadro-secao" hidden>
+                <div class="quadro-topo">
+                    <div>
+                        <h2 id="stats-title">Quadro da prova</h2>
+                        <p id="quadro-detalhe" class="detalhe"></p>
+                    </div>
+                    <div class="atalhos" id="preset-proporcao-group">
+                        <button type="button" class="botao-texto" id="preenche-prova">Prova inteira</button>
+                        <button type="button" class="botao-texto" id="preenche-metade">Metade</button>
+                        <button type="button" class="botao-texto" id="preenche-limpar">Limpar</button>
+                    </div>
+                </div>
+
+                <table class="quadro">
+                    <thead>
+                        <tr>
+                            <th scope="col" class="col-materia">Matéria</th>
+                            <th scope="col" class="col-numero">Na prova</th>
+                            <th scope="col" class="col-numero">No banco</th>
+                            <th scope="col" class="col-simulado">Neste simulado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="quadro-corpo"></tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" class="col-materia">Total</th>
+                            <td class="col-numero" id="total-prova"></td>
+                            <td class="col-numero"></td>
+                            <td class="col-simulado" id="total-simulado"></td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="distribuir">
+                    <label for="distribuir-total">Dividir entre as matérias marcadas</label>
+                    <div class="distribuir-linha">
+                        <input type="number" id="distribuir-total" min="1" max="500" inputmode="numeric" placeholder="30">
+                        <button type="button" class="botao-texto" id="distribuir-aplicar">Dividir</button>
+                    </div>
+                </div>
+            </section>
+
+            <div id="geracao-section" class="barra-gerar">
+                <p id="resumo-geracao" class="resumo" role="status"></p>
+                <button type="button" id="btn-gerar" class="botao-principal">Gerar PDF</button>
+            </div>
+        </form>
+
+        <aside class="lateral">
+            <section id="resultado" class="bloco resultado" hidden>
+                <h2>PDF pronto</h2>
+                <p id="resultado-arquivo" class="arquivo"></p>
+                <p id="resultado-detalhe" class="detalhe"></p>
+                <div class="acoes">
+                    <button type="button" id="btn-abrir-pdf" class="botao-claro">Abrir</button>
+                    <a id="btn-baixar-pdf" class="botao-texto" download>Baixar</a>
+                </div>
+                <div id="lacunas-alert" hidden>
+                    <p id="lacunas-msg" class="falta"></p>
+                    <ul id="lacunas-list" class="lacunas"></ul>
+                </div>
+            </section>
+
+            <section class="bloco">
+                <div class="bloco-topo">
+                    <h2>Simulados gerados</h2>
+                    <button type="button" id="btn-atualizar-recentes" class="botao-texto">Atualizar</button>
+                </div>
+                <div id="lista-simulados-recentes" class="recentes"></div>
+            </section>
+
+            <section class="bloco" id="usadas-bloco" hidden>
+                <h2>Questões já usadas</h2>
+                <p id="usadas-detalhe" class="detalhe"></p>
+                <button type="button" id="btn-liberar-usadas" class="botao-texto">Liberar todas</button>
+            </section>
+        </aside>
+    </main>
+
+    <dialog id="confirmacao" class="confirmacao">
+        <p id="confirmacao-texto"></p>
+        <div class="acoes">
+            <button type="button" id="confirmacao-nao" class="botao-texto">Cancelar</button>
+            <button type="button" id="confirmacao-sim" class="botao-perigo">Confirmar</button>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>

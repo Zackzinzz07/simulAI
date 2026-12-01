@@ -1,0 +1,129 @@
+concurso: "ibge"
+cargo: "Recenseador"
+fonte_edital: "EDITAL N.º 03/2026 (IBGE, PSS Recenseador do 12º Censo Agropecuário, Florestal e Aquícola), Anexo III"
+
+# Língua Portuguesa e Matemática: texto literal do Anexo III, um item por numeral romano.
+# Conhecimentos Técnicos: o Anexo III só diz "Conteúdo do documento 'Estudo dos
+# conhecimentos técnicos a serem aplicados no 12º Censo Agropecuário, Florestal e
+# Aquícola' (apostila disponibilizada no endereço eletrônico da Fundação Cesgranrio)".
+# Os itens abaixo são os títulos dos capítulos do sumário dessa apostila ("12º Censo
+# Agro - Conhecimentos básicos para o Censo Agropecuário, Florestal e Aquícola",
+# IBGE/ENCE/CTA, 68 páginas), copiados literalmente, sem Apresentação e Encerramento.
+# Cópia local: provas_pdf/ibge_treino/apostila_conhecimentos_tecnicos.pdf
+
+materias:
+  "Língua Portuguesa":
+    peso: 15
+    conteudos:
+      - "I - Compreensão de texto."
+      - "II - Significação das palavras: sinônimos, antônimos e homônimos."
+      - "III - Pontuação. Estrutura e sequência lógica de frases e parágrafos."
+      - "IV - Ortografia oficial. Acentuação gráfica."
+      - "V - Classes das palavras."
+      - "VI - Concordância nominal e verbal."
+      - "VII - Regência nominal e verbal."
+      - "VIII - Emprego dos verbos regulares e irregulares. Vozes dos verbos."
+      - "IX – Emprego dos pronomes."
+    # Tema da questão no PCI -> item do edital (pelo numeral romano). Usado pelo
+    # exportador antes do classificador por palavras, que erra com itens curtos.
+    temas_pci:
+      "I": ["Noções Gerais de Compreensão e Interpretação de Texto"]
+      "II":
+        - "vocabulario"
+        - "sinonimos"
+        - "sinonimos-antonimos"
+        - "Significação Contextual de Palavras e Expressões. Sinônimos e Antônimos."
+      "III": ["pontuacao", "Uso da Vírgula", "coesao-coerencia", "Coesão e coerência"]
+      "IV":
+        - "ortografia"
+        - "gramatica-ortografia"
+        - "acentuacao-grafica"
+        - "Acentuação Gráfica: Proparoxítonas, Paroxítonas, Oxítonas e Hiatos"
+      "V": ["classes-de-palavras", "morfologia", "gramatica-morfologia", "Adjetivos", "Substantivos"]
+      "VI":
+        - "concordancia-verbal"
+        - "concordancia-verbal-e-nominal"
+        - "Concordância verbal, Concordância nominal"
+        - "concordancia-verbal-nominal"
+        - "gramatica-concordancia-verbal"
+      "VII":
+        - "regencia-verbal"
+        - "uso-da-crase"
+        - "regencia-verbal-nominal"
+      "VIII":
+        - "Flexão verbal de tempo (presente, pretérito, futuro)"
+        - "gramatica-verbos"
+        - "morfologia-verbo"
+        - "voz-verbal"
+        - "tempos-verbais"
+        - "Morfologia - Verbos"
+        - "Flexão verbal de modo (indicativo, subjuntivo, imperativo)"
+        - "Flexão verbal de número (singular, plural)"
+        - "Flexão de voz (ativa, passiva, reflexiva)"
+        - "Locução Verbal"
+        - "Formas nominais do verbo (particípio, gerúndio, infinitivo)"
+        - "Classificação dos verbos (Regulares, Irregulares, Defectivos, Abundantes, Unipessoais, Pronominais)"
+      "IX":
+        - "colocacao-pronominal"
+        - "gramatica-pronomes"
+        - "pronomes"
+        - "Colocação Pronominal"
+        - "Morfologia - Pronomes"
+        - "Pronomes demonstrativos"
+        - "Pronomes pessoais retos"
+        - "Pronomes pessoais oblíquos"
+        - "Pronomes Indefinidos"
+        - "Pronomes possessivos"
+        - "Pronomes relativos"
+        - "Pronome de tratamento"
+
+  "Matemática":
+    peso: 15
+    conteudos:
+      - "I - Números naturais: operações e propriedades. Múltiplos e divisores. Problemas."
+      - "II - Números inteiros e racionais: operações e propriedades. Problemas."
+      - "III - Números e grandezas proporcionais. Razão e proporção. Divisão proporcional. Regra de três simples. Porcentagem."
+      - "IV - Equações do 1º grau. Problemas."
+      - "V - Medidas de comprimento, superfície, volume, massa e tempo. Conversão de medidas. Sistema métrico decimal."
+      - "VI - Cálculo de áreas, perímetros e volumes."
+      - "VII - Leitura e interpretação de tabelas, gráficos e quadros informativos."
+      - "VIII - Leitura e interpretação de mapas, croquis, esquemas e representações gráficas."
+    temas_pci:
+      "I":
+        - "operacoes-basicas"
+        - "aritmetica-basica"
+        - "aritmetica"
+        - "numeros-e-operacoes"
+        - "problemas-aritmeticos"
+        - "resolucao-de-problemas"
+        - "resolucao-problemas"
+        - "mmc-e-mdc"
+        - "divisibilidade"
+        - "divisao"
+        - "numeros-primos"
+        - "teoria-dos-numeros"
+      "II": ["conjuntos-numericos", "numeros-inteiros", "numeros-decimais", "fracoes"]
+      "III": ["razao-proporcao", "proporcionalidade", "regra-de-tres", "regra-de-tres-simples", "porcentagem"]
+      "IV": ["algebra-basica", "algebra-elementar", "algebra-equacoes", "equacoes"]
+      "V": ["unidades-de-medida", "unidades-medida", "conversao-unidades"]
+      "VI": ["geometria-plana", "geometria-espacial", "geometria"]
+      "VII": ["estatistica-basica"]
+      "VIII": ["escalas"]
+
+  "Conhecimentos Técnicos":
+    peso: 30
+    conteudos:
+      - "O Instituto Brasileiro de Geografia Estatística"
+      - "O Censo Agropecuário, Florestal e Aquícola"
+      - "O 12º Censo Agropecuário, Florestal e Aquícola"
+      - "Estrutura Organizacional Censitária"
+      - "Instrumentos de trabalho"
+      - "Orientações de navegação para o trabalho em campo"
+      - "Divisão político-administrativa do Brasil"
+      - "Estruturas Territoriais"
+      - "Estruturas territoriais de Povos e Comunidades Tradicionais (PCTs)"
+      - "Endereço"
+      - "Coordenadas Geográficas"
+      - "Estabelecimento Agropecuário"
+      - "Produtores sem área"
+      - "Situações especiais"

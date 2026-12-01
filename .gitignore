@@ -1,0 +1,28 @@
+# Ambiente
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Dados de quem usa: nunca vão para o repositório (questões, provas, apostilas, banco)
+provas_pdf/
+drive*/
+imagens_cache/
+logs/
+*.db
+*.sqlite
+*.dump
+*.sql.gz
+
+# PDFs gerados e material de terceiros
+*.pdf
+tests/fixtures/*.pdf
+tests/fixtures/*.html
+
+# Sessão de navegador logada
+perfil_chrome*/
+
+# Saídas de agente
+.agy-logs/

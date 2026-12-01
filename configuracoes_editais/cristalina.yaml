@@ -1,0 +1,54 @@
+cristalina:
+  nome: "Concurso Câmara Municipal de Cristalina/GO 2026 - Analista de Tecnologia da Informação"
+  banca: "Instituto Consulplan"
+  ano: 2026
+  orgao: "Câmara Municipal de Cristalina/GO"
+  formato: "Multipla_Escolha"
+  opcoes: 4
+  total_questoes: 50
+  tempo_minutos: 240
+
+  cargos:
+    # Fonte real: EDITAL Nº 1, DE 30 DE SETEMBRO DE 2026 E RETIFICAÇÃO I, DE 22 DE OUTUBRO DE 2026
+    # Quadro II do item 5.1.1 (p. 13). Prova objetiva de 50 questões de múltipla escolha com 4 opções (A a D).
+    # Conhecimentos Básicos: Língua Portuguesa (10 questões, peso 1.0), Raciocínio Lógico Matemático (5 questões, peso 1.0), Informática Básica (5 questões, peso 1.0).
+    # Conhecimentos Específicos:
+    #   Conhecimentos de Direito Administrativo e Constitucional: 10 questões no total do grupo (peso 1.0).
+    #   O edital não explicita os pesos individuais entre Administrativo e Constitucional; divididas equitativamente (5 cada) # CONFERIR.
+    #   Legislação Específica: 10 questões (peso 1.0).
+    #   Conhecimentos do Cargo (TI): 10 questões (peso 2.0).
+    "Analista de Tecnologia da Informação":
+      nivel: "superior"
+      vagas: 1
+      fonte_edital: "EDITAL Nº 1, DE 30 DE SETEMBRO DE 2026 E RETIFICAÇÃO I, DE 22 DE OUTUBRO DE 2026"
+      materias:
+        "Língua Portuguesa": 10
+        "Raciocínio Lógico": 5
+        "Informática Básica": 5
+        "Direito Administrativo": 5  # CONFERIR
+        "Direito Constitucional": 5  # CONFERIR
+        "Legislação Específica": 10
+        "Conhecimentos do Cargo (TI)": 10
+      # O nome da matéria não separa estes casos. Informática Básica está em
+      # Informática no banco, junto com TI avançada; o nível vem do tema e da fonte.
+      # Conhecimentos do Cargo (TI) vem de `questoes_edital`, carregado por
+      # `scripts/importar_vinculos_cristalina.py`.
+      # Legislação Específica cobra Lei Orgânica, Regimento e Estatuto de Cristalina.
+      # O banco só tem uma questão disso (id 13581, Estatuto, gravada como Direito
+      # Administrativo; conferido em 04/11/2026). Lei de outro município não cai
+      # nesta prova, então prefere-se lacuna a questão errada.
+      selecao:
+        "Informática Básica":
+          materias: ["Informática"]
+          fonte: "pci"
+          temas:
+            - "sistemas-operacionais-windows"
+            - "editores-de-texto"
+            - "pacote-office"
+            - "pacote-office-word"
+            - "planilhas-eletronicas"
+            - "navegadores-web"
+            - "internet-conceitos-basicos"
+            - "seguranca-da-informacao"
+        "Legislação Específica":
+          sem_acervo: true
