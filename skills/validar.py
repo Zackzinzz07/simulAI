@@ -481,6 +481,7 @@ def _validar_questao_gerada(
     rotulo: str, item: Mapping[str, Any], res: Resultado
 ) -> dict[str, str] | None:
     _exigir_texto(item, "conteudo", rotulo, res)
+    _exigir_texto(item, "banca", rotulo, res)
     _exigir_nivel(item, "nivel_alvo", rotulo, res)
     _exigir_texto(item, "enunciado", rotulo, res)
     alternativas = _validar_alternativas(item, rotulo, res)
