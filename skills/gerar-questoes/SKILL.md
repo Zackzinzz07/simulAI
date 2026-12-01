@@ -23,7 +23,7 @@ Sem um destes itens, pare e peça o que falta.
 | Item | O que é |
 |---|---|
 | edital | YAML em `configuracoes_editais/` e o item **literal** do conteúdo programático |
-| banca | perfil em `configuracoes_bancas/`: nº de alternativas e formatos que ela usa |
+| banca | nome da banca e o perfil dela em `configuracoes_bancas/` (formato, nº de alternativas, densidade do enunciado). Ver **Estilo da banca** abaixo |
 | nivel | 1, 2 ou 3, pelos critérios de `docs/niveis.md` |
 | quantidade | quantas questões |
 | fonte | apostila, lei ou manual onde o gabarito se prova. **SEM FONTE NÃO GERA** |
@@ -37,10 +37,21 @@ Quando não gerar:
 
 Modelos, fontes e questões reais ficam só na máquina de quem usa. Não vão para o git.
 
+## Estilo da banca (regra obrigatória)
+
+Toda questão gerada segue o estilo da banca do edital. Estilo da banca não é enfeite: é o que faz a questão parecer de prova e não de quiz.
+
+1. **Abra o perfil da banca** (`configuracoes_bancas/<banca>.yaml`) e o edital (`formato`, `opcoes`) antes de escrever. Dali saem o formato (múltipla escolha de 4 ou 5 alternativas, ou Certo/Errado), o número de alternativas e a densidade do enunciado (`densidade_texto`).
+2. **Aprenda o jeito de cobrar nos `modelos`**: como a banca abre o enunciado, que formatos de nível 2 e 3 ela usa (afirmativas, caso prático, "exceto"), como escreve as alternativas. Copie o jeito, nunca o texto.
+3. **O que o estilo da banca decide:** formato, número de alternativas, densidade e tom do enunciado, tipo de cobrança. **O que ele não decide:** nível (vem de `docs/niveis.md`), gabarito e prova do gabarito (vêm da fonte). Estilo nunca justifica um gabarito sem trecho da fonte.
+4. **O estilo visual do PDF** (`simulados/estilos/`: colunas, fonte, margens, cabeçalho) cuida só do layout. Ele não muda o texto da questão e não substitui o perfil da banca.
+5. **Banca sem perfil em `configuracoes_bancas/` não gera sem aviso.** Use só o que o edital fixa (formato e nº de alternativas), diga no início da resposta que o estilo de cobrança não foi calibrado e peça `modelos` reais da banca. Hoje não têm perfil: Cesgranrio (a banca do IBGE), Quadrix e outras.
+6. **Cada questão leva o campo `banca`** com o nome da banca cujo estilo foi seguido. Um lote mistura bancas só se o pedido mandar.
+
 ## Método
 
 1. **Mapear as confusões.** Leia a fonte e liste o que o candidato confunde neste conteúdo: conceitos vizinhos, exceções, prazos, quem faz o quê. Cada alternativa errada vai explorar **uma** dessas confusões.
-2. **Escolher o formato pelo nível**, conforme a tabela de `docs/niveis.md`. Nível 3 é caso prático ou afirmativas que cruzam dois conceitos. Uma questão longa não é nível 3 por ser longa.
+2. **Escolher o formato pelo nível**, conforme a tabela de `docs/niveis.md`, dentro do que a banca usa (seção **Estilo da banca**). Nível 3 é caso prático ou afirmativas que cruzam dois conceitos. Uma questão longa não é nível 3 por ser longa.
 3. **Sortear o gabarito antes de escrever.** Distribua as letras do lote de forma equilibrada e escreva a certa na letra sorteada. Assim o lote não vicia em B ou C.
 4. **Escrever o enunciado sem entregar a resposta.** Não defina o termo que a certa nomeia. Não repita palavras que só aparecem na certa. Um enunciado que entrega a resposta rebaixa a questão para nível 1, qualquer que seja o nível pedido.
 5. **Escrever as alternativas.**
@@ -59,6 +70,7 @@ Só JSON, uma lista. Cada item:
 ```json
 {
   "conteudo": "item literal do conteúdo programático",
+  "banca": "Cesgranrio",
   "nivel_alvo": 1,
   "enunciado": "Para o Censo Agropecuário, a criação de animais para produção de carne ou leite é classificada como atividade:",
   "alternativas": {
@@ -84,6 +96,7 @@ Só JSON, uma lista. Cada item:
 }
 ```
 
+- `banca`: nome da banca cujo estilo foi seguido (obrigatório; o validador exige texto não vazio).
 - `alternativas`: A a D ou A a E, conforme a banca. Todas com texto.
 - `confusoes`: uma entrada por alternativa errada, sem a letra do gabarito.
 - `origem` é sempre `gerada_ia`. Questão gerada por IA tem selo próprio e nunca se apresenta como prova real.
@@ -99,7 +112,7 @@ Resultado de agente é hipótese até ser verificado.
    ```
 
    Erro reprova o lote e volta para correção. Aviso (tamanho desigual, certa a mais longa, letra repetida demais) pede revisão: corrija ou justifique.
-2. **Revisor cego de outra família de modelo.** Ele recebe enunciado, alternativas e a fonte, **sem o gabarito**, e responde. Reprova a questão se errar, se achar duas corretas ou se apontar ambiguidade.
+2. **Revisor cego de outra família de modelo.** Ele recebe enunciado, alternativas e a fonte, **sem o gabarito**, e responde. Reprova a questão se errar, se achar duas corretas ou se apontar ambiguidade. Também reprova se o formato ou o número de alternativas fugir do estilo da banca.
 3. Só a questão aprovada entra, e entra com o selo de questão gerada por IA.
 
 Mudança no jeito de gerar (este método, prompt, modelo) só entra se o placar melhorar (`placar/`).
