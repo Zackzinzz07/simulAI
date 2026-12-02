@@ -1,0 +1,235 @@
+# Perfil de cobrança — IBADE
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (2538 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+ibade:
+  nome_banca: IBADE
+  fonte_do_perfil:
+    questoes: 2538
+    fontes:
+      pci: 2293
+      prova_pdf: 162
+      qconcursos: 79
+      quadrix_pdf: 4
+    grupos_distribuicao:
+      lingua_portuguesa: 242
+      matematica_raciocinio: 135
+      informatica: 273
+      direito: 324
+      conhecimentos_especificos: 1564
+    anos_min: 2019
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (62% em 'conhecimentos_especificos'
+      e 93% de agregadores) e pode não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 2538
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 3
+      5: 2535
+    usa_exceto: true
+    exceto: 0.0138
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 86
+      alternativa: 687
+      assertiva: 7
+      item: 62
+    enunciado_mediana_chars: 203
+    enunciado_p90_chars: 547
+    alternativa_media_chars: 63
+    com_texto_base: 0.0169
+    negativa: 0.0292
+    afirmativas_i_ii_iii: 0.0642
+    verdadeiro_falso: 0.0079
+    lacuna: 0.0268
+    caso_pratico: 0.0303
+    enunciado_termina_em:
+      pergunta: 0.2478
+      frase_incompleta: 0.5225
+    aberturas_comuns:
+    - De acordo com
+    - Assinale a alternativa
+    - Qual das seguintes
+    - No que concerne
+    - Qual é a
+    - Considere a seguinte
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 242
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 242
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 1
+        5: 241
+      enunciado_mediana_chars: 126
+      enunciado_p90_chars: 360
+      alternativa_media_chars: 38
+      com_texto_base: 0.1777
+      exceto: 0.0041
+      negativa: 0.0372
+      afirmativas_i_ii_iii: 0.0413
+      verdadeiro_falso: 0.0041
+      lacuna: 0.0702
+      caso_pratico: 0.0331
+      enunciado_termina_em:
+        pergunta: 0.1074
+        frase_incompleta: 0.4339
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 18
+        alternativa: 97
+        assertiva: 0
+        item: 5
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Identifique a alternativa
+      - Assinale a opção
+      - Considere a frase
+      - Considere as frases
+      - Leia o excerto
+    matematica_raciocinio:
+      questoes: 135
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 135
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 135
+      enunciado_mediana_chars: 177
+      enunciado_p90_chars: 349
+      alternativa_media_chars: 18
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0222
+      verdadeiro_falso: 0.0
+      lacuna: 0.0222
+      caso_pratico: 0.1111
+      enunciado_termina_em:
+        pergunta: 0.4741
+        frase_incompleta: 0.3556
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 13
+        assertiva: 0
+        item: 3
+      aberturas_comuns:
+      - Observe a sequência
+      - Qual é o
+      - Considere as seguintes
+      - Qual o número
+      - É uma medida
+      - Considere as premissas
+    informatica:
+      questoes: 273
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 273
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 273
+      enunciado_mediana_chars: 176
+      enunciado_p90_chars: 391
+      alternativa_media_chars: 38
+      com_texto_base: 0.0
+      exceto: 0.011
+      negativa: 0.0403
+      afirmativas_i_ii_iii: 0.0623
+      verdadeiro_falso: 0.0073
+      lacuna: 0.0037
+      caso_pratico: 0.0183
+      enunciado_termina_em:
+        pergunta: 0.4066
+        frase_incompleta: 0.4396
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 16
+        alternativa: 59
+        assertiva: 1
+        item: 5
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Qual é a
+      - Qual é o
+      - Um analista de
+      - Julgue as sentenças
+      - Qual das seguintes
+    direito:
+      questoes: 324
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 324
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 324
+      enunciado_mediana_chars: 200
+      enunciado_p90_chars: 471
+      alternativa_media_chars: 85
+      com_texto_base: 0.0
+      exceto: 0.0154
+      negativa: 0.034
+      afirmativas_i_ii_iii: 0.0309
+      verdadeiro_falso: 0.0031
+      lacuna: 0.037
+      caso_pratico: 0.0185
+      enunciado_termina_em:
+        pergunta: 0.2407
+        frase_incompleta: 0.4877
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 8
+        alternativa: 99
+        assertiva: 1
+        item: 5
+      aberturas_comuns:
+      - De acordo com
+      - A Lei nº
+      - Assinale a alternativa
+      - A Lei de
+      - Qual das seguintes
+      - A Norma Regulamentadora
+    conhecimentos_especificos:
+      questoes: 1564
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 1564
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 2
+        5: 1562
+      enunciado_mediana_chars: 225
+      enunciado_p90_chars: 625
+      alternativa_media_chars: 70
+      com_texto_base: 0.0
+      exceto: 0.0166
+      negativa: 0.0275
+      afirmativas_i_ii_iii: 0.0786
+      verdadeiro_falso: 0.0102
+      lacuna: 0.0224
+      caso_pratico: 0.0275
+      enunciado_termina_em:
+        pergunta: 0.2238
+        frase_incompleta: 0.5723
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 41
+        alternativa: 419
+        assertiva: 5
+        item: 44
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - No que concerne
+      - Qual das seguintes
+      - Considere a seguinte
+      - A Política Nacional

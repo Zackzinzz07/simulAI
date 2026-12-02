@@ -1,0 +1,238 @@
+# Perfil de cobrança — Fundação VUNESP
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (3118 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+vunesp:
+  nome_banca: Fundação VUNESP
+  fonte_do_perfil:
+    questoes: 3118
+    fontes:
+      pci: 2195
+      prova_pdf: 37
+      qconcursos: 885
+      quadrix_pdf: 1
+    grupos_distribuicao:
+      lingua_portuguesa: 184
+      matematica_raciocinio: 98
+      informatica: 125
+      direito: 571
+      conhecimentos_especificos: 2140
+    anos_min: 2009
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (69% em 'conhecimentos_especificos'
+      e 99% de agregadores) e pode não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 3118
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 158
+      5: 2960
+    usa_exceto: true
+    exceto: 0.0003
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 23
+      alternativa: 703
+      assertiva: 2
+      item: 29
+    enunciado_mediana_chars: 236
+    enunciado_p90_chars: 552
+    alternativa_media_chars: 74
+    com_texto_base: 0.0372
+    negativa: 0.0006
+    afirmativas_i_ii_iii: 0.0038
+    verdadeiro_falso: 0.0
+    lacuna: 0.0215
+    caso_pratico: 0.0625
+    enunciado_termina_em:
+      pergunta: 0.0988
+      frase_incompleta: 0.6735
+    aberturas_comuns:
+    - Assinale a alternativa
+    - De acordo com
+    - Paciente do sexo
+    - Em relação à
+    - Nos termos da
+    - Em relação ao
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 184
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 184
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 3
+        5: 181
+      enunciado_mediana_chars: 124
+      enunciado_p90_chars: 334
+      alternativa_media_chars: 77
+      com_texto_base: 0.3696
+      exceto: 0.0
+      negativa: 0.0054
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0435
+      caso_pratico: 0.0054
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.7554
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 47
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - De acordo com
+      - Está em conformidade
+      - A partir da
+      - É correto afirmar
+      - Os termos destacados
+    matematica_raciocinio:
+      questoes: 98
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 98
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 2
+        5: 96
+      enunciado_mediana_chars: 282
+      enunciado_p90_chars: 568
+      alternativa_media_chars: 17
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0306
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0816
+      enunciado_termina_em:
+        pergunta: 0.051
+        frase_incompleta: 0.9082
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 7
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Considere a sequência
+      - Considere a seguinte
+      - Determinado carro consome
+      - Considerando que as
+      - Um comerciante comprou
+      - Em um lote
+    informatica:
+      questoes: 125
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 125
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 1
+        5: 124
+      enunciado_mediana_chars: 222
+      enunciado_p90_chars: 502
+      alternativa_media_chars: 51
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.016
+      verdadeiro_falso: 0.0
+      lacuna: 0.04
+      caso_pratico: 0.024
+      enunciado_termina_em:
+        pergunta: 0.008
+        frase_incompleta: 0.672
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 7
+        alternativa: 43
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Um usuário do
+      - Considere a seguinte
+      - No modelo relacional
+      - Um usuário deseja
+      - Um usuário por
+    direito:
+      questoes: 571
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 571
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 26
+        5: 545
+      enunciado_mediana_chars: 213
+      enunciado_p90_chars: 531
+      alternativa_media_chars: 110
+      com_texto_base: 0.0088
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0018
+      verdadeiro_falso: 0.0
+      lacuna: 0.0245
+      caso_pratico: 0.2119
+      enunciado_termina_em:
+        pergunta: 0.0123
+        frase_incompleta: 0.7373
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 143
+        assertiva: 1
+        item: 3
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - Nos termos da
+      - Nos termos do
+      - No que diz
+      - A respeito da
+    conhecimentos_especificos:
+      questoes: 2140
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 2140
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 126
+        5: 2014
+      enunciado_mediana_chars: 249
+      enunciado_p90_chars: 574
+      alternativa_media_chars: 68
+      com_texto_base: 0.0201
+      exceto: 0.0005
+      negativa: 0.0005
+      afirmativas_i_ii_iii: 0.0028
+      verdadeiro_falso: 0.0
+      lacuna: 0.0187
+      caso_pratico: 0.029
+      enunciado_termina_em:
+        pergunta: 0.1379
+        frase_incompleta: 0.6388
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 14
+        alternativa: 463
+        assertiva: 1
+        item: 24
+      aberturas_comuns:
+      - Assinale a alternativa
+      - De acordo com
+      - Paciente do sexo
+      - Em relação à
+      - Em relação ao
+      - Um paciente de

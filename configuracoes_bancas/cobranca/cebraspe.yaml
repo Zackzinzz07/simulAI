@@ -1,0 +1,235 @@
+# Perfil de cobrança — CEBRASPE (Cespe)
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (2343 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+cebraspe:
+  nome_banca: CEBRASPE (Cespe)
+  fonte_do_perfil:
+    questoes: 2343
+    fontes:
+      pci: 790
+      qconcursos: 1553
+    grupos_distribuicao:
+      lingua_portuguesa: 120
+      matematica_raciocinio: 31
+      informatica: 100
+      direito: 832
+      conhecimentos_especificos: 1260
+    anos_min: 2002
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Certo/Errado
+    formato: certo_errado
+    formatos_distribuicao:
+      multipla_escolha: 1129
+      certo_errado: 1214
+    alternativas_distribuicao:
+      4: 229
+      5: 900
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: item
+    palavras_de_comando_contagem:
+      opção: 634
+      alternativa: 5
+      assertiva: 24
+      item: 1197
+    enunciado_mediana_chars: 264
+    enunciado_p90_chars: 495
+    alternativa_media_chars: 78
+    com_texto_base: 0.111
+    negativa: 0.0
+    afirmativas_i_ii_iii: 0.0004
+    verdadeiro_falso: 0.0004
+    lacuna: 0.0009
+    caso_pratico: 0.0252
+    enunciado_termina_em:
+      pergunta: 0.0
+      frase_incompleta: 0.213
+    aberturas_comuns:
+    - Julgue o item
+    - No que se
+    - Assinale a opção
+    - No que diz
+    - No que concerne
+    - Julgue o próximo
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 120
+      formato: certo_errado
+      formatos_distribuicao:
+        multipla_escolha: 31
+        certo_errado: 89
+      alternativas_distribuicao:
+        5: 31
+      enunciado_mediana_chars: 282
+      enunciado_p90_chars: 468
+      alternativa_media_chars: 64
+      com_texto_base: 0.9333
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.1417
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 15
+        alternativa: 0
+        assertiva: 0
+        item: 92
+      aberturas_comuns:
+      - Julgue o item
+      - No que concerne
+      - Considerando aspectos linguísticos
+      - Julgue o próximo
+      - Julgue o seguinte
+      - Em relação a
+    matematica_raciocinio:
+      questoes: 31
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 24
+        certo_errado: 7
+      alternativas_distribuicao:
+        4: 3
+        5: 21
+      enunciado_mediana_chars: 256
+      enunciado_p90_chars: 581
+      alternativa_media_chars: 36
+      com_texto_base: 0.1613
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.129
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.4516
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 10
+        alternativa: 0
+        assertiva: 0
+        item: 7
+      aberturas_comuns:
+      - Com base nessas
+      - Considerando a teoria
+      - Três pessoas entraram
+      - Se uma torneira
+      - A adição de
+      - Considere que um
+    informatica:
+      questoes: 100
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 64
+        certo_errado: 36
+      alternativas_distribuicao:
+        4: 31
+        5: 33
+      enunciado_mediana_chars: 232
+      enunciado_p90_chars: 413
+      alternativa_media_chars: 36
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.02
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.49
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 16
+        alternativa: 0
+        assertiva: 0
+        item: 39
+      aberturas_comuns:
+      - Julgue o próximo
+      - No que se
+      - Acerca da inteligência
+      - Julgue o item
+      - A respeito de
+      - Assinale a opção
+    direito:
+      questoes: 832
+      formato: certo_errado
+      formatos_distribuicao:
+        multipla_escolha: 338
+        certo_errado: 494
+      alternativas_distribuicao:
+        4: 39
+        5: 299
+      enunciado_mediana_chars: 286
+      enunciado_p90_chars: 550
+      alternativa_media_chars: 100
+      com_texto_base: 0.131
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0012
+      verdadeiro_falso: 0.0
+      lacuna: 0.0012
+      caso_pratico: 0.0481
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.1454
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 217
+        alternativa: 1
+        assertiva: 24
+        item: 433
+      aberturas_comuns:
+      - Julgue o item
+      - De acordo com
+      - Assinale a opção
+      - À luz do
+      - No que se
+      - A respeito da
+    conhecimentos_especificos:
+      questoes: 1260
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 672
+        certo_errado: 588
+      alternativas_distribuicao:
+        4: 156
+        5: 516
+      enunciado_mediana_chars: 254
+      enunciado_p90_chars: 467
+      alternativa_media_chars: 71
+      com_texto_base: 0.027
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0008
+      lacuna: 0.0008
+      caso_pratico: 0.0103
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.2365
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 376
+        alternativa: 4
+        assertiva: 0
+        item: 626
+      aberturas_comuns:
+      - No que se
+      - Julgue o item
+      - Assinale a opção
+      - No que diz
+      - No que concerne
+      - A respeito de

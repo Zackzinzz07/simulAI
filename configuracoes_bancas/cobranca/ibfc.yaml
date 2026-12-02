@@ -1,0 +1,240 @@
+# Perfil de cobrança — Instituto Brasileiro de Formação e Capacitação (IBFC)
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (1595 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+ibfc:
+  nome_banca: Instituto Brasileiro de Formação e Capacitação (IBFC)
+  fonte_do_perfil:
+    questoes: 1595
+    fontes:
+      pci: 1493
+      prova_pdf: 53
+      qconcursos: 46
+      quadrix_pdf: 3
+    grupos_distribuicao:
+      lingua_portuguesa: 111
+      matematica_raciocinio: 98
+      informatica: 230
+      direito: 172
+      conhecimentos_especificos: 984
+    anos_min: 2017
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (62% em 'conhecimentos_especificos'
+      e 96% de agregadores) e pode não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 1595
+      certo_errado: 0
+    alternativas_distribuicao:
+      3: 1
+      4: 495
+      5: 1099
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 15
+      alternativa: 1222
+      assertiva: 2
+      item: 17
+    enunciado_mediana_chars: 217
+    enunciado_p90_chars: 511
+    alternativa_media_chars: 48
+    com_texto_base: 0.0094
+    negativa: 0.0069
+    afirmativas_i_ii_iii: 0.0583
+    verdadeiro_falso: 0.037
+    lacuna: 0.1392
+    caso_pratico: 0.0157
+    enunciado_termina_em:
+      pergunta: 0.0
+      frase_incompleta: 0.2351
+    aberturas_comuns:
+    - Assinale a alternativa
+    - De acordo com
+    - Analise as afirmativas
+    - Em relação à
+    - Em relação a
+    - Em relação aos
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 111
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 111
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 59
+        5: 52
+      enunciado_mediana_chars: 133
+      enunciado_p90_chars: 321
+      alternativa_media_chars: 47
+      com_texto_base: 0.1351
+      exceto: 0.0
+      negativa: 0.018
+      afirmativas_i_ii_iii: 0.0541
+      verdadeiro_falso: 0.0
+      lacuna: 0.2523
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.3243
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 82
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - O Manual de
+      - Leia os versos
+      - Em relação à
+      - De acordo com
+      - Analise a função
+    matematica_raciocinio:
+      questoes: 98
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 98
+        certo_errado: 0
+      alternativas_distribuicao:
+        3: 1
+        4: 50
+        5: 47
+      enunciado_mediana_chars: 192
+      enunciado_p90_chars: 360
+      alternativa_media_chars: 19
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0204
+      lacuna: 0.0204
+      caso_pratico: 0.0816
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.4082
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 59
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Apresenta-se a seguinte
+      - Ana esqueceu a
+      - Um dos conectivos
+      - O total de
+      - Analise a tabela
+    informatica:
+      questoes: 230
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 230
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 186
+        5: 44
+      enunciado_mediana_chars: 218
+      enunciado_p90_chars: 428
+      alternativa_media_chars: 31
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0043
+      afirmativas_i_ii_iii: 0.0043
+      verdadeiro_falso: 0.0783
+      lacuna: 0.0739
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.2391
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 4
+        alternativa: 166
+        assertiva: 0
+        item: 4
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Analise as afirmativas
+      - Quanto aos conceitos
+      - Analise o código
+      - Leia atentamente os
+      - O sistema operacional
+    direito:
+      questoes: 172
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 172
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 89
+        5: 83
+      enunciado_mediana_chars: 234
+      enunciado_p90_chars: 700
+      alternativa_media_chars: 73
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0058
+      afirmativas_i_ii_iii: 0.1105
+      verdadeiro_falso: 0.0465
+      lacuna: 0.1105
+      caso_pratico: 0.0407
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.3488
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 122
+        assertiva: 1
+        item: 5
+      aberturas_comuns:
+      - Assinale a alternativa
+      - De acordo com
+      - Segundo a Lei
+      - A Lei nº
+      - A respeito da
+      - Observando o que
+    conhecimentos_especificos:
+      questoes: 984
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 984
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 111
+        5: 873
+      enunciado_mediana_chars: 229
+      enunciado_p90_chars: 543
+      alternativa_media_chars: 50
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0071
+      afirmativas_i_ii_iii: 0.0681
+      verdadeiro_falso: 0.0315
+      lacuna: 0.1585
+      caso_pratico: 0.0102
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.187
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 9
+        alternativa: 793
+        assertiva: 1
+        item: 5
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Analise as afirmativas
+      - De acordo com
+      - Em relação a
+      - Em relação à
+      - Em relação aos

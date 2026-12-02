@@ -1,0 +1,238 @@
+# Perfil de cobrança — FUNDATEC
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (8965 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+fundatec:
+  nome_banca: FUNDATEC
+  fonte_do_perfil:
+    questoes: 8965
+    fontes:
+      pci: 7107
+      prova_pdf: 76
+      qconcursos: 1772
+      quadrix_pdf: 10
+    grupos_distribuicao:
+      lingua_portuguesa: 862
+      matematica_raciocinio: 693
+      informatica: 636
+      direito: 2012
+      conhecimentos_especificos: 4762
+    anos_min: 2014
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (99% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 8965
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 1273
+      5: 7692
+    usa_exceto: true
+    exceto: 0.0578
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 91
+      alternativa: 2717
+      assertiva: 840
+      item: 70
+    enunciado_mediana_chars: 228
+    enunciado_p90_chars: 625
+    alternativa_media_chars: 48
+    com_texto_base: 0.0423
+    negativa: 0.09
+    afirmativas_i_ii_iii: 0.121
+    verdadeiro_falso: 0.0268
+    lacuna: 0.0659
+    caso_pratico: 0.0422
+    enunciado_termina_em:
+      pergunta: 0.3398
+      frase_incompleta: 0.3646
+    aberturas_comuns:
+    - De acordo com
+    - Assinale a alternativa
+    - Em relação à
+    - Em relação ao
+    - Conforme a Lei
+    - Com base na
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 862
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 862
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 237
+        5: 625
+      enunciado_mediana_chars: 146
+      enunciado_p90_chars: 470
+      alternativa_media_chars: 25
+      com_texto_base: 0.4084
+      exceto: 0.0232
+      negativa: 0.1009
+      afirmativas_i_ii_iii: 0.0905
+      verdadeiro_falso: 0.0255
+      lacuna: 0.0824
+      caso_pratico: 0.0093
+      enunciado_termina_em:
+        pergunta: 0.2784
+        frase_incompleta: 0.2529
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 398
+        assertiva: 79
+        item: 3
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Qual das palavras
+      - Considerando o fragmento
+      - Considerando o trecho
+      - Com base no
+      - Considerando o emprego
+    matematica_raciocinio:
+      questoes: 693
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 693
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 63
+        5: 630
+      enunciado_mediana_chars: 166
+      enunciado_p90_chars: 360
+      alternativa_media_chars: 15
+      com_texto_base: 0.0029
+      exceto: 0.0
+      negativa: 0.0274
+      afirmativas_i_ii_iii: 0.0317
+      verdadeiro_falso: 0.0202
+      lacuna: 0.0043
+      caso_pratico: 0.1371
+      enunciado_termina_em:
+        pergunta: 0.4488
+        frase_incompleta: 0.4199
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 75
+        assertiva: 20
+        item: 4
+      aberturas_comuns:
+      - A negação da
+      - Assinale a alternativa
+      - Qual é o
+      - Qual é a
+      - Analise a seguinte
+      - Qual dos números
+    informatica:
+      questoes: 636
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 636
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 41
+        5: 595
+      enunciado_mediana_chars: 217
+      enunciado_p90_chars: 608
+      alternativa_media_chars: 38
+      com_texto_base: 0.0
+      exceto: 0.0472
+      negativa: 0.0519
+      afirmativas_i_ii_iii: 0.1022
+      verdadeiro_falso: 0.0346
+      lacuna: 0.0535
+      caso_pratico: 0.0157
+      enunciado_termina_em:
+        pergunta: 0.3742
+        frase_incompleta: 0.3553
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 47
+        alternativa: 165
+        assertiva: 73
+        item: 13
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Analise as assertivas
+      - No Microsoft Word
+      - Em relação à
+      - No Microsoft Excel
+      - Qual é a
+    direito:
+      questoes: 2012
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 2012
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 251
+        5: 1761
+      enunciado_mediana_chars: 261
+      enunciado_p90_chars: 679
+      alternativa_media_chars: 53
+      com_texto_base: 0.005
+      exceto: 0.075
+      negativa: 0.0711
+      afirmativas_i_ii_iii: 0.164
+      verdadeiro_falso: 0.0383
+      lacuna: 0.1024
+      caso_pratico: 0.0974
+      enunciado_termina_em:
+        pergunta: 0.2599
+        frase_incompleta: 0.4404
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 6
+        alternativa: 595
+        assertiva: 234
+        item: 10
+      aberturas_comuns:
+      - De acordo com
+      - Conforme a Lei
+      - Com base na
+      - Com base no
+      - Conforme a Constituição
+      - Segundo a Lei
+    conhecimentos_especificos:
+      questoes: 4762
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 4762
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 681
+        5: 4081
+      enunciado_mediana_chars: 250
+      enunciado_p90_chars: 663
+      alternativa_media_chars: 56
+      com_texto_base: 0.0031
+      exceto: 0.0666
+      negativa: 0.1102
+      afirmativas_i_ii_iii: 0.1239
+      verdadeiro_falso: 0.022
+      lacuna: 0.0582
+      caso_pratico: 0.0145
+      enunciado_termina_em:
+        pergunta: 0.3641
+        frase_incompleta: 0.3461
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 34
+        alternativa: 1484
+        assertiva: 434
+        item: 40
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - Em relação à
+      - Em relação ao
+      - Qual é o
+      - Qual é a

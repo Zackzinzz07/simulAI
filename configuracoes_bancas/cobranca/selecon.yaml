@@ -1,0 +1,240 @@
+# Perfil de cobrança — Instituto Selecon
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (969 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+selecon:
+  nome_banca: Instituto Selecon
+  fonte_do_perfil:
+    questoes: 969
+    fontes:
+      pci: 836
+      prova_pdf: 8
+      qconcursos: 120
+      quadrix_pdf: 5
+    grupos_distribuicao:
+      lingua_portuguesa: 76
+      matematica_raciocinio: 63
+      informatica: 93
+      direito: 208
+      conhecimentos_especificos: 529
+    anos_min: 2022
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (99% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 969
+      certo_errado: 0
+    alternativas_distribuicao:
+      3: 1
+      4: 900
+      5: 68
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 2
+      alternativa: 12
+      assertiva: 1
+      item: 5
+    enunciado_mediana_chars: 215
+    enunciado_p90_chars: 436
+    alternativa_media_chars: 49
+    com_texto_base: 0.0361
+    negativa: 0.0
+    afirmativas_i_ii_iii: 0.0041
+    verdadeiro_falso: 0.0
+    lacuna: 0.0041
+    caso_pratico: 0.0413
+    enunciado_termina_em:
+      pergunta: 0.0021
+      frase_incompleta: 0.9938
+    aberturas_comuns:
+    - De acordo com
+    - Um usuário de
+    - Um usuário do
+    - A Lei n.º
+    - No uso dos
+    - Com base na
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 76
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 76
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 70
+        5: 6
+      enunciado_mediana_chars: 147
+      enunciado_p90_chars: 260
+      alternativa_media_chars: 42
+      com_texto_base: 0.4605
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0395
+      caso_pratico: 0.0263
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.9868
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 5
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - No trecho Mas
+      - A única alternativa
+      - As empresas entenderam
+      - A redação oficial
+      - No trecho O
+      - Ao afirmar que
+    matematica_raciocinio:
+      questoes: 63
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 63
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 62
+        5: 1
+      enunciado_mediana_chars: 233
+      enunciado_p90_chars: 317
+      alternativa_media_chars: 10
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.1905
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 1.0
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Os agentes de
+      - Renan dividiu a
+      - Uma criança consegue
+      - Uma empresa faz
+      - Pedro é padeiro
+      - Um número N
+    informatica:
+      questoes: 93
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 93
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 77
+        5: 16
+      enunciado_mediana_chars: 303
+      enunciado_p90_chars: 708
+      alternativa_media_chars: 29
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0323
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.9785
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 1
+        assertiva: 0
+        item: 3
+      aberturas_comuns:
+      - Um usuário de
+      - Um usuário do
+      - No uso dos
+      - No que se
+      - Caso um usuário
+      - Um desenvolvedor de
+    direito:
+      questoes: 208
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 208
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 180
+        5: 28
+      enunciado_mediana_chars: 215
+      enunciado_p90_chars: 420
+      alternativa_media_chars: 51
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0048
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0288
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 1.0
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - De acordo com
+      - A Lei n.º
+      - O Estatuto dos
+      - No que diz
+      - O Estatuto da
+      - Conforme a Lei
+    conhecimentos_especificos:
+      questoes: 529
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 529
+        certo_errado: 0
+      alternativas_distribuicao:
+        3: 1
+        4: 511
+        5: 17
+      enunciado_mediana_chars: 215
+      enunciado_p90_chars: 425
+      alternativa_media_chars: 57
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0019
+      caso_pratico: 0.0378
+      enunciado_termina_em:
+        pergunta: 0.0038
+        frase_incompleta: 0.9943
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 6
+        assertiva: 1
+        item: 1
+      aberturas_comuns:
+      - De acordo com
+      - A Norma Operacional
+      - Um conjunto de
+      - A empresa apresentou
+      - A Lei n.º
+      - O tratamento de

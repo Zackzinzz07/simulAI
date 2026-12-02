@@ -1,0 +1,227 @@
+# Perfil de cobrança — Instituto Americano de Desenvolvimento (IADES)
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (257 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+iades:
+  nome_banca: Instituto Americano de Desenvolvimento (IADES)
+  fonte_do_perfil:
+    questoes: 257
+    fontes:
+      pci: 57
+      qconcursos: 199
+      quadrix_pdf: 1
+    grupos_distribuicao:
+      lingua_portuguesa: 96
+      matematica_raciocinio: 1
+      informatica: 4
+      direito: 54
+      conhecimentos_especificos: 102
+    anos_min: 2013
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Certo/Errado
+    formato: certo_errado
+    formatos_distribuicao:
+      multipla_escolha: 90
+      certo_errado: 167
+    alternativas_distribuicao:
+      4: 32
+      5: 58
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 0
+      alternativa: 49
+      assertiva: 0
+      item: 7
+    enunciado_mediana_chars: 153
+    enunciado_p90_chars: 364
+    alternativa_media_chars: 59
+    com_texto_base: 0.6148
+    negativa: 0.0
+    afirmativas_i_ii_iii: 0.0
+    verdadeiro_falso: 0.0
+    lacuna: 0.0117
+    caso_pratico: 0.0272
+    enunciado_termina_em:
+      pergunta: 0.0584
+      frase_incompleta: 0.1556
+    aberturas_comuns:
+    - Com base no
+    - Um paciente de
+    - Uma paciente de
+    - O uso de
+    - De acordo com
+    - Assinale a alternativa
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 96
+      formato: certo_errado
+      formatos_distribuicao:
+        multipla_escolha: 3
+        certo_errado: 93
+      alternativas_distribuicao:
+        5: 3
+      enunciado_mediana_chars: 132
+      enunciado_p90_chars: 248
+      alternativa_media_chars: 9
+      com_texto_base: 0.9583
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.0833
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 4
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - As tecnologias digitais
+      - O autor do
+      - A utilização de
+      - O uso de
+      - O sujeito gramatical
+      - O multiculturalismo é
+    matematica_raciocinio:
+      questoes: 1
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 1
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 1
+      enunciado_mediana_chars: 204
+      enunciado_p90_chars: 204
+      alternativa_media_chars: 3
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 1.0
+        frase_incompleta: 0.0
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Considere uma operação
+    informatica:
+      questoes: 4
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 3
+        certo_errado: 1
+      alternativas_distribuicao:
+        5: 3
+      enunciado_mediana_chars: 126
+      enunciado_p90_chars: 147
+      alternativa_media_chars: 59
+      com_texto_base: 0.25
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.25
+        frase_incompleta: 0.25
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 1
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Conforme o Manual
+      - Qual método em
+      - O protocolo SPI
+      - A técnica de
+    direito:
+      questoes: 54
+      formato: certo_errado
+      formatos_distribuicao:
+        multipla_escolha: 22
+        certo_errado: 32
+      alternativas_distribuicao:
+        4: 1
+        5: 21
+      enunciado_mediana_chars: 196
+      enunciado_p90_chars: 360
+      alternativa_media_chars: 96
+      com_texto_base: 0.5
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0185
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.0926
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 18
+        assertiva: 0
+        item: 5
+      aberturas_comuns:
+      - Com base no
+      - A Lei Estadual
+      - No que se
+      - Acerca dos princípios
+      - O diálogo competitivo
+      - No que concerne
+    conhecimentos_especificos:
+      questoes: 102
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 61
+        certo_errado: 41
+      alternativas_distribuicao:
+        4: 31
+        5: 30
+      enunciado_mediana_chars: 172
+      enunciado_p90_chars: 534
+      alternativa_media_chars: 60
+      com_texto_base: 0.3725
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0294
+      caso_pratico: 0.0588
+      enunciado_termina_em:
+        pergunta: 0.1275
+        frase_incompleta: 0.2549
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 26
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Um paciente de
+      - Uma paciente de
+      - De acordo com
+      - A respeito do
+      - O orçamento público
+      - Na gestão por

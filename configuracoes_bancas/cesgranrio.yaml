@@ -6,10 +6,27 @@
 # chave oficial. As provas não estão no repositório; só as medidas.
 # Contagem em 02/12/2026. Ao acrescentar provas, refazer as medidas.
 #
-# Sem estilo_visual: o layout do caderno ainda não foi medido, e o gerador
-# de PDF (simulados/gerador_multibanca.py) não registra esta banca.
+# estilo_visual observado nas primeiras páginas de caderno oficial da banca
+# (provas_pdf/estilo_ref/cesgranrio2010_recenseador-1.png a -3.png).
 cesgranrio:
   nome_oficial: "Fundação Cesgranrio"
+  estilo_visual:
+    fonte_titulo: "Arial / Helvetica Bold, 11pt-14pt (sem serifa)"
+    fonte_corpo: "Arial / Helvetica, 9.5pt-10pt (sem serifa)"
+    layout_colunas: 2
+    divisor_colunas: "Linha vertical dupla fina no centro"
+    numeracao_questoes: "Número inteiro isolado em negrito acima do enunciado (ex.: 1, 2, 3)"
+    formato_alternativas: "Letra maiúscula entre parênteses: (A), (B), (C), (D), (E)"
+    cores_dominantes: ["Preto", "Branco", "Cinza Claro"]
+    elementos_graficos:
+      cabecalho: "Duas linhas horizontais paralelas (cinza espessa e preta fina) interrompidas ao centro pelo logotipo do órgão"
+      rodape: "Duas linhas horizontais paralelas interrompidas ao centro por elipse cinza com o número da página; faixa cinza clara inferior com cor de prova e gabarito"
+    margens:
+      superior_cm: 1.8
+      inferior_cm: 1.8
+      esquerda_cm: 1.5
+      direita_cm: 1.5
+    caixa_instrucoes: "Moldura contornando toda a capa, com faixa superior para órgão, tipo/cor de prova e cargo, instruções numeradas, tabela de distribuição de questões e exemplo visual de preenchimento"
   fonte_do_perfil:
     provas: 5
     questoes: 270
@@ -67,3 +84,16 @@ cesgranrio:
     - "Formato e número de alternativas: siga o edital do concurso; este perfil só serve de desempate."
     - "Copie o jeito de cobrar, nunca o texto das questões reais."
     - "Nível 2 e 3 na Cesgranrio: caso prático de campo e afirmativas I/II/III. Não use EXCETO nem V/F."
+  estrutura_disciplinas_padrao:
+    - ordem: 1
+      nome: "Língua Portuguesa"
+      quantidade_questoes: 10
+    - ordem: 2
+      nome: "Matemática"
+      quantidade_questoes: 10
+    - ordem: 3
+      nome: "Conhecimentos Gerais"
+      quantidade_questoes: 10
+    - ordem: 4
+      nome: "Conhecimentos Específicos"
+      quantidade_questoes: 20

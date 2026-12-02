@@ -1,0 +1,236 @@
+# Perfil de cobrança — Instituto AOCP
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (750 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+aocp:
+  nome_banca: Instituto AOCP
+  fonte_do_perfil:
+    questoes: 750
+    fontes:
+      pci: 233
+      qconcursos: 517
+    grupos_distribuicao:
+      lingua_portuguesa: 57
+      matematica_raciocinio: 37
+      informatica: 84
+      direito: 245
+      conhecimentos_especificos: 327
+    anos_min: 2009
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 750
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 171
+      5: 579
+    usa_exceto: true
+    exceto: 0.028
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 3
+      alternativa: 398
+      assertiva: 20
+      item: 8
+    enunciado_mediana_chars: 271
+    enunciado_p90_chars: 646
+    alternativa_media_chars: 94
+    com_texto_base: 0.072
+    negativa: 0.068
+    afirmativas_i_ii_iii: 0.044
+    verdadeiro_falso: 0.0253
+    lacuna: 0.036
+    caso_pratico: 0.04
+    enunciado_termina_em:
+      pergunta: 0.0907
+      frase_incompleta: 0.3867
+    aberturas_comuns:
+    - Assinale a alternativa
+    - De acordo com
+    - Em relação à
+    - A Lei nº
+    - Em relação ao
+    - Considere que a
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 57
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 57
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 46
+        5: 11
+      enunciado_mediana_chars: 138
+      enunciado_p90_chars: 379
+      alternativa_media_chars: 83
+      com_texto_base: 0.9474
+      exceto: 0.0526
+      negativa: 0.1053
+      afirmativas_i_ii_iii: 0.0351
+      verdadeiro_falso: 0.0351
+      lacuna: 0.2632
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0526
+        frase_incompleta: 0.3333
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 36
+        assertiva: 2
+        item: 0
+      aberturas_comuns:
+      - Assinale a alternativa
+      - A partir da
+      - Com base no
+      - No trecho O
+      - No trecho Mas
+      - Respeitando-se a norma-padrão
+    matematica_raciocinio:
+      questoes: 37
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 37
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 14
+        5: 23
+      enunciado_mediana_chars: 319
+      enunciado_p90_chars: 459
+      alternativa_media_chars: 25
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0811
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.1081
+      enunciado_termina_em:
+        pergunta: 0.2703
+        frase_incompleta: 0.5135
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 9
+        assertiva: 1
+        item: 0
+      aberturas_comuns:
+      - Considere a seguinte
+      - Considere as seguintes
+      - Na caixa de
+      - Em outubro de
+      - Uma bibliotecária de
+      - Em um trabalho
+    informatica:
+      questoes: 84
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 84
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 33
+        5: 51
+      enunciado_mediana_chars: 209
+      enunciado_p90_chars: 484
+      alternativa_media_chars: 61
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.131
+      afirmativas_i_ii_iii: 0.0119
+      verdadeiro_falso: 0.0714
+      lacuna: 0.0119
+      caso_pratico: 0.0238
+      enunciado_termina_em:
+        pergunta: 0.1905
+        frase_incompleta: 0.2381
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 49
+        assertiva: 1
+        item: 0
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Um agente de
+      - Um analista de
+      - Considerando o Aplicativo
+      - Em um Sistema
+      - Tendo em vista
+    direito:
+      questoes: 245
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 245
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 47
+        5: 198
+      enunciado_mediana_chars: 274
+      enunciado_p90_chars: 657
+      alternativa_media_chars: 113
+      com_texto_base: 0.0
+      exceto: 0.0531
+      negativa: 0.0612
+      afirmativas_i_ii_iii: 0.049
+      verdadeiro_falso: 0.0122
+      lacuna: 0.0204
+      caso_pratico: 0.0857
+      enunciado_termina_em:
+        pergunta: 0.0408
+        frase_incompleta: 0.5388
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 105
+        assertiva: 7
+        item: 2
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - Nos termos da
+      - Com base no
+      - Em relação ao
+      - A Lei nº
+    conhecimentos_especificos:
+      questoes: 327
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 327
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 31
+        5: 296
+      enunciado_mediana_chars: 300
+      enunciado_p90_chars: 689
+      alternativa_media_chars: 98
+      com_texto_base: 0.0
+      exceto: 0.0153
+      negativa: 0.0581
+      afirmativas_i_ii_iii: 0.0459
+      verdadeiro_falso: 0.0245
+      lacuna: 0.0183
+      caso_pratico: 0.0092
+      enunciado_termina_em:
+        pergunta: 0.0887
+        frase_incompleta: 0.3058
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 199
+        assertiva: 9
+        item: 6
+      aberturas_comuns:
+      - Assinale a alternativa
+      - De acordo com
+      - Considere que a
+      - A Lei nº
+      - Em relação à
+      - Preencha as lacunas

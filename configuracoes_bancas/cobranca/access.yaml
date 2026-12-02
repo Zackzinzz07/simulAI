@@ -1,0 +1,238 @@
+# Perfil de cobrança — Instituto Access
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (2418 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+access:
+  nome_banca: Instituto Access
+  fonte_do_perfil:
+    questoes: 2418
+    fontes:
+      pci: 2153
+      prova_pdf: 182
+      qconcursos: 75
+      quadrix_pdf: 8
+    grupos_distribuicao:
+      lingua_portuguesa: 179
+      matematica_raciocinio: 211
+      informatica: 425
+      direito: 370
+      conhecimentos_especificos: 1233
+    anos_min: 2022
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (92% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 2418
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 2057
+      5: 361
+    usa_exceto: true
+    exceto: 0.0041
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 67
+      alternativa: 1037
+      assertiva: 15
+      item: 36
+    enunciado_mediana_chars: 268
+    enunciado_p90_chars: 698
+    alternativa_media_chars: 64
+    com_texto_base: 0.0017
+    negativa: 0.0112
+    afirmativas_i_ii_iii: 0.043
+    verdadeiro_falso: 0.038
+    lacuna: 0.0289
+    caso_pratico: 0.0451
+    enunciado_termina_em:
+      pergunta: 0.2519
+      frase_incompleta: 0.4222
+    aberturas_comuns:
+    - Assinale a alternativa
+    - De acordo com
+    - No que se
+    - Um paciente de
+    - A Lei Orgânica
+    - Leia com atenção
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 179
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 179
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 165
+        5: 14
+      enunciado_mediana_chars: 153
+      enunciado_p90_chars: 500
+      alternativa_media_chars: 55
+      com_texto_base: 0.0223
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0447
+      verdadeiro_falso: 0.0056
+      lacuna: 0.0894
+      caso_pratico: 0.0503
+      enunciado_termina_em:
+        pergunta: 0.2123
+        frase_incompleta: 0.4022
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 95
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Leia com atenção
+      - No que se
+      - Considere a seguinte
+      - Os tipos de
+      - Com base no
+    matematica_raciocinio:
+      questoes: 211
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 211
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 192
+        5: 19
+      enunciado_mediana_chars: 300
+      enunciado_p90_chars: 660
+      alternativa_media_chars: 19
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0047
+      afirmativas_i_ii_iii: 0.019
+      verdadeiro_falso: 0.0379
+      lacuna: 0.0047
+      caso_pratico: 0.2038
+      enunciado_termina_em:
+        pergunta: 0.4976
+        frase_incompleta: 0.3507
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 33
+        assertiva: 3
+        item: 1
+      aberturas_comuns:
+      - Uma empresa de
+      - As duas afirmações
+      - Considere as seguintes
+      - Uma equipe de
+      - Em uma empresa
+      - Dadas as proposições
+    informatica:
+      questoes: 425
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 425
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 297
+        5: 128
+      enunciado_mediana_chars: 309
+      enunciado_p90_chars: 727
+      alternativa_media_chars: 58
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0024
+      afirmativas_i_ii_iii: 0.04
+      verdadeiro_falso: 0.0988
+      lacuna: 0.0118
+      caso_pratico: 0.0094
+      enunciado_termina_em:
+        pergunta: 0.2471
+        frase_incompleta: 0.4541
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 41
+        alternativa: 190
+        assertiva: 2
+        item: 5
+      aberturas_comuns:
+      - Julgue as seguintes
+      - Marque a alternativa
+      - De acordo com
+      - No que se
+      - Qual é a
+      - Assinale a alternativa
+    direito:
+      questoes: 370
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 370
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 331
+        5: 39
+      enunciado_mediana_chars: 280
+      enunciado_p90_chars: 613
+      alternativa_media_chars: 79
+      com_texto_base: 0.0
+      exceto: 0.0108
+      negativa: 0.0243
+      afirmativas_i_ii_iii: 0.0486
+      verdadeiro_falso: 0.027
+      lacuna: 0.0054
+      caso_pratico: 0.0541
+      enunciado_termina_em:
+        pergunta: 0.1243
+        frase_incompleta: 0.4973
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 6
+        alternativa: 202
+        assertiva: 1
+        item: 9
+      aberturas_comuns:
+      - De acordo com
+      - A Lei Orgânica
+      - Um servidor público
+      - A Lei nº
+      - No que se
+      - Com base na
+    conhecimentos_especificos:
+      questoes: 1233
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 1233
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 1072
+        5: 161
+      enunciado_mediana_chars: 255
+      enunciado_p90_chars: 770
+      alternativa_media_chars: 71
+      com_texto_base: 0.0
+      exceto: 0.0049
+      negativa: 0.013
+      afirmativas_i_ii_iii: 0.0462
+      verdadeiro_falso: 0.0251
+      lacuna: 0.0373
+      caso_pratico: 0.0268
+      enunciado_termina_em:
+        pergunta: 0.2555
+        frase_incompleta: 0.4039
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 15
+        alternativa: 517
+        assertiva: 9
+        item: 20
+      aberturas_comuns:
+      - Um paciente de
+      - Assinale a alternativa
+      - De acordo com
+      - No que se
+      - No contexto da
+      - A Base Nacional

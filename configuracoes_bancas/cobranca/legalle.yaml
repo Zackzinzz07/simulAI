@@ -1,0 +1,235 @@
+# Perfil de cobrança — Legalle Concursos
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (631 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+legalle:
+  nome_banca: Legalle Concursos
+  fonte_do_perfil:
+    questoes: 631
+    fontes:
+      qconcursos: 631
+    grupos_distribuicao:
+      lingua_portuguesa: 124
+      matematica_raciocinio: 21
+      informatica: 29
+      direito: 165
+      conhecimentos_especificos: 292
+    anos_min: 2021
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 631
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 465
+      5: 166
+    usa_exceto: true
+    exceto: 0.0095
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 10
+      alternativa: 173
+      assertiva: 75
+      item: 41
+    enunciado_mediana_chars: 389
+    enunciado_p90_chars: 670
+    alternativa_media_chars: 68
+    com_texto_base: 0.2425
+    negativa: 0.0697
+    afirmativas_i_ii_iii: 0.1331
+    verdadeiro_falso: 0.0301
+    lacuna: 0.0523
+    caso_pratico: 0.0143
+    enunciado_termina_em:
+      pergunta: 0.1268
+      frase_incompleta: 0.6434
+    aberturas_comuns:
+    - De acordo com
+    - Analise o texto
+    - Considere o seguinte
+    - Analise as assertivas
+    - No primeiro parágrafo
+    - A gestão de
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 124
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 124
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 104
+        5: 20
+      enunciado_mediana_chars: 208
+      enunciado_p90_chars: 553
+      alternativa_media_chars: 69
+      com_texto_base: 1.0
+      exceto: 0.0081
+      negativa: 0.0323
+      afirmativas_i_ii_iii: 0.0806
+      verdadeiro_falso: 0.0161
+      lacuna: 0.0161
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.0565
+        frase_incompleta: 0.7177
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 32
+        assertiva: 10
+        item: 0
+      aberturas_comuns:
+      - Considere o seguinte
+      - No primeiro parágrafo
+      - Considere a seguinte
+      - A respeito das
+      - Considerando a estrutura
+      - Assinale a alternativa
+    matematica_raciocinio:
+      questoes: 21
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 21
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 9
+        5: 12
+      enunciado_mediana_chars: 456
+      enunciado_p90_chars: 544
+      alternativa_media_chars: 28
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.2857
+      afirmativas_i_ii_iii: 0.0476
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0476
+      enunciado_termina_em:
+        pergunta: 0.619
+        frase_incompleta: 0.2857
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 2
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Em uma pesquisa
+      - Considere as seguintes
+      - Para a organização
+      - Os símbolos foram
+      - Um comitê especial
+      - Para disponibilizar o
+    informatica:
+      questoes: 29
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 29
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 19
+        5: 10
+      enunciado_mediana_chars: 443
+      enunciado_p90_chars: 726
+      alternativa_media_chars: 46
+      com_texto_base: 0.2069
+      exceto: 0.0
+      negativa: 0.0345
+      afirmativas_i_ii_iii: 0.069
+      verdadeiro_falso: 0.0345
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.3448
+        frase_incompleta: 0.4828
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 7
+        alternativa: 10
+        assertiva: 5
+        item: 2
+      aberturas_comuns:
+      - Um servidor público
+      - Uma servidora pública
+      - No Windows 1
+      - É possível acessar
+      - Um usuário selecionou
+      - Em um documento
+    direito:
+      questoes: 165
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 165
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 128
+        5: 37
+      enunciado_mediana_chars: 391
+      enunciado_p90_chars: 563
+      alternativa_media_chars: 62
+      com_texto_base: 0.0727
+      exceto: 0.0
+      negativa: 0.1273
+      afirmativas_i_ii_iii: 0.2182
+      verdadeiro_falso: 0.0182
+      lacuna: 0.0788
+      caso_pratico: 0.0121
+      enunciado_termina_em:
+        pergunta: 0.1152
+        frase_incompleta: 0.6424
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 40
+        assertiva: 25
+        item: 11
+      aberturas_comuns:
+      - Analise o texto
+      - De acordo com
+      - Analise as assertivas
+      - A Lei Orgânica
+      - Analise as partes
+      - Com base no
+    conhecimentos_especificos:
+      questoes: 292
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 292
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 205
+        5: 87
+      enunciado_mediana_chars: 436
+      enunciado_p90_chars: 708
+      alternativa_media_chars: 76
+      com_texto_base: 0.0377
+      exceto: 0.0171
+      negativa: 0.0411
+      afirmativas_i_ii_iii: 0.1199
+      verdadeiro_falso: 0.0445
+      lacuna: 0.0616
+      caso_pratico: 0.0205
+      enunciado_termina_em:
+        pergunta: 0.1062
+        frase_incompleta: 0.6541
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 89
+        assertiva: 35
+        item: 28
+      aberturas_comuns:
+      - De acordo com
+      - A gestão de
+      - Suponha que um
+      - Em um almoxarifado
+      - No âmbito do
+      - Conforme a Lei

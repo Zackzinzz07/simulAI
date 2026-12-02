@@ -1,0 +1,231 @@
+# Perfil de cobrança — FUNDEP (Gestão de Concursos)
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (684 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+fundep:
+  nome_banca: FUNDEP (Gestão de Concursos)
+  fonte_do_perfil:
+    questoes: 684
+    fontes:
+      pci: 634
+      qconcursos: 49
+      quadrix_pdf: 1
+    grupos_distribuicao:
+      lingua_portuguesa: 50
+      matematica_raciocinio: 68
+      informatica: 112
+      direito: 125
+      conhecimentos_especificos: 329
+    anos_min: 2012
+    anos_max: 2025
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 684
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 684
+    usa_exceto: true
+    exceto: 0.0263
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 6
+      alternativa: 165
+      assertiva: 0
+      item: 9
+    enunciado_mediana_chars: 260
+    enunciado_p90_chars: 765
+    alternativa_media_chars: 69
+    com_texto_base: 0.0044
+    negativa: 0.0249
+    afirmativas_i_ii_iii: 0.1199
+    verdadeiro_falso: 0.0263
+    lacuna: 0.0292
+    caso_pratico: 0.0497
+    enunciado_termina_em:
+      pergunta: 0.1009
+      frase_incompleta: 0.5731
+    aberturas_comuns:
+    - De acordo com
+    - Assinale a alternativa
+    - Com relação à
+    - Considere que um
+    - Leia o texto
+    - Analise as afirmativas
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 50
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 50
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 50
+      enunciado_mediana_chars: 310
+      enunciado_p90_chars: 1130
+      alternativa_media_chars: 71
+      com_texto_base: 0.0
+      exceto: 0.02
+      negativa: 0.02
+      afirmativas_i_ii_iii: 0.06
+      verdadeiro_falso: 0.04
+      lacuna: 0.16
+      caso_pratico: 0.08
+      enunciado_termina_em:
+        pergunta: 0.04
+        frase_incompleta: 0.58
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 14
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Leia o trecho
+      - Assinale a alternativa
+      - Releia este trecho.“MORAL
+      - Leia o texto
+      - Leia este parágrafo
+      - Papel temático é
+    matematica_raciocinio:
+      questoes: 68
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 68
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 68
+      enunciado_mediana_chars: 309
+      enunciado_p90_chars: 498
+      alternativa_media_chars: 13
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.2059
+      enunciado_termina_em:
+        pergunta: 0.3824
+        frase_incompleta: 0.5882
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 2
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Uma administradora de
+      - Considere que Cordisburgo
+      - Mariana participará de
+      - Ricardo corre diariamente
+      - Em um show
+      - Em um clube
+    informatica:
+      questoes: 112
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 112
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 112
+      enunciado_mediana_chars: 178
+      enunciado_p90_chars: 700
+      alternativa_media_chars: 37
+      com_texto_base: 0.0
+      exceto: 0.0179
+      negativa: 0.0179
+      afirmativas_i_ii_iii: 0.1786
+      verdadeiro_falso: 0.0357
+      lacuna: 0.0089
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.1696
+        frase_incompleta: 0.3482
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 4
+        alternativa: 33
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - A figura seguinte
+      - Com relação às
+      - Analise as seguintes
+      - O Microsoft Word
+      - Relacione os tipos
+    direito:
+      questoes: 125
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 125
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 125
+      enunciado_mediana_chars: 212
+      enunciado_p90_chars: 797
+      alternativa_media_chars: 86
+      com_texto_base: 0.0
+      exceto: 0.024
+      negativa: 0.032
+      afirmativas_i_ii_iii: 0.136
+      verdadeiro_falso: 0.008
+      lacuna: 0.024
+      caso_pratico: 0.056
+      enunciado_termina_em:
+        pergunta: 0.016
+        frase_incompleta: 0.704
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 30
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - De acordo com
+      - Analise o caso
+      - A Lei nº
+      - O prefeito de
+      - Considere que um
+      - Segundo a Lei
+    conhecimentos_especificos:
+      questoes: 329
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 329
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 329
+      enunciado_mediana_chars: 287
+      enunciado_p90_chars: 791
+      alternativa_media_chars: 85
+      com_texto_base: 0.0091
+      exceto: 0.0365
+      negativa: 0.0304
+      afirmativas_i_ii_iii: 0.1277
+      verdadeiro_falso: 0.0334
+      lacuna: 0.0243
+      caso_pratico: 0.0274
+      enunciado_termina_em:
+        pergunta: 0.0608
+        frase_incompleta: 0.5957
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 86
+        assertiva: 0
+        item: 3
+      aberturas_comuns:
+      - De acordo com
+      - Com relação à
+      - Leia o texto
+      - Considere que um
+      - Em relação à
+      - Com relação ao

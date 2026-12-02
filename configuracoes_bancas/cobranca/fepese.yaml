@@ -1,0 +1,238 @@
+# Perfil de cobrança — FEPESE
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (3244 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+fepese:
+  nome_banca: FEPESE
+  fonte_do_perfil:
+    questoes: 3244
+    fontes:
+      pci: 3057
+      prova_pdf: 23
+      qconcursos: 156
+      quadrix_pdf: 8
+    grupos_distribuicao:
+      lingua_portuguesa: 248
+      matematica_raciocinio: 177
+      informatica: 299
+      direito: 477
+      conhecimentos_especificos: 2043
+    anos_min: 2018
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (63% em 'conhecimentos_especificos'
+      e 99% de agregadores) e pode não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 3244
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 91
+      5: 3153
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 20
+      alternativa: 1587
+      assertiva: 1
+      item: 27
+    enunciado_mediana_chars: 216
+    enunciado_p90_chars: 596
+    alternativa_media_chars: 71
+    com_texto_base: 0.0065
+    negativa: 0.0003
+    afirmativas_i_ii_iii: 0.0031
+    verdadeiro_falso: 0.0194
+    lacuna: 0.0333
+    caso_pratico: 0.0271
+    enunciado_termina_em:
+      pergunta: 0.1369
+      frase_incompleta: 0.361
+    aberturas_comuns:
+    - Assinale a alternativa
+    - De acordo com
+    - Analise as afirmativas
+    - Identifique abaixo as
+    - Analise o texto
+    - Considere a seguinte
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 248
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 248
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 13
+        5: 235
+      enunciado_mediana_chars: 137
+      enunciado_p90_chars: 415
+      alternativa_media_chars: 59
+      com_texto_base: 0.0645
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0202
+      verdadeiro_falso: 0.0202
+      lacuna: 0.0766
+      caso_pratico: 0.0605
+      enunciado_termina_em:
+        pergunta: 0.0726
+        frase_incompleta: 0.1734
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 168
+        assertiva: 1
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Assinale a frase
+      - Analise a frase
+      - Analise as frases
+      - De acordo com
+      - Considere o trecho
+    matematica_raciocinio:
+      questoes: 177
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 177
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 13
+        5: 164
+      enunciado_mediana_chars: 192
+      enunciado_p90_chars: 353
+      alternativa_media_chars: 19
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0056
+      verdadeiro_falso: 0.0056
+      lacuna: 0.0
+      caso_pratico: 0.0791
+      enunciado_termina_em:
+        pergunta: 0.3446
+        frase_incompleta: 0.5593
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 18
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Em uma pesquisa
+      - Em uma secretaria
+      - Em uma prefeitura
+      - A tabela a
+      - Uma escola preparatória
+    informatica:
+      questoes: 299
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 299
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 28
+        5: 271
+      enunciado_mediana_chars: 232
+      enunciado_p90_chars: 460
+      alternativa_media_chars: 66
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0033
+      verdadeiro_falso: 0.0134
+      lacuna: 0.0134
+      caso_pratico: 0.0134
+      enunciado_termina_em:
+        pergunta: 0.2676
+        frase_incompleta: 0.1505
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 11
+        alternativa: 169
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Analise as afirmativas
+      - No sistema operacional
+      - Qual é o
+      - Qual o nome
+      - Qual é a
+    direito:
+      questoes: 477
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 477
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 22
+        5: 455
+      enunciado_mediana_chars: 215
+      enunciado_p90_chars: 648
+      alternativa_media_chars: 73
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0063
+      verdadeiro_falso: 0.0273
+      lacuna: 0.0398
+      caso_pratico: 0.0314
+      enunciado_termina_em:
+        pergunta: 0.0482
+        frase_incompleta: 0.4822
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 222
+        assertiva: 0
+        item: 8
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - O Estatuto da
+      - Analise as afirmativas
+      - Identifique abaixo as
+      - Considere a seguinte
+    conhecimentos_especificos:
+      questoes: 2043
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 2043
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 15
+        5: 2028
+      enunciado_mediana_chars: 225
+      enunciado_p90_chars: 639
+      alternativa_media_chars: 77
+      com_texto_base: 0.0024
+      exceto: 0.0
+      negativa: 0.0005
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0196
+      lacuna: 0.0323
+      caso_pratico: 0.0196
+      enunciado_termina_em:
+        pergunta: 0.1282
+        frase_incompleta: 0.3691
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 6
+        alternativa: 1010
+        assertiva: 0
+        item: 14
+      aberturas_comuns:
+      - Assinale a alternativa
+      - De acordo com
+      - Analise as afirmativas
+      - Analise o texto
+      - Identifique abaixo as
+      - A Política Nacional

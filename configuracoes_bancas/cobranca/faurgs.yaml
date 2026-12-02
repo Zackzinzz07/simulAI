@@ -1,0 +1,229 @@
+# Perfil de cobrança — FAURGS
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (411 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+faurgs:
+  nome_banca: FAURGS
+  fonte_do_perfil:
+    questoes: 411
+    fontes:
+      pci: 411
+    grupos_distribuicao:
+      lingua_portuguesa: 26
+      matematica_raciocinio: 7
+      informatica: 23
+      direito: 22
+      conhecimentos_especificos: 333
+    anos_min: 2007
+    anos_max: 2018
+    aviso_amostra: Perfil reflete a amostra do acervo (81% em 'conhecimentos_especificos'
+      e 100% de agregadores) e pode não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 411
+      certo_errado: 0
+    alternativas_distribuicao:
+      5: 411
+    usa_exceto: true
+    exceto: 0.0195
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 2
+      alternativa: 130
+      assertiva: 2
+      item: 8
+    enunciado_mediana_chars: 171
+    enunciado_p90_chars: 556
+    alternativa_media_chars: 57
+    com_texto_base: 0.0
+    negativa: 0.1727
+    afirmativas_i_ii_iii: 0.0998
+    verdadeiro_falso: 0.0097
+    lacuna: 0.0633
+    caso_pratico: 0.0049
+    enunciado_termina_em:
+      pergunta: 0.2749
+      frase_incompleta: 0.382
+    aberturas_comuns:
+    - Assinale a alternativa
+    - No que se
+    - De acordo com
+    - Considere as afirmações
+    - Em relação à
+    - Segundo a Portaria
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 26
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 26
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 26
+      enunciado_mediana_chars: 180
+      enunciado_p90_chars: 454
+      alternativa_media_chars: 33
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.1538
+      afirmativas_i_ii_iii: 0.1538
+      verdadeiro_falso: 0.0
+      lacuna: 0.3077
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.1154
+        frase_incompleta: 0.3077
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 11
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - As palavras ou
+      - Preencha as lacunas
+      - No que se
+      - Nas frases abaixo
+      - Considere as afirmações
+    matematica_raciocinio:
+      questoes: 7
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 7
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 7
+      enunciado_mediana_chars: 229
+      enunciado_p90_chars: 306
+      alternativa_media_chars: 10
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.1429
+        frase_incompleta: 0.8571
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Considere uma aplicação
+      - Aplicando-se R$ 100,00
+      - Considere que todas
+      - Uma pessoa faz
+      - Um banco oferece
+      - As medidas das
+    informatica:
+      questoes: 23
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 23
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 23
+      enunciado_mediana_chars: 224
+      enunciado_p90_chars: 467
+      alternativa_media_chars: 51
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.1304
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0435
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.1739
+        frase_incompleta: 0.4783
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 11
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Considere a planilha
+      - O sistema operacional
+      - Assinale a alternativa
+      - Nas linhas 4
+      - O comando ping
+      - Na medição da
+    direito:
+      questoes: 22
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 22
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 22
+      enunciado_mediana_chars: 420
+      enunciado_p90_chars: 613
+      alternativa_media_chars: 46
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.2273
+      afirmativas_i_ii_iii: 0.3182
+      verdadeiro_falso: 0.0
+      lacuna: 0.0909
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.3636
+        frase_incompleta: 0.2273
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 8
+        assertiva: 1
+        item: 1
+      aberturas_comuns:
+      - Assinale a alternativa
+      - De acordo com
+      - Com relação às
+      - À luz da
+      - Em alguns casos
+      - Segundo a Lei
+    conhecimentos_especificos:
+      questoes: 333
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 333
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 333
+      enunciado_mediana_chars: 161
+      enunciado_p90_chars: 556
+      alternativa_media_chars: 61
+      com_texto_base: 0.0
+      exceto: 0.024
+      negativa: 0.1772
+      afirmativas_i_ii_iii: 0.0901
+      verdadeiro_falso: 0.012
+      lacuna: 0.045
+      caso_pratico: 0.006
+      enunciado_termina_em:
+        pergunta: 0.2913
+        frase_incompleta: 0.3814
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 100
+        assertiva: 1
+        item: 5
+      aberturas_comuns:
+      - Assinale a alternativa
+      - No que se
+      - De acordo com
+      - Em relação à
+      - Considere as afirmações
+      - Segundo a Portaria

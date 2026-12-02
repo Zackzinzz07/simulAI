@@ -1,0 +1,236 @@
+# Perfil de cobrança — IDECAN
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (702 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+idecan:
+  nome_banca: IDECAN
+  fonte_do_perfil:
+    questoes: 702
+    fontes:
+      pci: 53
+      qconcursos: 649
+    grupos_distribuicao:
+      lingua_portuguesa: 68
+      matematica_raciocinio: 46
+      informatica: 19
+      direito: 312
+      conhecimentos_especificos: 257
+    anos_min: 2012
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 702
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 163
+      5: 539
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 29
+      alternativa: 251
+      assertiva: 3
+      item: 19
+    enunciado_mediana_chars: 294
+    enunciado_p90_chars: 620
+    alternativa_media_chars: 110
+    com_texto_base: 0.0442
+    negativa: 0.0
+    afirmativas_i_ii_iii: 0.0114
+    verdadeiro_falso: 0.0
+    lacuna: 0.0271
+    caso_pratico: 0.0869
+    enunciado_termina_em:
+      pergunta: 0.0071
+      frase_incompleta: 0.5128
+    aberturas_comuns:
+    - De acordo com
+    - Assinale a alternativa
+    - A Constituição Federal
+    - A Lei nº
+    - Durante a elaboração
+    - Leia o trecho
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 68
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 68
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 11
+        5: 57
+      enunciado_mediana_chars: 210
+      enunciado_p90_chars: 434
+      alternativa_media_chars: 64
+      com_texto_base: 0.4412
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0588
+      verdadeiro_falso: 0.0
+      lacuna: 0.1176
+      caso_pratico: 0.0294
+      enunciado_termina_em:
+        pergunta: 0.0294
+        frase_incompleta: 0.5147
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 33
+        assertiva: 0
+        item: 3
+      aberturas_comuns:
+      - Tendo por base
+      - Leia o trecho
+      - De acordo com
+      - O segmento I
+      - Levando em consideração
+      - Assinale a alternativa
+    matematica_raciocinio:
+      questoes: 46
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 46
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 35
+        5: 11
+      enunciado_mediana_chars: 182
+      enunciado_p90_chars: 588
+      alternativa_media_chars: 36
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0435
+      caso_pratico: 0.2609
+      enunciado_termina_em:
+        pergunta: 0.0652
+        frase_incompleta: 0.6957
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 12
+        assertiva: 1
+        item: 0
+      aberturas_comuns:
+      - Considere as proposições
+      - Assinale a alternativa
+      - Uma negação lógica
+      - Considere a matriz
+      - A fortuna de
+      - A sentença Aluno
+    informatica:
+      questoes: 19
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 19
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 6
+        5: 13
+      enunciado_mediana_chars: 399
+      enunciado_p90_chars: 798
+      alternativa_media_chars: 89
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0526
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.5263
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 9
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - No uso dos
+      - Uma equipe de
+      - A adoção de
+      - o uso do
+      - Em uma operação
+      - Sobre o uso
+    direito:
+      questoes: 312
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 312
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 71
+        5: 241
+      enunciado_mediana_chars: 296
+      enunciado_p90_chars: 669
+      alternativa_media_chars: 134
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0064
+      verdadeiro_falso: 0.0
+      lacuna: 0.0064
+      caso_pratico: 0.1218
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.4263
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 22
+        alternativa: 108
+        assertiva: 2
+        item: 4
+      aberturas_comuns:
+      - De acordo com
+      - A Constituição Federal
+      - À luz da
+      - A Lei nº
+      - Durante a elaboração
+      - A Lei Estadual
+    conhecimentos_especificos:
+      questoes: 257
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 257
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 40
+        5: 217
+      enunciado_mediana_chars: 318
+      enunciado_p90_chars: 578
+      alternativa_media_chars: 108
+      com_texto_base: 0.0039
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0078
+      verdadeiro_falso: 0.0
+      lacuna: 0.0272
+      caso_pratico: 0.0311
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.5837
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 7
+        alternativa: 89
+        assertiva: 0
+        item: 12
+      aberturas_comuns:
+      - Durante processo de
+      - Leia o trecho
+      - Assinale a alternativa
+      - Durante a análise
+      - Durante a revisão
+      - Durante a elaboração

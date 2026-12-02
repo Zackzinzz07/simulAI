@@ -1,0 +1,231 @@
+# Perfil de cobrança — Instituto Quadrix
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (1379 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+quadrix:
+  nome_banca: Instituto Quadrix
+  fonte_do_perfil:
+    questoes: 1379
+    fontes:
+      pci: 596
+      qconcursos: 769
+      quadrix_pdf: 14
+    grupos_distribuicao:
+      lingua_portuguesa: 102
+      matematica_raciocinio: 93
+      informatica: 150
+      direito: 444
+      conhecimentos_especificos: 590
+    anos_min: 2012
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (99% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 739
+      certo_errado: 640
+    alternativas_distribuicao:
+      5: 739
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: opção
+    palavras_de_comando_contagem:
+      opção: 359
+      alternativa: 137
+      assertiva: 1
+      item: 273
+    enunciado_mediana_chars: 245
+    enunciado_p90_chars: 487
+    alternativa_media_chars: 68
+    com_texto_base: 0.3459
+    negativa: 0.0
+    afirmativas_i_ii_iii: 0.0
+    verdadeiro_falso: 0.0
+    lacuna: 0.0
+    caso_pratico: 0.0305
+    enunciado_termina_em:
+      pergunta: 0.0029
+      frase_incompleta: 0.1806
+    aberturas_comuns:
+    - Assinale a opção
+    - De acordo com
+    - A respeito dos
+    - Assinale a alternativa
+    - Em relação às
+    - Com base nessa
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 102
+      formato: certo_errado
+      formatos_distribuicao:
+        multipla_escolha: 33
+        certo_errado: 69
+      alternativas_distribuicao:
+        5: 33
+      enunciado_mediana_chars: 296
+      enunciado_p90_chars: 468
+      alternativa_media_chars: 43
+      com_texto_base: 0.7549
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0392
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.1765
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 15
+        alternativa: 2
+        assertiva: 0
+        item: 40
+      aberturas_comuns:
+      - A respeito dos
+      - Em relação às
+      - Em relação à
+      - A partir da
+      - Na construção A
+      - Assinale a opção
+    matematica_raciocinio:
+      questoes: 93
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 49
+        certo_errado: 44
+      alternativas_distribuicao:
+        5: 49
+      enunciado_mediana_chars: 186
+      enunciado_p90_chars: 395
+      alternativa_media_chars: 15
+      com_texto_base: 0.4086
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.1075
+      enunciado_termina_em:
+        pergunta: 0.0323
+        frase_incompleta: 0.086
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 34
+        alternativa: 5
+        assertiva: 0
+        item: 23
+      aberturas_comuns:
+      - Com base nessa
+      - Assinale a opção
+      - O número de
+      - Em uma academia
+      - Com base nessas
+      - Assinale a alternativa
+    informatica:
+      questoes: 150
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 111
+        certo_errado: 39
+      alternativas_distribuicao:
+        5: 111
+      enunciado_mediana_chars: 224
+      enunciado_p90_chars: 470
+      alternativa_media_chars: 45
+      com_texto_base: 0.18
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.02
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.2667
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 50
+        alternativa: 23
+        assertiva: 0
+        item: 17
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Assinale a opção
+      - No que diz
+      - Com relação ao
+      - Nos itens que
+      - Em relação à
+    direito:
+      questoes: 444
+      formato: certo_errado
+      formatos_distribuicao:
+        multipla_escolha: 191
+        certo_errado: 253
+      alternativas_distribuicao:
+        5: 191
+      enunciado_mediana_chars: 208
+      enunciado_p90_chars: 464
+      alternativa_media_chars: 89
+      com_texto_base: 0.4032
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0428
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.1441
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 110
+        alternativa: 17
+        assertiva: 1
+        item: 83
+      aberturas_comuns:
+      - De acordo com
+      - A Lei nº
+      - Com base na
+      - Assinale a opção
+      - Acerca dos direitos
+      - Em um processo
+    conhecimentos_especificos:
+      questoes: 590
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 355
+        certo_errado: 235
+      alternativas_distribuicao:
+        5: 355
+      enunciado_mediana_chars: 270
+      enunciado_p90_chars: 543
+      alternativa_media_chars: 73
+      com_texto_base: 0.2644
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0102
+      enunciado_termina_em:
+        pergunta: 0.0017
+        frase_incompleta: 0.2017
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 150
+        alternativa: 90
+        assertiva: 0
+        item: 110
+      aberturas_comuns:
+      - Assinale a opção
+      - De acordo com
+      - Com base nessa
+      - A respeito da
+      - Assinale a alternativa
+      - Suponha‑se que em

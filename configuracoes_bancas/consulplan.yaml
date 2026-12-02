@@ -1,0 +1,40 @@
+# estilo_visual observado nas primeiras páginas de caderno de referência da banca
+# (provas_pdf/estilo_ref/Cristalina_TI_Consulplan_Caderno-001.png a -003.png).
+consulplan:
+  nome_oficial: "Instituto Consulplan"
+  estilo_visual:
+    fonte_titulo: "Verdana / Helvetica Bold, 12pt-18pt (sem serifa)"
+    fonte_corpo: "Verdana / Helvetica, 8.5pt-9pt (sem serifa)"
+    layout_colunas: 2
+    divisor_colunas: "Nenhum (calha em branco entre as colunas)"
+    numeracao_questoes: "Número seguido de ponto em negrito (ex.: 1., 2., 3.) acompanhado de metadados em fonte menor cinza"
+    formato_alternativas: "Letra maiúscula em negrito seguida de fecha-parêntese: A), B), C), D)"
+    cores_dominantes: ["Preto", "Azul Marinho", "Cinza Sombreado", "Branco"]
+    elementos_graficos:
+      cabecalho: "Nenhum nas páginas internas; capa com título centralizado em azul-escuro e subtítulo em cinza"
+      rodape: "Rodapé minimalista sem fio divisório, com título do caderno à esquerda e número da página à direita em cinza"
+    margens:
+      superior_cm: 1.5
+      inferior_cm: 1.5
+      esquerda_cm: 1.6
+      direita_cm: 1.6
+    caixa_instrucoes: "Sem caixa com bordas; capa minimalista com tabela sumária de disciplinas em cabeçalho sombreado e notas explicativas em texto corrido"
+  caracteristicas_prova:
+    tipo_predominante: "Múltipla Escolha (4 alternativas: A, B, C, D)"
+    total_questoes_padrao: 50
+    frase_antifraude_exemplo: "Sem frase na capa observada; identificação de banca/ano/cargo na linha de procedência de cada questão"
+    altura_media_questao_cm: 7.5
+    densidade_texto: "Média a alta; enunciados contextualizados e alternativas descritivas"
+  estrutura_disciplinas_padrao:
+    - ordem: 1
+      nome: "Língua Portuguesa"
+      quantidade_questoes: 10
+    - ordem: 2
+      nome: "Raciocínio Lógico"
+      quantidade_questoes: 10
+    - ordem: 3
+      nome: "Legislação"
+      quantidade_questoes: 10
+    - ordem: 4
+      nome: "Conhecimentos Específicos"
+      quantidade_questoes: 20

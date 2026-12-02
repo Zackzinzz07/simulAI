@@ -1,0 +1,237 @@
+# Perfil de cobrança — Instituto Consulplan
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (4005 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+consulplan:
+  nome_banca: Instituto Consulplan
+  fonte_do_perfil:
+    questoes: 4005
+    fontes:
+      pci: 1612
+      prova_pdf: 2134
+      qconcursos: 257
+      quadrix_pdf: 2
+    grupos_distribuicao:
+      lingua_portuguesa: 491
+      matematica_raciocinio: 284
+      informatica: 1813
+      direito: 610
+      conhecimentos_especificos: 807
+    anos_min: 2006
+    anos_max: 2026
+    aviso_amostra: null
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 4004
+      certo_errado: 1
+    alternativas_distribuicao:
+      4: 3576
+      5: 428
+    usa_exceto: true
+    exceto: 0.0497
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 75
+      alternativa: 358
+      assertiva: 12
+      item: 62
+    enunciado_mediana_chars: 377
+    enunciado_p90_chars: 914
+    alternativa_media_chars: 67
+    com_texto_base: 0.0762
+    negativa: 0.0859
+    afirmativas_i_ii_iii: 0.0989
+    verdadeiro_falso: 0.0367
+    lacuna: 0.037
+    caso_pratico: 0.0752
+    enunciado_termina_em:
+      pergunta: 0.1251
+      frase_incompleta: 0.56
+    aberturas_comuns:
+    - De acordo com
+    - Tendo em vista
+    - Analise as afirmativas
+    - No Sistema Operacional
+    - A equipe de
+    - O sistema de
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 491
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 491
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 437
+        5: 54
+      enunciado_mediana_chars: 194
+      enunciado_p90_chars: 591
+      alternativa_media_chars: 67
+      com_texto_base: 0.6151
+      exceto: 0.0631
+      negativa: 0.0672
+      afirmativas_i_ii_iii: 0.0652
+      verdadeiro_falso: 0.0143
+      lacuna: 0.1018
+      caso_pratico: 0.0285
+      enunciado_termina_em:
+        pergunta: 0.0387
+        frase_incompleta: 0.7271
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 58
+        assertiva: 3
+        item: 5
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - Em relação ao
+      - Assinale a afirmativa
+      - Considerando que a
+      - É correto afirmar
+    matematica_raciocinio:
+      questoes: 284
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 284
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 264
+        5: 20
+      enunciado_mediana_chars: 391
+      enunciado_p90_chars: 604
+      alternativa_media_chars: 15
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.007
+      afirmativas_i_ii_iii: 0.0282
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.2077
+      enunciado_termina_em:
+        pergunta: 0.6162
+        frase_incompleta: 0.3521
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 5
+        alternativa: 14
+        assertiva: 0
+        item: 7
+      aberturas_comuns:
+      - Considere que um
+      - Em um determinado
+      - Durante a aula
+      - Em um jogo
+      - Considere a seguinte
+      - Observe a sequência
+    informatica:
+      questoes: 1813
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 1813
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 1571
+        5: 242
+      enunciado_mediana_chars: 391
+      enunciado_p90_chars: 966
+      alternativa_media_chars: 55
+      com_texto_base: 0.0
+      exceto: 0.0375
+      negativa: 0.0877
+      afirmativas_i_ii_iii: 0.1042
+      verdadeiro_falso: 0.059
+      lacuna: 0.0353
+      caso_pratico: 0.0397
+      enunciado_termina_em:
+        pergunta: 0.107
+        frase_incompleta: 0.5196
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 58
+        alternativa: 206
+        assertiva: 3
+        item: 33
+      aberturas_comuns:
+      - De acordo com
+      - No Sistema Operacional
+      - A equipe de
+      - Durante uma auditoria
+      - O Sistema Operacional
+      - Analise as afirmativas
+    direito:
+      questoes: 610
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 609
+        certo_errado: 1
+      alternativas_distribuicao:
+        4: 554
+        5: 55
+      enunciado_mediana_chars: 426
+      enunciado_p90_chars: 1041
+      alternativa_media_chars: 104
+      com_texto_base: 0.0
+      exceto: 0.0508
+      negativa: 0.0803
+      afirmativas_i_ii_iii: 0.1623
+      verdadeiro_falso: 0.0311
+      lacuna: 0.0148
+      caso_pratico: 0.177
+      enunciado_termina_em:
+        pergunta: 0.0311
+        frase_incompleta: 0.6197
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 24
+        assertiva: 3
+        item: 9
+      aberturas_comuns:
+      - Tendo em vista
+      - De acordo com
+      - A Constituição Federal
+      - A Lei Orgânica
+      - O município de
+      - Nos termos do
+    conhecimentos_especificos:
+      questoes: 807
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 807
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 750
+        5: 57
+      enunciado_mediana_chars: 430
+      enunciado_p90_chars: 915
+      alternativa_media_chars: 86
+      com_texto_base: 0.0037
+      exceto: 0.0855
+      negativa: 0.1252
+      afirmativas_i_ii_iii: 0.0843
+      verdadeiro_falso: 0.0173
+      lacuna: 0.031
+      caso_pratico: 0.0595
+      enunciado_termina_em:
+        pergunta: 0.1165
+        frase_incompleta: 0.5774
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 8
+        alternativa: 56
+        assertiva: 3
+        item: 8
+      aberturas_comuns:
+      - De acordo com
+      - Tendo em vista
+      - Paciente sexo masculino
+      - A Lei nº
+      - O Sistema de
+      - O Agente Comunitário

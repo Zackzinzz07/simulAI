@@ -1,0 +1,238 @@
+# Perfil de cobrança — Fundação Getulio Vargas (FGV)
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (2483 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+fgv:
+  nome_banca: Fundação Getulio Vargas (FGV)
+  fonte_do_perfil:
+    questoes: 2483
+    fontes:
+      pci: 1226
+      prova_pdf: 282
+      qconcursos: 972
+      quadrix_pdf: 3
+    grupos_distribuicao:
+      lingua_portuguesa: 283
+      matematica_raciocinio: 140
+      informatica: 293
+      direito: 768
+      conhecimentos_especificos: 999
+    anos_min: 2010
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (89% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 2482
+      certo_errado: 1
+    alternativas_distribuicao:
+      4: 61
+      5: 2421
+    usa_exceto: true
+    exceto: 0.0008
+    palavra_de_comando: opção
+    palavras_de_comando_contagem:
+      opção: 484
+      alternativa: 35
+      assertiva: 5
+      item: 44
+    enunciado_mediana_chars: 299
+    enunciado_p90_chars: 746
+    alternativa_media_chars: 75
+    com_texto_base: 0.023
+    negativa: 0.0008
+    afirmativas_i_ii_iii: 0.0781
+    verdadeiro_falso: 0.0286
+    lacuna: 0.0093
+    caso_pratico: 0.112
+    enunciado_termina_em:
+      pergunta: 0.0024
+      frase_incompleta: 0.6484
+    aberturas_comuns:
+    - Assinale a opção
+    - De acordo com
+    - Assinale a frase
+    - O Ministério Público
+    - As opções a
+    - A Lei nº
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 283
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 283
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 6
+        5: 277
+      enunciado_mediana_chars: 134
+      enunciado_p90_chars: 571
+      alternativa_media_chars: 62
+      com_texto_base: 0.1873
+      exceto: 0.0
+      negativa: 0.0035
+      afirmativas_i_ii_iii: 0.0106
+      verdadeiro_falso: 0.0
+      lacuna: 0.0212
+      caso_pratico: 0.0883
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.4735
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 85
+        alternativa: 4
+        assertiva: 0
+        item: 1
+      aberturas_comuns:
+      - Assinale a opção
+      - Assinale a frase
+      - A frase abaixo
+      - As opções a
+      - Leia a frase
+      - Observe o seguinte
+    matematica_raciocinio:
+      questoes: 140
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 139
+        certo_errado: 1
+      alternativas_distribuicao:
+        4: 4
+        5: 135
+      enunciado_mediana_chars: 199
+      enunciado_p90_chars: 433
+      alternativa_media_chars: 18
+      com_texto_base: 0.0
+      exceto: 0.0143
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0071
+      lacuna: 0.0
+      caso_pratico: 0.1143
+      enunciado_termina_em:
+        pergunta: 0.0143
+        frase_incompleta: 0.9643
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Considere a sentença
+      - O valor da
+      - São testes que
+      - Em uma caixa
+      - Em uma urna
+      - Considere a proposição
+    informatica:
+      questoes: 293
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 293
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 7
+        5: 286
+      enunciado_mediana_chars: 268
+      enunciado_p90_chars: 570
+      alternativa_media_chars: 48
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.1536
+      verdadeiro_falso: 0.0273
+      lacuna: 0.0034
+      caso_pratico: 0.0239
+      enunciado_termina_em:
+        pergunta: 0.0034
+        frase_incompleta: 0.5154
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 94
+        alternativa: 4
+        assertiva: 1
+        item: 8
+      aberturas_comuns:
+      - Assinale a opção
+      - Com relação ao
+      - No contexto de
+      - Com relação à
+      - Em um ambiente
+      - No contexto do
+    direito:
+      questoes: 768
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 768
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 15
+        5: 753
+      enunciado_mediana_chars: 472
+      enunciado_p90_chars: 962
+      alternativa_media_chars: 113
+      com_texto_base: 0.0013
+      exceto: 0.0
+      negativa: 0.0013
+      afirmativas_i_ii_iii: 0.0951
+      verdadeiro_falso: 0.0404
+      lacuna: 0.0013
+      caso_pratico: 0.2695
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.7201
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 80
+        alternativa: 11
+        assertiva: 4
+        item: 8
+      aberturas_comuns:
+      - De acordo com
+      - O Ministério Público
+      - Assinale a opção
+      - Após a observância
+      - A Lei nº
+      - Nos termos do
+    conhecimentos_especificos:
+      questoes: 999
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 999
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 29
+        5: 970
+      enunciado_mediana_chars: 258
+      enunciado_p90_chars: 673
+      alternativa_media_chars: 66
+      com_texto_base: 0.003
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0731
+      verdadeiro_falso: 0.031
+      lacuna: 0.015
+      caso_pratico: 0.023
+      enunciado_termina_em:
+        pergunta: 0.003
+        frase_incompleta: 0.6376
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 223
+        alternativa: 16
+        assertiva: 0
+        item: 27
+      aberturas_comuns:
+      - Assinale a opção
+      - De acordo com
+      - Em relação ao
+      - Uma sociedade empresária
+      - Considere a seguinte
+      - Leia o trecho

@@ -1,0 +1,234 @@
+# Perfil de cobrança — Fundação Cesgranrio
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (283 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+cesgranrio:
+  nome_banca: Fundação Cesgranrio
+  fonte_do_perfil:
+    questoes: 283
+    fontes:
+      pci: 83
+      prova_pdf: 193
+      qconcursos: 7
+    grupos_distribuicao:
+      lingua_portuguesa: 56
+      matematica_raciocinio: 46
+      informatica: 30
+      direito: 10
+      conhecimentos_especificos: 141
+    anos_min: 2006
+    anos_max: 2025
+    aviso_amostra: null
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 283
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 36
+      5: 247
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: opção
+    palavras_de_comando_contagem:
+      opção: 9
+      alternativa: 0
+      assertiva: 0
+      item: 2
+    enunciado_mediana_chars: 162
+    enunciado_p90_chars: 487
+    alternativa_media_chars: 40
+    com_texto_base: 0.1449
+    negativa: 0.0495
+    afirmativas_i_ii_iii: 0.0459
+    verdadeiro_falso: 0.0
+    lacuna: 0.0318
+    caso_pratico: 0.053
+    enunciado_termina_em:
+      pergunta: 0.1484
+      frase_incompleta: 0.8127
+    aberturas_comuns:
+    - De acordo com
+    - Entre os exemplos
+    - Assinale a opção
+    - Segundo o Texto
+    - Uma urna contém
+    - A operação censitária
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 56
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 56
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 10
+        5: 46
+      enunciado_mediana_chars: 110
+      enunciado_p90_chars: 196
+      alternativa_media_chars: 37
+      com_texto_base: 0.7143
+      exceto: 0.0
+      negativa: 0.0893
+      afirmativas_i_ii_iii: 0.0179
+      verdadeiro_falso: 0.0
+      lacuna: 0.1071
+      caso_pratico: 0.0179
+      enunciado_termina_em:
+        pergunta: 0.0536
+        frase_incompleta: 0.875
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Segundo o Texto
+      - De acordo com
+      - Os resultados do
+      - A colocação do
+      - No último parágrafo
+      - Em qual das
+    matematica_raciocinio:
+      questoes: 46
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 46
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 6
+        5: 40
+      enunciado_mediana_chars: 242
+      enunciado_p90_chars: 496
+      alternativa_media_chars: 9
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0435
+      caso_pratico: 0.087
+      enunciado_termina_em:
+        pergunta: 0.4565
+        frase_incompleta: 0.5435
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Uma urna contém
+      - Em uma rua
+      - Sejam an}nϵℕ e
+      - Segundo dados do
+      - Um pai envia
+      - Certa loja ofereceu
+    informatica:
+      questoes: 30
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 30
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 30
+      enunciado_mediana_chars: 427
+      enunciado_p90_chars: 829
+      alternativa_media_chars: 60
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0333
+      enunciado_termina_em:
+        pergunta: 0.1667
+        frase_incompleta: 0.8
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Uma equipe de
+      - Um desenvolvedor JavaScript
+      - Um dos aspectos
+      - Uma empresa de
+      - Ao final da
+      - Para um Sistema
+    direito:
+      questoes: 10
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 10
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 10
+      enunciado_mediana_chars: 324
+      enunciado_p90_chars: 432
+      alternativa_media_chars: 73
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0
+      enunciado_termina_em:
+        pergunta: 0.1
+        frase_incompleta: 0.9
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - O Programa de
+      - A teoria da
+      - A Administração Pública
+      - Ao analisar e
+      - Determinado servidor vinculado
+      - Um profissional da
+    conhecimentos_especificos:
+      questoes: 141
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 141
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 20
+        5: 121
+      enunciado_mediana_chars: 143
+      enunciado_p90_chars: 433
+      alternativa_media_chars: 44
+      com_texto_base: 0.0071
+      exceto: 0.0
+      negativa: 0.0638
+      afirmativas_i_ii_iii: 0.0851
+      verdadeiro_falso: 0.0
+      lacuna: 0.0071
+      caso_pratico: 0.0638
+      enunciado_termina_em:
+        pergunta: 0.0851
+        frase_incompleta: 0.8723
+      palavra_de_comando: opção
+      palavras_de_comando_contagem:
+        opção: 5
+        alternativa: 0
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Entre os exemplos
+      - Assinale a opção
+      - A operação censitária
+      - De acordo com
+      - A data de
+      - Num domicílio moram

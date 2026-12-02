@@ -1,0 +1,231 @@
+# Perfil de cobrança — Fundação Carlos Chagas (FCC)
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (592 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+fcc:
+  nome_banca: Fundação Carlos Chagas (FCC)
+  fonte_do_perfil:
+    questoes: 592
+    fontes:
+      pci: 109
+      prova_pdf: 14
+      qconcursos: 469
+    grupos_distribuicao:
+      lingua_portuguesa: 28
+      matematica_raciocinio: 15
+      informatica: 17
+      direito: 374
+      conhecimentos_especificos: 158
+    anos_min: 2006
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (63% em 'direito' e 98% de agregadores)
+      e pode não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 592
+      certo_errado: 0
+    alternativas_distribuicao:
+      5: 592
+    usa_exceto: true
+    exceto: 0.0017
+    palavra_de_comando: item
+    palavras_de_comando_contagem:
+      opção: 0
+      alternativa: 2
+      assertiva: 1
+      item: 5
+    enunciado_mediana_chars: 219
+    enunciado_p90_chars: 762
+    alternativa_media_chars: 111
+    com_texto_base: 0.1182
+    negativa: 0.0068
+    afirmativas_i_ii_iii: 0.0709
+    verdadeiro_falso: 0.0
+    lacuna: 0.0084
+    caso_pratico: 0.1486
+    enunciado_termina_em:
+      pergunta: 0.0
+      frase_incompleta: 0.9899
+    aberturas_comuns:
+    - De acordo com
+    - Nos termos da
+    - O Decreto nº
+    - No contexto da
+    - Segundo o CTEG
+    - No que se
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 28
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 28
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 28
+      enunciado_mediana_chars: 90
+      enunciado_p90_chars: 199
+      alternativa_media_chars: 52
+      com_texto_base: 0.75
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0714
+      caso_pratico: 0.0357
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.9643
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - De acordo com
+      - Tu finges dirás
+      - Em verdade todos
+      - Nos versos A
+      - desde que o
+      - Está correta a
+    matematica_raciocinio:
+      questoes: 15
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 15
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 15
+      enunciado_mediana_chars: 212
+      enunciado_p90_chars: 344
+      alternativa_media_chars: 21
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.2
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 1.0
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Em uma mesa
+      - Os trens chegam
+      - É verdade que
+      - Considere a proposição
+      - Se no sexto
+      - Abel Bruno Carlos
+    informatica:
+      questoes: 17
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 17
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 17
+      enunciado_mediana_chars: 339
+      enunciado_p90_chars: 463
+      alternativa_media_chars: 61
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0588
+      verdadeiro_falso: 0.0
+      lacuna: 0.0588
+      caso_pratico: 0.0588
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 1.0
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 1
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Considere que um
+      - Considere os exemplos
+      - Considere o código
+      - Considere a definição
+      - No Oracle 11g
+      - O Oracle Database
+    direito:
+      questoes: 374
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 374
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 374
+      enunciado_mediana_chars: 310
+      enunciado_p90_chars: 857
+      alternativa_media_chars: 134
+      com_texto_base: 0.115
+      exceto: 0.0
+      negativa: 0.008
+      afirmativas_i_ii_iii: 0.0936
+      verdadeiro_falso: 0.0
+      lacuna: 0.0053
+      caso_pratico: 0.2193
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.9893
+      palavra_de_comando: item
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 1
+        assertiva: 1
+        item: 3
+      aberturas_comuns:
+      - De acordo com
+      - Nos termos da
+      - O Decreto nº
+      - Segundo o CTEG
+      - Considere os seguintes
+      - Nos termos do
+    conhecimentos_especificos:
+      questoes: 158
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 158
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 158
+      enunciado_mediana_chars: 137
+      enunciado_p90_chars: 360
+      alternativa_media_chars: 82
+      com_texto_base: 0.038
+      exceto: 0.0063
+      negativa: 0.0063
+      afirmativas_i_ii_iii: 0.038
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0063
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.9937
+      palavra_de_comando: null
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 0
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - De acordo com
+      - No contexto da
+      - A técnica utilizada
+      - No que se
+      - No que concerne
+      - No campo da

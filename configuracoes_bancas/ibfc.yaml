@@ -1,0 +1,40 @@
+# estilo_visual observado nas primeiras páginas de caderno oficial da banca
+# (provas_pdf/estilo_ref/ibfc2026_acr-01.png a -03.png).
+ibfc:
+  nome_oficial: "Instituto Brasileiro de Formação e Capacitação (IBFC)"
+  estilo_visual:
+    fonte_titulo: "Arial / Helvetica Bold, 10pt-14pt (sem serifa)"
+    fonte_corpo: "Arial / Helvetica, 9pt-9.5pt (sem serifa; enunciado em negrito e alternativas em peso regular)"
+    layout_colunas: 2
+    divisor_colunas: "Linha vertical contínua fina entre as colunas"
+    numeracao_questoes: "Número seguido de fecha-parêntese em negrito com recuo deslocado (ex.: 1), 2), 3))"
+    formato_alternativas: "Letra minúscula seguida de fecha-parêntese com recuo: a), b), c), d), e) (em duas subcolunas quando curtas)"
+    cores_dominantes: ["Preto", "Branco", "Cinza Claro"]
+    elementos_graficos:
+      cabecalho: "Logotipo da banca no canto superior direito acima de linha horizontal contínua preta"
+      rodape: "Linha horizontal contínua preta com código/versão do caderno centralizado e número da página alinhado à direita"
+    margens:
+      superior_cm: 1.5
+      inferior_cm: 1.5
+      esquerda_cm: 1.3
+      direita_cm: 1.3
+    caixa_instrucoes: "Moldura retangular com cabeçalho em grade (órgão, edital, QR Code e cargo), campos do candidato, tarja preta com versão da prova, blocos com ícones e tarjas arredondadas cinza, além de gabarito-rascunho destacável na base"
+  caracteristicas_prova:
+    tipo_predominante: "Múltipla Escolha (5 alternativas: a, b, c, d, e)"
+    total_questoes_padrao: 60
+    frase_antifraude_exemplo: "Identificação por versão do caderno e QR Code na capa"
+    altura_media_questao_cm: 7.0
+    densidade_texto: "Média a alta; enunciados em negrito de extensão moderada e alternativas objetivas"
+  estrutura_disciplinas_padrao:
+    - ordem: 1
+      nome: "Língua Portuguesa"
+      quantidade_questoes: 15
+    - ordem: 2
+      nome: "Raciocínio Lógico"
+      quantidade_questoes: 10
+    - ordem: 3
+      nome: "Noções de Informática"
+      quantidade_questoes: 10
+    - ordem: 4
+      nome: "Conhecimentos Específicos"
+      quantidade_questoes: 25

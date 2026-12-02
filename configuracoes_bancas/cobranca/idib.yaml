@@ -1,0 +1,232 @@
+# Perfil de cobrança — IDIB
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (386 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+idib:
+  nome_banca: IDIB
+  fonte_do_perfil:
+    questoes: 386
+    fontes:
+      pci: 128
+      qconcursos: 258
+    grupos_distribuicao:
+      lingua_portuguesa: 51
+      matematica_raciocinio: 45
+      informatica: 44
+      direito: 109
+      conhecimentos_especificos: 137
+    anos_min: 2020
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 386
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 370
+      5: 16
+    usa_exceto: false
+    exceto: 0.0
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 13
+      alternativa: 134
+      assertiva: 1
+      item: 17
+    enunciado_mediana_chars: 309
+    enunciado_p90_chars: 650
+    alternativa_media_chars: 109
+    com_texto_base: 0.1114
+    negativa: 0.0
+    afirmativas_i_ii_iii: 0.0155
+    verdadeiro_falso: 0.0
+    lacuna: 0.0259
+    caso_pratico: 0.0492
+    enunciado_termina_em:
+      pergunta: 0.0104
+      frase_incompleta: 0.5881
+    aberturas_comuns:
+    - De acordo com
+    - Considere o seguinte
+    - A Política Nacional
+    - Em uma organização
+    - A Lei nº
+    - A Vigilância Epidemiológica
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 51
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 51
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 51
+      enunciado_mediana_chars: 188
+      enunciado_p90_chars: 367
+      alternativa_media_chars: 101
+      com_texto_base: 0.8235
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0392
+      caso_pratico: 0.0196
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.5294
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 24
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - A partir da
+      - Considere o seguinte
+      - A organização sintática
+      - Assinale a alternativa
+      - No trecho confere-se-lhe
+      - Marque a alternativa
+    matematica_raciocinio:
+      questoes: 45
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 45
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 45
+      enunciado_mediana_chars: 199
+      enunciado_p90_chars: 322
+      alternativa_media_chars: 20
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0
+      verdadeiro_falso: 0.0
+      lacuna: 0.0444
+      caso_pratico: 0.0667
+      enunciado_termina_em:
+        pergunta: 0.0444
+        frase_incompleta: 0.8222
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 4
+        assertiva: 0
+        item: 0
+      aberturas_comuns:
+      - Considere as seguintes
+      - Considerando a afirmação
+      - A sequência numérica
+      - Em uma pesquisa
+      - Considere as afirmações
+      - Um aplicativo de
+    informatica:
+      questoes: 44
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 44
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 44
+      enunciado_mediana_chars: 498
+      enunciado_p90_chars: 873
+      alternativa_media_chars: 70
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0909
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0455
+      enunciado_termina_em:
+        pergunta: 0.0455
+        frase_incompleta: 0.4545
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 18
+        assertiva: 0
+        item: 2
+      aberturas_comuns:
+      - Os dispositivos periféricos
+      - O comando do
+      - Em um órgão
+      - Uma repartição pública
+      - Um funcionário precisa
+      - A norma ABNT
+    direito:
+      questoes: 109
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 109
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 93
+        5: 16
+      enunciado_mediana_chars: 358
+      enunciado_p90_chars: 668
+      alternativa_media_chars: 144
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0092
+      verdadeiro_falso: 0.0
+      lacuna: 0.0
+      caso_pratico: 0.0917
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.6606
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 34
+        assertiva: 0
+        item: 3
+      aberturas_comuns:
+      - De acordo com
+      - Durante a execução
+      - À luz da
+      - A Lei nº
+      - No que se
+      - Na fase preparatória
+    conhecimentos_especificos:
+      questoes: 137
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 137
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 137
+      enunciado_mediana_chars: 334
+      enunciado_p90_chars: 640
+      alternativa_media_chars: 125
+      com_texto_base: 0.0073
+      exceto: 0.0
+      negativa: 0.0
+      afirmativas_i_ii_iii: 0.0073
+      verdadeiro_falso: 0.0
+      lacuna: 0.0438
+      caso_pratico: 0.0219
+      enunciado_termina_em:
+        pergunta: 0.0
+        frase_incompleta: 0.5182
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 7
+        alternativa: 54
+        assertiva: 1
+        item: 12
+      aberturas_comuns:
+      - A Política Nacional
+      - A Vigilância Epidemiológica
+      - Em uma organização
+      - Tomando como referência
+      - No contexto da
+      - A Administração Financeira

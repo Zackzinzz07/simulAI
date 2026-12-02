@@ -1,0 +1,40 @@
+# estilo_visual observado nas primeiras páginas de caderno oficial da banca
+# (provas_pdf/estilo_ref/ibade2019_recenseador-01.png a -03.png).
+ibade:
+  nome_oficial: "Instituto Brasileiro de Apoio e Desenvolvimento Executivo (IBADE)"
+  estilo_visual:
+    fonte_titulo: "Calibri / Arial Bold, 10pt-12pt (sem serifa)"
+    fonte_corpo: "Calibri / Arial, 9pt-9.5pt (sem serifa; peso regular no enunciado e alternativas)"
+    layout_colunas: 2
+    divisor_colunas: "Linha vertical contínua fina preta entre as colunas"
+    numeracao_questoes: "Rótulo 'Questão X' em negrito em linha própria acima do enunciado"
+    formato_alternativas: "Letra maiúscula entre parênteses: (A), (B), (C), (D), (E)"
+    cores_dominantes: ["Preto", "Branco"]
+    elementos_graficos:
+      cabecalho: "Linha superior com nome do órgão à esquerda, nome do certame ao centro e sigla da banca à direita, sublinhada por fio horizontal fino"
+      rodape: "Fio horizontal fino acima do nome do cargo à esquerda e indicação de tipo de prova e página à direita"
+    margens:
+      superior_cm: 1.5
+      inferior_cm: 1.5
+      esquerda_cm: 1.5
+      direita_cm: 1.5
+    caixa_instrucoes: "Capa aberta sem moldura lateral, com quadro destacado para código da prova e duração, faixa entre linhas horizontais para transcrição grafotécnica e bloco de instruções gerais delimitado por barras horizontais espessas"
+  caracteristicas_prova:
+    tipo_predominante: "Múltipla Escolha (5 alternativas: A, B, C, D, E)"
+    total_questoes_padrao: 50
+    frase_antifraude_exemplo: "Frase para exame grafotécnico destacada entre linhas na capa e variação por código/tipo de prova"
+    altura_media_questao_cm: 6.5
+    densidade_texto: "Média; enunciados curtos a médios e alternativas diretas"
+  estrutura_disciplinas_padrao:
+    - ordem: 1
+      nome: "Língua Portuguesa"
+      quantidade_questoes: 15
+    - ordem: 2
+      nome: "Matemática"
+      quantidade_questoes: 10
+    - ordem: 3
+      nome: "Conhecimentos Gerais"
+      quantidade_questoes: 10
+    - ordem: 4
+      nome: "Conhecimentos Específicos"
+      quantidade_questoes: 15

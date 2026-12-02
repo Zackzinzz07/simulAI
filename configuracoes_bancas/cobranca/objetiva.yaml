@@ -1,0 +1,237 @@
+# Perfil de cobrança — Objetiva Concursos
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (4926 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+objetiva:
+  nome_banca: Objetiva Concursos
+  fonte_do_perfil:
+    questoes: 4926
+    fontes:
+      pci: 4658
+      qconcursos: 250
+      quadrix_pdf: 18
+    grupos_distribuicao:
+      lingua_portuguesa: 583
+      matematica_raciocinio: 551
+      informatica: 519
+      direito: 1339
+      conhecimentos_especificos: 1934
+    anos_min: 2012
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 4 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 4926
+      certo_errado: 0
+    alternativas_distribuicao:
+      4: 4390
+      5: 536
+    usa_exceto: true
+    exceto: 0.0242
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 52
+      alternativa: 1748
+      assertiva: 1
+      item: 461
+    enunciado_mediana_chars: 222
+    enunciado_p90_chars: 523
+    alternativa_media_chars: 40
+    com_texto_base: 0.0028
+    negativa: 0.0623
+    afirmativas_i_ii_iii: 0.1612
+    verdadeiro_falso: 0.0
+    lacuna: 0.0989
+    caso_pratico: 0.0323
+    enunciado_termina_em:
+      pergunta: 0.1429
+      frase_incompleta: 0.5836
+    aberturas_comuns:
+    - De acordo com
+    - Assinalar a alternativa
+    - Em conformidade com
+    - Em relação à
+    - Segundo a Lei
+    - Conforme a Lei
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 583
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 583
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 515
+        5: 68
+      enunciado_mediana_chars: 114
+      enunciado_p90_chars: 325
+      alternativa_media_chars: 30
+      com_texto_base: 0.024
+      exceto: 0.012
+      negativa: 0.1029
+      afirmativas_i_ii_iii: 0.0978
+      verdadeiro_falso: 0.0
+      lacuna: 0.1389
+      caso_pratico: 0.0257
+      enunciado_termina_em:
+        pergunta: 0.0926
+        frase_incompleta: 0.5815
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 0
+        alternativa: 345
+        assertiva: 1
+        item: 50
+      aberturas_comuns:
+      - Assinalar a alternativa
+      - Em relação à
+      - De acordo com
+      - Em relação ao
+      - Em relação aos
+      - Em qual das
+    matematica_raciocinio:
+      questoes: 551
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 551
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 490
+        5: 61
+      enunciado_mediana_chars: 200
+      enunciado_p90_chars: 366
+      alternativa_media_chars: 8
+      com_texto_base: 0.0
+      exceto: 0.0018
+      negativa: 0.0181
+      afirmativas_i_ii_iii: 0.0254
+      verdadeiro_falso: 0.0
+      lacuna: 0.0073
+      caso_pratico: 0.1597
+      enunciado_termina_em:
+        pergunta: 0.5862
+        frase_incompleta: 0.3212
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 6
+        alternativa: 123
+        assertiva: 0
+        item: 19
+      aberturas_comuns:
+      - Assinalar a alternativa
+      - Analisar a sequência
+      - Sabendo-se que a
+      - Considerando-se os conjuntos
+      - A sequência lógica
+      - Em uma loja
+    informatica:
+      questoes: 519
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 519
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 434
+        5: 85
+      enunciado_mediana_chars: 237
+      enunciado_p90_chars: 445
+      alternativa_media_chars: 30
+      com_texto_base: 0.0
+      exceto: 0.0096
+      negativa: 0.0193
+      afirmativas_i_ii_iii: 0.1079
+      verdadeiro_falso: 0.0
+      lacuna: 0.1098
+      caso_pratico: 0.0077
+      enunciado_termina_em:
+        pergunta: 0.2389
+        frase_incompleta: 0.5183
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 41
+        alternativa: 169
+        assertiva: 0
+        item: 53
+      aberturas_comuns:
+      - Assinalar a alternativa
+      - De acordo com
+      - Um usuário está
+      - No Microsoft Word
+      - No sistema operacional
+      - Sobre hardware analisar
+    direito:
+      questoes: 1339
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 1339
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 1199
+        5: 140
+      enunciado_mediana_chars: 247
+      enunciado_p90_chars: 549
+      alternativa_media_chars: 44
+      com_texto_base: 0.0
+      exceto: 0.0508
+      negativa: 0.0851
+      afirmativas_i_ii_iii: 0.2539
+      verdadeiro_falso: 0.0
+      lacuna: 0.118
+      caso_pratico: 0.0239
+      enunciado_termina_em:
+        pergunta: 0.0217
+        frase_incompleta: 0.699
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 380
+        assertiva: 0
+        item: 140
+      aberturas_comuns:
+      - De acordo com
+      - Em conformidade com
+      - Segundo a Lei
+      - Conforme a Lei
+      - Com base na
+      - Considerando-se a Lei
+    conhecimentos_especificos:
+      questoes: 1934
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 1934
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 1752
+        5: 182
+      enunciado_mediana_chars: 249
+      enunciado_p90_chars: 613
+      alternativa_media_chars: 53
+      com_texto_base: 0.0
+      exceto: 0.0196
+      negativa: 0.0584
+      afirmativas_i_ii_iii: 0.1691
+      verdadeiro_falso: 0.0
+      lacuna: 0.0967
+      caso_pratico: 0.0103
+      enunciado_termina_em:
+        pergunta: 0.09
+        frase_incompleta: 0.5967
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 3
+        alternativa: 731
+        assertiva: 0
+        item: 199
+      aberturas_comuns:
+      - De acordo com
+      - Assinalar a alternativa
+      - Em conformidade com
+      - Em relação à
+      - Em relação ao
+      - A respeito da

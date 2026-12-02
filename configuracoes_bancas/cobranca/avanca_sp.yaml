@@ -1,0 +1,235 @@
+# Perfil de cobrança — Avança SP
+#
+# Como foi medido: automático via scripts/medir_perfil_banca.py (5840 questões).
+# Data da medição: 02/12/2026
+# Fonte: acervo local (questões não distribuídas; apenas medidas agregadas).
+# Aviso: questões de agregadores podem conter erro de gabarito, mas isso não
+# afeta as medidas de formato, extensão e estilo de enunciado.
+avanca_sp:
+  nome_banca: Avança SP
+  fonte_do_perfil:
+    questoes: 5840
+    fontes:
+      pci: 5490
+      prova_pdf: 9
+      qconcursos: 332
+      quadrix_pdf: 9
+    grupos_distribuicao:
+      lingua_portuguesa: 767
+      matematica_raciocinio: 646
+      informatica: 609
+      direito: 968
+      conhecimentos_especificos: 2850
+    anos_min: 2023
+    anos_max: 2026
+    aviso_amostra: Perfil reflete a amostra do acervo (100% de agregadores) e pode
+      não representar a banca inteira.
+  caracteristicas_prova:
+    tipo_predominante: Múltipla escolha, 5 alternativas
+    formato: multipla_escolha
+    formatos_distribuicao:
+      multipla_escolha: 5839
+      certo_errado: 1
+    alternativas_distribuicao:
+      4: 12
+      5: 5827
+    usa_exceto: true
+    exceto: 0.0123
+    palavra_de_comando: alternativa
+    palavras_de_comando_contagem:
+      opção: 105
+      alternativa: 1980
+      assertiva: 47
+      item: 125
+    enunciado_mediana_chars: 200
+    enunciado_p90_chars: 483
+    alternativa_media_chars: 53
+    com_texto_base: 0.012
+    negativa: 0.0334
+    afirmativas_i_ii_iii: 0.0622
+    verdadeiro_falso: 0.017
+    lacuna: 0.0753
+    caso_pratico: 0.0416
+    enunciado_termina_em:
+      pergunta: 0.2702
+      frase_incompleta: 0.4976
+    aberturas_comuns:
+    - Assinale a alternativa
+    - De acordo com
+    - Qual é o
+    - Em relação à
+    - No que tange
+    - Analise os itens
+  estilo_cobranca:
+    lingua_portuguesa:
+      questoes: 767
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 767
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 767
+      enunciado_mediana_chars: 127
+      enunciado_p90_chars: 349
+      alternativa_media_chars: 46
+      com_texto_base: 0.043
+      exceto: 0.0039
+      negativa: 0.0443
+      afirmativas_i_ii_iii: 0.043
+      verdadeiro_falso: 0.0039
+      lacuna: 0.1173
+      caso_pratico: 0.0248
+      enunciado_termina_em:
+        pergunta: 0.1578
+        frase_incompleta: 0.4094
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 2
+        alternativa: 400
+        assertiva: 3
+        item: 2
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Analise as sentenças
+      - Marque a alternativa
+      - Leia a frase
+      - Identifique a alternativa
+      - No que tange
+    matematica_raciocinio:
+      questoes: 646
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 646
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 7
+        5: 639
+      enunciado_mediana_chars: 186
+      enunciado_p90_chars: 370
+      alternativa_media_chars: 10
+      com_texto_base: 0.0
+      exceto: 0.0
+      negativa: 0.0031
+      afirmativas_i_ii_iii: 0.0294
+      verdadeiro_falso: 0.0
+      lacuna: 0.031
+      caso_pratico: 0.1718
+      enunciado_termina_em:
+        pergunta: 0.7384
+        frase_incompleta: 0.1981
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 1
+        alternativa: 77
+        assertiva: 0
+        item: 10
+      aberturas_comuns:
+      - Assinale a alternativa
+      - Em uma loja
+      - Um pacote de
+      - Um grupo de
+      - Observe as seguintes
+      - Qual é o
+    informatica:
+      questoes: 609
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 608
+        certo_errado: 1
+      alternativas_distribuicao:
+        5: 608
+      enunciado_mediana_chars: 220
+      enunciado_p90_chars: 461
+      alternativa_media_chars: 34
+      com_texto_base: 0.0
+      exceto: 0.0033
+      negativa: 0.0115
+      afirmativas_i_ii_iii: 0.0443
+      verdadeiro_falso: 0.0148
+      lacuna: 0.0952
+      caso_pratico: 0.0197
+      enunciado_termina_em:
+        pergunta: 0.1445
+        frase_incompleta: 0.6519
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 50
+        alternativa: 193
+        assertiva: 0
+        item: 16
+      aberturas_comuns:
+      - No sistema operacional
+      - Assinale a alternativa
+      - O Microsoft Word
+      - No Microsoft Excel
+      - No Microsoft Word
+      - Qual dos seguintes
+    direito:
+      questoes: 968
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 968
+        certo_errado: 0
+      alternativas_distribuicao:
+        5: 968
+      enunciado_mediana_chars: 208
+      enunciado_p90_chars: 493
+      alternativa_media_chars: 68
+      com_texto_base: 0.0
+      exceto: 0.031
+      negativa: 0.0413
+      afirmativas_i_ii_iii: 0.0723
+      verdadeiro_falso: 0.0289
+      lacuna: 0.0857
+      caso_pratico: 0.0548
+      enunciado_termina_em:
+        pergunta: 0.1973
+        frase_incompleta: 0.5455
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 13
+        alternativa: 369
+        assertiva: 14
+        item: 40
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - Analise os itens
+      - Em conformidade com
+      - Nos termos da
+      - No que tange
+    conhecimentos_especificos:
+      questoes: 2850
+      formato: multipla_escolha
+      formatos_distribuicao:
+        multipla_escolha: 2850
+        certo_errado: 0
+      alternativas_distribuicao:
+        4: 5
+        5: 2845
+      enunciado_mediana_chars: 218
+      enunciado_p90_chars: 535
+      alternativa_media_chars: 63
+      com_texto_base: 0.013
+      exceto: 0.013
+      negativa: 0.0393
+      afirmativas_i_ii_iii: 0.0751
+      verdadeiro_falso: 0.0207
+      lacuna: 0.0663
+      caso_pratico: 0.0168
+      enunciado_termina_em:
+        pergunta: 0.246
+        frase_incompleta: 0.54
+      palavra_de_comando: alternativa
+      palavras_de_comando_contagem:
+        opção: 39
+        alternativa: 941
+        assertiva: 30
+        item: 57
+      aberturas_comuns:
+      - De acordo com
+      - Assinale a alternativa
+      - Em relação à
+      - Qual é o
+      - Leia o enunciado
+      - Qual das seguintes
