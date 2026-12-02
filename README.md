@@ -14,6 +14,21 @@ O repositório guarda o conhecimento: método, editais, perfis de banca, taxonom
 
 > Status: começo de vida. O código veio de um banco de questões pessoal usado na preparação para concursos (CBMDF e IBGE), e está sendo generalizado. Veja as limitações abaixo antes de usar.
 
+## Resultado do primeiro teste
+
+Rodada 1 do placar em 02/12/2026: concurso IBGE Recenseador (Cesgranrio), 3 capítulos da apostila, 45 questões por lado, avaliador cego automático de outra família (Claude Sonnet 5.5) com [placar/rubrica.md](placar/rubrica.md).
+
+| Métrica | Gemini sem método | NotebookLM com a apostila | Gemini com o método | Provas oficiais |
+|---|---|---|---|---|
+| Questão aproveitável | 29% | 22% | 98% | 36% |
+| Cobra o que não está na fonte | 53% | 29% | 0% | 47% |
+| Certa é a mais longa | 31% | 56% | 2% | 20% |
+| Nível obtido = nível pedido | 31% | 4% | 53% | n/a |
+
+O método zera a invenção de conteúdo (0% cobrando o que não está na fonte) e ter só a apostila (NotebookLM) não basta. O ponto fraco ainda é acertar o nível pedido (53%). As provas oficiais tiveram aproveitável baixo porque 47% delas são de censos anteriores e cobram o que a apostila atual não traz.
+
+Resultado preliminar: falta a revisão humana às cegas (20% de cada lado) e um segundo avaliador de outra família. Detalhes em [placar/execucoes/2026-12-02/resumo.md](placar/execucoes/2026-12-02/resumo.md).
+
 ## O que já funciona
 
 Testado no material do IBGE Recenseador 2026:
@@ -22,9 +37,52 @@ Testado no material do IBGE Recenseador 2026:
 - **Transcrição de provas oficiais em PDF por agente** (`skills/transcrever-prova/`), com conferência automática do gabarito contra a chave oficial. Em 17 cadernos, o gabarito bateu em todos.
 - **Auditoria de questões por agente** (`skills/auditar-questoes/`): gabarito, conteúdo, questão incompleta ou desatualizada. Conferida por amostragem humana.
 - **PDF por matéria e conteúdo**, e **simulados no quadro de questões do edital**, sem repetir questão entre simulados (`scripts/exportar_ibge_drive.py`).
-- **Estilos de PDF por banca** (`simulados/estilos/`) e app web local (`web_api.py`, `web/`).
+- **Perfis de cobrança de 23 bancas** (`configuracoes_bancas/cobranca/`), medidos automaticamente a partir do acervo local (21 têm `aviso_amostra` por virem quase só de agregadores).
+- **Estilo visual de caderno para 8 bancas** (`configuracoes_bancas/<banca>.yaml` e `simulados/estilos/`), layout universal para as demais e app web local (`web_api.py`, `web/`).
+- **Placar comparativo** com rodada 1 executada ([placar/execucoes/2026-12-02/resumo.md](placar/execucoes/2026-12-02/resumo.md)).
+- **CI no GitHub Actions** (`.github/workflows/testes.yml`) com Postgres 16, `ruff` nos arquivos alterados e `pytest`.
 
-## Como rodar
+## Comece por aqui (sem banco de dados)
+
+Para gerar questões usando suas próprias apostilas ou leis, não precisa instalar Postgres nem montar acervo. A pasta `provas_pdf/` está no `.gitignore`: coloque nela suas apostilas, provas e arquivos de saída; nada dali vai para o git.
+
+### Com Claude Code, Gemini CLI ou Codex
+
+Clone o repositório e abra o agente na pasta do projeto:
+
+```bash
+git clone https://github.com/Zackzinzz07/simulAI.git
+```
+
+Coloque a apostila em `provas_pdf/` e faça um pedido indicando o método (`skills/gerar-questoes/SKILL.md`), os critérios de nível (`docs/niveis.md`) e o arquivo da fonte:
+
+```text
+Siga skills/gerar-questoes/SKILL.md. Gere 10 questões de <item do edital>, banca FGV, nível 2, fonte provas_pdf/apostila.pdf. Salve em provas_pdf/questoes.json.
+```
+
+Sem fonte, o agente não gera. Depois, rode o validador de geração (usa só a biblioteca padrão do Python, sem instalar pacotes e sem Postgres):
+
+```bash
+python3 -m skills.validar geracao provas_pdf/questoes.json
+```
+
+Para revisar as questões geradas, use um modelo de outra família como revisor cego, sem mostrar o gabarito.
+
+### Com NotebookLM
+
+Dá para usar só a parte de instruções do método. Suba como fontes no caderno: sua apostila, `skills/gerar-questoes/SKILL.md`, `docs/niveis.md` e o perfil da banca (`configuracoes_bancas/cobranca/<banca>.yaml`; se o NotebookLM não aceitar o arquivo `.yaml`, cole o conteúdo como fonte de texto). Depois peça:
+
+```text
+Siga skills/gerar-questoes/SKILL.md e docs/niveis.md. Gere 10 questões de <item do edital>, banca FGV, nível 2, usando só a apostila como fonte.
+```
+
+No NotebookLM não rodam o validador nem o revisor cego automático. No placar, o NotebookLM só com a apostila teve 22% de questões aproveitáveis; o NotebookLM com o método ainda não foi medido.
+
+### Só o PDF no estilo da banca
+
+Para montar cadernos em PDF no formato visual da banca usando um banco local de questões, siga a seção abaixo (exige Postgres e acervo).
+
+## Como rodar o acervo completo (Postgres)
 
 Precisa de Python 3.12+ e PostgreSQL.
 
@@ -69,7 +127,7 @@ Testes (usam o banco de `TEST_DATABASE_URL`):
 | Pasta | O que tem |
 |---|---|
 | `configuracoes_editais/` | Editais em YAML (matérias, pesos, conteúdo programático literal) |
-| `configuracoes_bancas/`, `simulados/estilos/` | Perfil e estilo visual de cada banca |
+| `configuracoes_bancas/`, `simulados/estilos/` | Perfil de cobrança medido (`cobranca/`), estilo visual do caderno e layout |
 | `skills/` | Tarefas para agentes: instrução, formato de saída e verificação |
 | `placar/` | O teste comparativo que decide se uma mudança na geração entra |
 | `scrapers/` | Coletores (automação) e parsers (funções puras) por fonte |
@@ -90,14 +148,15 @@ Cada item é um lugar onde dá para ajudar.
 3. **Gabaritos errados em agregadores.** Na auditoria do material do IBGE, 427 de 2.412 questões de Matemática e 61 de 1.293 de Português vindas de um agregador tinham gabarito errado. Uma amostra foi conferida à mão, e o agente estava certo em todas. Tudo que vem de agregador deve entrar como "não verificado".
 4. **Questões com figura, mapa ou tabela são descartadas.** A extração de PDF é só de texto.
 5. **Configuração presa ao primeiro uso.** A lista de provas é fixa em `scripts/exportar_questoes_edital.py`, há casos especiais de concursos do autor, o Postgres é obrigatório e as migrações rodam a cada conexão.
-6. **Nível de dificuldade ainda não medido.** A ideia de usar um modelo pequeno respondendo "no chute" como medida de dificuldade **não funcionou**: ele acertou 5 de 5 questões oficiais, inclusive a mais difícil, em 3 rodadas. Provavelmente essas provas estão no treino dos modelos. O nível sai de critérios objetivos (`docs/niveis.md`) e, depois, do acerto de pessoas reais.
-7. **Método de geração ainda não medido.** O placar (`placar/`) está desenhado, mas ainda não foi rodado.
+6. **Nível de dificuldade difícil de acertar.** A ideia de usar um modelo pequeno respondendo "no chute" como medida de dificuldade **não funcionou**: ele acertou 5 de 5 questões oficiais, inclusive a mais difícil, em 3 rodadas. Provavelmente essas provas estão no treino dos modelos. O nível sai de critérios objetivos (`docs/niveis.md`) e, depois, do acerto de pessoas reais. No placar, o método acertou o nível pedido em 53% das questões.
+7. **Placar preliminar.** A rodada 1 usou um único avaliador automático (Claude Sonnet 5.5), sem revisão humana às cegas (20% de cada lado) nem segundo avaliador de outra família. Só cobriu uma rodada, um concurso (IBGE Recenseador) e uma banca (Cesgranrio).
 8. **Questão repetida entre fontes só é detectada se o texto for idêntico.**
 9. **Poucos coletores de banca oficial.** O coletor de agregador (PCI, `scrapers/pci/`) é opcional e roda na máquina de quem quiser, com pausa entre páginas e sem furar CAPTCHA. Fontes que exigem login ficam de fora.
 10. **Alguns módulos furam a divisão de camadas.** Exemplos: `scrapers/pci/coletor_v2.py` grava direto no banco, e `scrapers/consulplan/parser.py` chama programa externo.
 11. **Testes de parser sem fixture.** As provas e páginas salvas que os testes de parser usavam são de terceiros e não vêm no repositório. Esses testes são pulados até existirem fixtures sintéticas (`tests/fixtures/LEIA-ME.md`).
-12. **Testes que já falhavam na origem.** `tests/test_db.py::test_migration_004_agrupa_variantes_de_materia_e_faz_backfill` falha. Os testes de `tests/test_ui_integration.py` precisam do navegador do Playwright (`.venv/bin/playwright install chromium`) e do app web rodando. O resto da suíte passa: 437 testes em 01/12/2026.
+12. **Testes que já falhavam na origem.** `tests/test_db.py::test_migration_004_agrupa_variantes_de_materia_e_faz_backfill` falha. Os testes de `tests/test_ui_integration.py` precisam do navegador do Playwright (`.venv/bin/playwright install chromium`) e do app web rodando. O resto da suíte passa: 503 testes passam e 36 são pulados em 02/12/2026.
 13. **Lint herdado.** `ruff check .` acusa cerca de 160 problemas em arquivos antigos. O hook só formata o arquivo editado, então eles somem conforme o código é mexido. Arrumar em lote também é bem-vindo.
+14. **Perfis de banca ainda parciais.** Os perfis de cobrança foram medidos sobre acervo de agregadores (21 de 23 trazem `aviso_amostra`: leia o aviso antes de confiar). O estilo visual próprio de PDF cobre só 8 bancas (AOCP, Cebraspe, Cesgranrio, Consulplan, FGV, IADES, IBADE, IBFC), e as medidas de layout vieram de poucos cadernos.
 
 ## Como contribuir
 
@@ -111,10 +170,11 @@ Cada pessoa melhora uma peça sem precisar entender o resto:
 
 ## O placar
 
-Toda mudança no jeito de gerar questões roda o mesmo teste e só entra se o placar melhorar ([placar/README.md](placar/README.md)). São três lados:
+Toda mudança no jeito de gerar questões roda o mesmo teste e só entra se o placar melhorar ([placar/README.md](placar/README.md)). A rodada 1 já rodou ([placar/execucoes/2026-12-02/resumo.md](placar/execucoes/2026-12-02/resumo.md)). São quatro lados:
 
 - questões reais de provas oficiais;
 - IA sem método;
+- NotebookLM com a apostila;
 - IA com o método do projeto.
 
 O que se mede:

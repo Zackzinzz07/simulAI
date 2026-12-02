@@ -41,11 +41,11 @@ Modelos, fontes e questões reais ficam só na máquina de quem usa. Não vão p
 
 Toda questão gerada segue o estilo da banca do edital. Estilo da banca não é enfeite: é o que faz a questão parecer de prova e não de quiz.
 
-1. **Abra o perfil da banca** (`configuracoes_bancas/<banca>.yaml`) e o edital (`formato`, `opcoes`) antes de escrever. Dali saem o formato (múltipla escolha de 4 ou 5 alternativas, ou Certo/Errado), o número de alternativas e a densidade do enunciado (`densidade_texto`).
+1. **Abra o perfil de cobrança da banca** (`configuracoes_bancas/cobranca/<slug>.yaml`, disponível para 23 bancas) e o edital (`formato`, `opcoes`) antes de escrever. Para a Cesgranrio, use também `configuracoes_bancas/cesgranrio.yaml`, medido à mão em 270 questões oficiais. Dali saem o formato (múltipla escolha de 4 ou 5 alternativas, ou Certo/Errado), o número de alternativas e os padrões de cobrança.
 2. **Aprenda o jeito de cobrar nos `modelos`**: como a banca abre o enunciado, que formatos de nível 2 e 3 ela usa (afirmativas, caso prático, "exceto"), como escreve as alternativas. Copie o jeito, nunca o texto.
 3. **O que o estilo da banca decide:** formato, número de alternativas, densidade e tom do enunciado, tipo de cobrança. **O que ele não decide:** nível (vem de `docs/niveis.md`), gabarito e prova do gabarito (vêm da fonte). Estilo nunca justifica um gabarito sem trecho da fonte.
 4. **O estilo visual do PDF** (`simulados/estilos/`: colunas, fonte, margens, cabeçalho) cuida só do layout. Ele não muda o texto da questão e não substitui o perfil da banca.
-5. **Banca sem perfil em `configuracoes_bancas/` não gera sem aviso.** Use só o que o edital fixa (formato e nº de alternativas), diga no início da resposta que o estilo de cobrança não foi calibrado e peça `modelos` reais da banca. Hoje não têm perfil: Quadrix, Consulplan e outras. O perfil da Cesgranrio (`cesgranrio.yaml`) foi medido em 270 questões oficiais e é o exemplo de como montar um.
+5. **Banca sem perfil em `configuracoes_bancas/cobranca/` não gera sem aviso.** Use só o que o edital fixa (formato e nº de alternativas), diga no início da resposta que o estilo de cobrança não foi calibrado e peça `modelos` reais da banca. Se o perfil tiver `aviso_amostra`, trate as medidas como indicação e dê mais peso aos `modelos` reais.
 6. **Cada questão leva o campo `banca`** com o nome da banca cujo estilo foi seguido. Um lote mistura bancas só se o pedido mandar.
 
 ## Método
