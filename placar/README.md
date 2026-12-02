@@ -19,11 +19,15 @@ Quando um PR propõe mudança no método, o placar compara o **B2 candidato** co
 - **Concurso:** IBGE Recenseador 2026, banca Cesgranrio (`configuracoes_editais/ibge_recenseador_conteudo_programatico.yaml`, Edital nº 03/2026).
 - **Matéria e fonte:** Conhecimentos Técnicos, apostila oficial do 12º Censo Agropecuário, Florestal e Aquícola (IBGE/ENCE/CTA, disponibilizada no site da Cesgranrio).
 - **Conteúdos selecionados (3 capítulos da apostila):**
-  1. `Produtores sem área`
-  2. `Situações especiais`
-  3. `Orientações de navegação para o trabalho em campo`
-- **Volume por conteúdo e por lado:** 15 questões por conteúdo em cada lado (45 questões por lado, 135 questões no placar completo).
-- **Distribuição de nível pedida:** metade no nível 2 e metade no nível 3, seguindo os critérios de `docs/niveis.md`. Como 15 é ímpar, adota-se a divisão fixa de 8 questões no nível 2 e 7 no nível 3 para `Produtores sem área` e `Orientações de navegação para o trabalho em campo`, e 7 no nível 2 e 8 no nível 3 para `Situações especiais` (total por lado: 23 no nível 2 e 22 no nível 3).
+  1. `Estrutura Organizacional Censitária`
+  2. `Instrumentos de trabalho`
+  3. `Estabelecimento Agropecuário`
+- **Por que esses três:** são os capítulos com mais questão de prova oficial auditada no acervo de teste (33, 23 e 24; dessas, 10, 7 e 9 da Cesgranrio). A primeira escolha ("Produtores sem área", "Situações especiais" e "Orientações de navegação") tinha 1, 2 e 1 questões oficiais, o que deixaria o Lado A vazio.
+- **Volume por conteúdo e por lado:** 15 questões por conteúdo em cada lado (45 questões por lado).
+- **Distribuição de nível pedida:** 8 no nível 2 e 7 no nível 3 em `Estrutura Organizacional Censitária` e `Instrumentos de trabalho`; 7 no nível 2 e 8 no nível 3 em `Estabelecimento Agropecuário` (por lado: 23 no nível 2 e 22 no nível 3).
+- **Lado A:** as 15 questões oficiais de cada capítulo, Cesgranrio primeiro e as demais bancas sorteadas com semente fixa.
+- **Modelos para o B2:** questões oficiais da Cesgranrio de **outros** capítulos, para o método aprender o jeito da banca sem ver as questões do Lado A.
+- **Lado B1 extra (NotebookLM):** a mesma IA da família Gemini, mas com a apostila carregada como fonte e sem o método. É o que um concurseiro cuidadoso faz hoje, e separa o ganho que vem de "ter a fonte" do ganho que vem do método.
 
 ### Regra para o Lado A quando faltar questão oficial idêntica
 

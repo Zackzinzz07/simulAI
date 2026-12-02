@@ -1,0 +1,69 @@
+# Perfil de cobrança da Fundação Cesgranrio.
+#
+# Medido, não estimado: 270 questões de 5 provas oficiais do IBGE aplicadas
+# pela Cesgranrio (Recenseador 2006, 2009 e 2010; ACM/ACS 2006 e 2009),
+# transcritas pela skill transcrever-prova com gabarito conferido contra a
+# chave oficial. As provas não estão no repositório; só as medidas.
+# Contagem em 02/12/2026. Ao acrescentar provas, refazer as medidas.
+#
+# Sem estilo_visual: o layout do caderno ainda não foi medido, e o gerador
+# de PDF (simulados/gerador_multibanca.py) não registra esta banca.
+cesgranrio:
+  nome_oficial: "Fundação Cesgranrio"
+  fonte_do_perfil:
+    provas: 5
+    questoes: 270
+    anos: [2006, 2009, 2010]
+    orgao: "IBGE"
+  caracteristicas_prova:
+    tipo_predominante: "Múltipla escolha, 5 alternativas (A a E)"
+    alternativas_observadas: {5: 220, 4: 50} # as 4 alternativas são de 2010; o edital do concurso manda
+    gabarito_distribuicao: {A: 54, B: 58, C: 57, D: 59, E: 42}
+    usa_exceto: false # 0 de 270 questões
+    palavra_de_comando: "opção" # "Assinale a opção..."; "alternativa" aparece 1 vez em 270
+    densidade_texto: "Baixa a média; enunciado curto e direto, sem texto que não serve"
+  estilo_cobranca:
+    # Medidas por grupo de matéria: mediana de caracteres do enunciado e
+    # percentual de questões com cada formato.
+    conhecimentos_tecnicos:
+      questoes: 95
+      enunciado_mediana_chars: 98
+      enunciado_p90_chars: 349
+      alternativa_media_chars: 33
+      caso_pratico: 0.39 # situação de campo: recenseador, morador, informante
+      negativa: 0.16 # "NÃO", "INCORRETA" em destaque
+      afirmativas_i_ii_iii: 0.13
+      verdadeiro_falso: 0.0
+      enunciado_termina_em:
+        frase_incompleta: 0.80 # termina em ":" ou no meio da frase; a opção completa a frase
+        pergunta: 0.10
+      alternativas: "Terminam em ponto final; nas afirmativas, o padrão é 'I, apenas.', 'I e II, apenas.'"
+      aberturas_comuns:
+        - "Entre os exemplos..."
+        - "Assinale a opção..."
+        - "Analise os seguintes..."
+        - "O Manual do Recenseador..."
+    lingua_portuguesa:
+      questoes: 50
+      enunciado_mediana_chars: 110
+      alternativa_media_chars: 36
+      com_texto_base: 0.82
+      negativa: 0.14
+      lacuna: 0.10
+      afirmativas_i_ii_iii: 0.02
+      aberturas_comuns:
+        - "De acordo com o texto..."
+        - "Segundo o texto..."
+        - "No segundo parágrafo..."
+    matematica:
+      questoes: 50
+      enunciado_mediana_chars: 207
+      enunciado_p90_chars: 446
+      alternativa_media_chars: 4 # números
+      caso_pratico: 0.06
+      negativa: 0.12
+      observacao: "Problema contextualizado curto (urna, fila, tabela, recenseadores); quase nunca cobra fórmula solta"
+  como_usar:
+    - "Formato e número de alternativas: siga o edital do concurso; este perfil só serve de desempate."
+    - "Copie o jeito de cobrar, nunca o texto das questões reais."
+    - "Nível 2 e 3 na Cesgranrio: caso prático de campo e afirmativas I/II/III. Não use EXCETO nem V/F."

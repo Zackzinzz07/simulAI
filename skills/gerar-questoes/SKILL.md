@@ -45,7 +45,7 @@ Toda questão gerada segue o estilo da banca do edital. Estilo da banca não é 
 2. **Aprenda o jeito de cobrar nos `modelos`**: como a banca abre o enunciado, que formatos de nível 2 e 3 ela usa (afirmativas, caso prático, "exceto"), como escreve as alternativas. Copie o jeito, nunca o texto.
 3. **O que o estilo da banca decide:** formato, número de alternativas, densidade e tom do enunciado, tipo de cobrança. **O que ele não decide:** nível (vem de `docs/niveis.md`), gabarito e prova do gabarito (vêm da fonte). Estilo nunca justifica um gabarito sem trecho da fonte.
 4. **O estilo visual do PDF** (`simulados/estilos/`: colunas, fonte, margens, cabeçalho) cuida só do layout. Ele não muda o texto da questão e não substitui o perfil da banca.
-5. **Banca sem perfil em `configuracoes_bancas/` não gera sem aviso.** Use só o que o edital fixa (formato e nº de alternativas), diga no início da resposta que o estilo de cobrança não foi calibrado e peça `modelos` reais da banca. Hoje não têm perfil: Cesgranrio (a banca do IBGE), Quadrix e outras.
+5. **Banca sem perfil em `configuracoes_bancas/` não gera sem aviso.** Use só o que o edital fixa (formato e nº de alternativas), diga no início da resposta que o estilo de cobrança não foi calibrado e peça `modelos` reais da banca. Hoje não têm perfil: Quadrix, Consulplan e outras. O perfil da Cesgranrio (`cesgranrio.yaml`) foi medido em 270 questões oficiais e é o exemplo de como montar um.
 6. **Cada questão leva o campo `banca`** com o nome da banca cujo estilo foi seguido. Um lote mistura bancas só se o pedido mandar.
 
 ## Método
