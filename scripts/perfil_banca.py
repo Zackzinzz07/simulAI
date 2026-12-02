@@ -99,31 +99,17 @@ ALIASES_BANCA: dict[str, tuple[str, ...]] = {
         "IADES",
         "INSTITUTO AMERICANO DE DESENVOLVIMENTO",
     ),
-    "fundatec": (
-        "FUNDATEC",
-    ),
-    "idecan": (
-        "IDECAN",
-    ),
+    "fundatec": ("FUNDATEC",),
+    "idecan": ("IDECAN",),
     "selecon": (
         "SELECON",
         "INSTITUTO SELECON",
     ),
-    "ibade": (
-        "IBADE",
-    ),
-    "fepese": (
-        "FEPESE",
-    ),
-    "faurgs": (
-        "FAURGS",
-    ),
-    "idib": (
-        "IDIB",
-    ),
-    "fumarc": (
-        "FUMARC",
-    ),
+    "ibade": ("IBADE",),
+    "fepese": ("FEPESE",),
+    "faurgs": ("FAURGS",),
+    "idib": ("IDIB",),
+    "fumarc": ("FUMARC",),
 }
 
 NOMES_OFICIAIS_BANCA: dict[str, str] = {
@@ -253,12 +239,7 @@ def classificar_grupo_materia(materia: str | None) -> str:
         )
     ) or re.search(r"\bti\b", norm):
         return "informatica"
-    if (
-        "direito" in norm
-        or "legislacao" in norm
-        or "constitucional" in norm
-        or "estatuto" in norm
-    ):
+    if "direito" in norm or "legislacao" in norm or "constitucional" in norm or "estatuto" in norm:
         return "direito"
     return "conhecimentos_especificos"
 
@@ -479,9 +460,7 @@ def medir_perfil(questoes: Sequence[Mapping[str, Any]]) -> dict[str, Any]:
         grupo = classificar_grupo_materia(q.get("materia"))
         grupos[grupo].append(q)
 
-    por_grupo = {
-        grupo: medir_conjunto(itens) for grupo, itens in grupos.items() if len(itens) > 0
-    }
+    por_grupo = {grupo: medir_conjunto(itens) for grupo, itens in grupos.items() if len(itens) > 0}
     return {
         "total": medir_conjunto(questoes),
         "por_grupo": por_grupo,
@@ -504,9 +483,7 @@ def _gerar_aviso_amostra(
             pct_grupo = round((maior_qtd / total_questoes) * 100)
             motivos.append(f"{pct_grupo}% em '{maior_grupo}'")
 
-    n_agregador = sum(
-        qtd for nome, qtd in fontes.items() if nome.lower() in _FONTES_AGREGADOR
-    )
+    n_agregador = sum(qtd for nome, qtd in fontes.items() if nome.lower() in _FONTES_AGREGADOR)
     if n_agregador / total_questoes > 0.80:
         pct_agreg = round((n_agregador / total_questoes) * 100)
         motivos.append(f"{pct_agreg}% de agregadores")
@@ -514,10 +491,7 @@ def _gerar_aviso_amostra(
     if not motivos:
         return None
     detalhe = " e ".join(motivos)
-    return (
-        f"Perfil reflete a amostra do acervo ({detalhe}) "
-        "e pode não representar a banca inteira."
-    )
+    return f"Perfil reflete a amostra do acervo ({detalhe}) e pode não representar a banca inteira."
 
 
 def montar_documento_perfil(

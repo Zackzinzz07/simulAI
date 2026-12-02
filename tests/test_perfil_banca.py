@@ -122,9 +122,7 @@ def test_medir_perfil_multipla_escolha_e_grupos() -> None:
         },
         {
             "materia": "Língua Portuguesa",
-            "enunciado": (
-                "Preencha corretamente a lacuna ____ na frase inventada sobre sintaxe?"
-            ),
+            "enunciado": ("Preencha corretamente a lacuna ____ na frase inventada sobre sintaxe?"),
             "alternativas": _alts(5),
         },
         {
@@ -163,9 +161,7 @@ def test_medir_perfil_multipla_escolha_e_grupos() -> None:
         },
         {
             "materia": "Contabilidade Geral",
-            "enunciado": (
-                "De acordo com a norma fictícia, NÃO se aplica o dispositivo ao caso."
-            ),
+            "enunciado": ("De acordo com a norma fictícia, NÃO se aplica o dispositivo ao caso."),
             "alternativas": _alts(5),
         },
         {
@@ -425,9 +421,7 @@ def test_representatividade_aviso_amostra_e_distribuicao_grupos() -> None:
         }
         for i in range(10)
     ]
-    doc_limite = montar_documento_perfil(
-        "fcc", questoes_limite, medir_perfil(questoes_limite)
-    )
+    doc_limite = montar_documento_perfil("fcc", questoes_limite, medir_perfil(questoes_limite))
     assert doc_limite["fcc"]["fonte_do_perfil"]["aviso_amostra"] is None
 
     questoes_desbalanceadas = [
