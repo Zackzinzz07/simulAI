@@ -15,6 +15,12 @@ cebraspe:
       esquerda_cm: 1.5
       direita_cm: 1.5
     caixa_instrucoes: "Retângulo com borda preta sólida na primeira página"
+    layout:
+      numeracao: "QUESTAO_N"
+      letras: "(A)"
+      divisor_colunas: "linha"
+      cabecalho_linha: "simples"
+      rodape_pagina: "centro"
   caracteristicas_prova:
     tipo_predominante: "Certo / Errado (C/E) com penalização por erro"
     total_questoes_padrao: 120

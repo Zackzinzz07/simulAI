@@ -354,9 +354,13 @@ class GeradorSimuladoMultiBanca:
     # ------------------------------------------------------------------
 
     def _layout_pagina(
-        self, canvas_obj, pagina_numero: int, info_concurso: Optional[Dict[str, Any]] = None
+        self,
+        canvas_obj,
+        pagina_numero: int,
+        info_concurso: Optional[Dict[str, Any]] = None,
+        desenhar_divisor: bool = True,
     ) -> Tuple[float, float, float, List[float]]:
-        """Desenha cabeçalho (apenas p1) e rodapé, calculando colunas compactas."""
+        """Desenha cabeçalho (apenas p1), rodapé e divisor de colunas."""
         margens = self.estilo.obter_margens_pontos()
         altura_cabecalho = self.estilo.desenhar_cabecalho(
             canvas_obj, pagina_numero, W, H, info_concurso=info_concurso
@@ -376,6 +380,10 @@ class GeradorSimuladoMultiBanca:
         calha_pt = self.estilo.cm_para_pontos(CALHA_CM)
         largura_coluna = (largura_util - calha_pt * (colunas - 1)) / colunas
         x_colunas = [margens["esquerda"] + i * (largura_coluna + calha_pt) for i in range(colunas)]
+
+        if desenhar_divisor and colunas == 2 and hasattr(self.estilo, "desenhar_divisor_colunas"):
+            x_centro = x_colunas[0] + largura_coluna + (calha_pt / 2.0)
+            self.estilo.desenhar_divisor_colunas(canvas_obj, x_centro, y_topo, y_fundo)
 
         return y_topo, y_fundo, largura_coluna, x_colunas
 
@@ -399,7 +407,7 @@ class GeradorSimuladoMultiBanca:
 
         pagina_numero = 1
         y_topo, y_fundo, largura_coluna, x_colunas = self._layout_pagina(
-            canvas_medicao, pagina_numero, info_concurso=info_concurso
+            canvas_medicao, pagina_numero, info_concurso=info_concurso, desenhar_divisor=False
         )
         colunas = len(x_colunas)
         col_idx = 0
@@ -538,7 +546,9 @@ class GeradorSimuladoMultiBanca:
 
         c.showPage()
         pagina_numero += 1
-        y_topo, y_fundo, _, _ = self._layout_pagina(c, pagina_numero, info_concurso=info_concurso)
+        y_topo, y_fundo, _, _ = self._layout_pagina(
+            c, pagina_numero, info_concurso=info_concurso, desenhar_divisor=False
+        )
         self._desenhar_gabarito(c, questoes, y_topo, y_fundo, pagina_numero, info_concurso)
 
         c.save()
@@ -574,7 +584,9 @@ class GeradorSimuladoMultiBanca:
             nonlocal y, pagina_numero
             c.showPage()
             pagina_numero += 1
-            topo, _, _, _ = self._layout_pagina(c, pagina_numero, info_concurso=info_concurso)
+            topo, _, _, _ = self._layout_pagina(
+                c, pagina_numero, info_concurso=info_concurso, desenhar_divisor=False
+            )
             y = topo
 
         titulo("GABARITO")

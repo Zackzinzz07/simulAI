@@ -19,6 +19,12 @@ ibade:
       esquerda_cm: 1.5
       direita_cm: 1.5
     caixa_instrucoes: "Capa aberta sem moldura lateral, com quadro destacado para código da prova e duração, faixa entre linhas horizontais para transcrição grafotécnica e bloco de instruções gerais delimitado por barras horizontais espessas"
+    layout:
+      numeracao: "Questao_N"
+      letras: "(A)"
+      divisor_colunas: "linha"
+      cabecalho_linha: "simples"
+      rodape_pagina: "direita"
   caracteristicas_prova:
     tipo_predominante: "Múltipla Escolha (5 alternativas: A, B, C, D, E)"
     total_questoes_padrao: 50

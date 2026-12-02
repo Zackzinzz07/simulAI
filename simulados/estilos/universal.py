@@ -11,7 +11,7 @@ from typing import Any, Dict, List, Optional, Tuple
 from reportlab.lib import colors
 from reportlab.pdfbase import pdfmetrics
 
-from . import alternativas
+from . import alternativas, layout
 from .base import BaseBancaStyle
 
 # Geometria A4 compacta
@@ -212,32 +212,33 @@ class EstiloUniversal(BaseBancaStyle):
         canvas_obj.setFont(FONTE_CORPO, 8.5)
         canvas_obj.setFillColor(COR_METADADOS)
         subtitulo = (
-            f"Cargo: {cargo}  •  Simulado Preparatório"
-            if cargo
-            else "Simulado Preparatório"
+            f"Cargo: {cargo}  •  Simulado Preparatório" if cargo else "Simulado Preparatório"
         )
         while subtitulo and medir_largura(subtitulo, FONTE_CORPO, 8.5) > largura_total:
             subtitulo = subtitulo[:-4] + "..."
         canvas_obj.drawString(x_inicio, y_cursor - 21.0, subtitulo)
 
-        # 3. Linha divisória horizontal sutil
-        canvas_obj.setLineWidth(0.6)
-        canvas_obj.setStrokeColor(COR_LINHA_DIVISORIA)
+        # 3. Linha divisória horizontal conforme layout da banca
         y_linha = y_cursor - 26.0
-        canvas_obj.line(x_inicio, y_linha, x_fim, y_linha)
+        layout.desenhar_cabecalho_linha(
+            canvas_obj, x_inicio, x_fim, y_linha, self.layout.cabecalho_linha
+        )
         return ALTURA_CABECALHO_P1_PT
 
     def desenhar_rodape(
         self, canvas_obj: Any, pagina_numero: int, largura: float, altura: float
     ) -> float:
-        """Rodapé minimalista: apenas o número da página no canto inferior direito."""
+        """Desenha o rodapé conforme layout configurado para a banca."""
         margens = self.obter_margens_pontos()
-        x_direita = largura - margens["direita"]
-        canvas_obj.setFont(FONTE_CORPO, 8.0)
-        canvas_obj.setFillColor(COR_RODAPE)
-        num_str = str(pagina_numero)
-        num_w = medir_largura(num_str, FONTE_CORPO, 8.0)
-        canvas_obj.drawString(x_direita - num_w, 15.0, num_str)
+        layout.desenhar_rodape_pagina(
+            canvas_obj,
+            pagina_numero,
+            margens["esquerda"],
+            largura - margens["direita"],
+            self.layout.rodape_pagina,
+            fonte=FONTE_CORPO,
+            fonte_negrito=FONTE_NEGRITO,
+        )
         return 0.0
 
     def desenhar_divisor_materia(
@@ -272,15 +273,22 @@ class EstiloUniversal(BaseBancaStyle):
 
     def _preparar_linhas_enunciado(
         self, numero: int, enunciado: str, largura: float
-    ) -> Tuple[str, float, List[List[str]]]:
-        prefixo = f"QUESTÃO {numero}. "
-        w_prefix = medir_largura(prefixo, FONTE_NEGRITO, TAMANHO_CORPO_PT)
+    ) -> Tuple[str, float, List[List[str]], bool]:
+        rotulo = layout.formatar_numeracao_questao(numero, self.layout.numeracao)
+        linha_propria = layout.eh_numeracao_linha_propria(self.layout.numeracao)
         palavras = enunciado.strip().split()
+
+        if linha_propria:
+            linhas = quebrar_palavras_linha(palavras, largura, FONTE_CORPO, TAMANHO_CORPO_PT)
+            return rotulo, 0.0, linhas, True
+
+        prefixo = f"{rotulo} "
+        w_prefix = medir_largura(prefixo, FONTE_NEGRITO, TAMANHO_CORPO_PT)
         if not palavras:
-            return prefixo, w_prefix, []
+            return prefixo, w_prefix, [], False
 
         espaco_w = medir_largura(" ", FONTE_CORPO, TAMANHO_CORPO_PT)
-        linhas: List[List[str]] = []
+        linhas = []
         linha_atual: List[str] = []
         largura_atual = w_prefix
 
@@ -303,12 +311,13 @@ class EstiloUniversal(BaseBancaStyle):
                 largura_atual = w_p
         if linha_atual:
             linhas.append(linha_atual)
-        return prefixo, w_prefix, linhas
+        return prefixo, w_prefix, linhas, False
 
     def _preparar_linhas_opcao(
         self, letra: str, texto: str, largura: float
     ) -> Tuple[str, float, List[List[str]]]:
-        prefixo = f"({letra}) "
+        rotulo = layout.formatar_letra_alternativa(letra, self.layout.letras)
+        prefixo = f"{rotulo} " if rotulo else ""
         w_prefix = medir_largura(prefixo, FONTE_NEGRITO, TAMANHO_CORPO_PT)
         palavras = texto.strip().split()
         largura_util = max(10.0, largura - w_prefix)
@@ -322,8 +331,11 @@ class EstiloUniversal(BaseBancaStyle):
         opcoes = questao_data.get("opcoes") or []
 
         altura_origem = ALTURA_METADADOS_PT
-        _, _, linhas_enunc = self._preparar_linhas_enunciado(numero, enunciado, largura)
-        altura_enunc = max(1, len(linhas_enunc)) * LEADING_CORPO_PT
+        _, _, linhas_enunc, linha_propria = self._preparar_linhas_enunciado(
+            numero, enunciado, largura
+        )
+        qtd_linhas_enunc = (1 + len(linhas_enunc)) if linha_propria else max(1, len(linhas_enunc))
+        altura_enunc = qtd_linhas_enunc * LEADING_CORPO_PT
 
         if formato == "certo_errado":
             altura_opcoes = ALTURA_MARCADOR_CE_PT
@@ -369,47 +381,42 @@ class EstiloUniversal(BaseBancaStyle):
         y_cursor -= ALTURA_METADADOS_PT
 
         # 2. Enunciado
-        prefixo_num, w_prefix, linhas_enunc = self._preparar_linhas_enunciado(
+        prefixo_num, w_prefix, linhas_enunc, linha_propria = self._preparar_linhas_enunciado(
             numero, enunciado, largura
         )
+        if linha_propria:
+            canvas_obj.setFont(FONTE_NEGRITO, TAMANHO_CORPO_PT)
+            canvas_obj.setFillColor(COR_TEXTO)
+            canvas_obj.drawString(posicao_x, y_cursor - 7.0, prefixo_num)
 
+        deslocamento_linha = 1 if linha_propria else 0
         for i, palavras in enumerate(linhas_enunc):
-            y_linha = y_cursor - (i * LEADING_CORPO_PT) - 7.0
+            y_linha = y_cursor - ((i + deslocamento_linha) * LEADING_CORPO_PT) - 7.0
             is_last = i == len(linhas_enunc) - 1
 
-            if i == 0:
+            if i == 0 and not linha_propria:
                 canvas_obj.setFont(FONTE_NEGRITO, TAMANHO_CORPO_PT)
                 canvas_obj.setFillColor(COR_TEXTO)
                 canvas_obj.drawString(posicao_x, y_linha, prefixo_num)
-
-                largura_disp_l0 = max(10.0, largura - w_prefix)
-                desenhar_linha_justificada(
-                    canvas_obj,
-                    palavras,
-                    posicao_x + w_prefix,
-                    y_linha,
-                    largura_disp_l0,
-                    FONTE_CORPO,
-                    TAMANHO_CORPO_PT,
-                    COR_TEXTO,
-                    justificar=True,
-                    is_last=is_last,
-                )
+                x_texto, larg_texto = posicao_x + w_prefix, max(10.0, largura - w_prefix)
             else:
-                desenhar_linha_justificada(
-                    canvas_obj,
-                    palavras,
-                    posicao_x,
-                    y_linha,
-                    largura,
-                    FONTE_CORPO,
-                    TAMANHO_CORPO_PT,
-                    COR_TEXTO,
-                    justificar=True,
-                    is_last=is_last,
-                )
+                x_texto, larg_texto = posicao_x, largura
 
-        altura_enunc = max(1, len(linhas_enunc)) * LEADING_CORPO_PT
+            desenhar_linha_justificada(
+                canvas_obj,
+                palavras,
+                x_texto,
+                y_linha,
+                larg_texto,
+                FONTE_CORPO,
+                TAMANHO_CORPO_PT,
+                COR_TEXTO,
+                justificar=True,
+                is_last=is_last,
+            )
+
+        qtd_linhas_enunc = (1 + len(linhas_enunc)) if linha_propria else max(1, len(linhas_enunc))
+        altura_enunc = qtd_linhas_enunc * LEADING_CORPO_PT
         y_cursor -= altura_enunc + ESPACO_ENUNCIADO_OPCOES_PT
 
         # 3. Alternativas / Julgamento
@@ -459,9 +466,7 @@ class EstiloUniversal(BaseBancaStyle):
                 )
                 altura_opcoes = ALTURA_MARCADOR_CE_PT
 
-        return (
-            ALTURA_METADADOS_PT + altura_enunc + ESPACO_ENUNCIADO_OPCOES_PT + altura_opcoes
-        )
+        return ALTURA_METADADOS_PT + altura_enunc + ESPACO_ENUNCIADO_OPCOES_PT + altura_opcoes
 
 
 class EstiloMultiplaEscolha(EstiloUniversal):

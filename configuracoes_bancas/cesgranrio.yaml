@@ -27,6 +27,12 @@ cesgranrio:
       esquerda_cm: 1.5
       direita_cm: 1.5
     caixa_instrucoes: "Moldura contornando toda a capa, com faixa superior para órgão, tipo/cor de prova e cargo, instruções numeradas, tabela de distribuição de questões e exemplo visual de preenchimento"
+    layout:
+      numeracao: "N"
+      letras: "(A)"
+      divisor_colunas: "linha_dupla"
+      cabecalho_linha: "dupla"
+      rodape_pagina: "centro_elipse"
   fonte_do_perfil:
     provas: 5
     questoes: 270

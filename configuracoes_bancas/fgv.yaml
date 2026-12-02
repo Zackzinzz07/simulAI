@@ -15,6 +15,12 @@ fgv:
       esquerda_cm: 1.5
       direita_cm: 1.5
     caixa_instrucoes: "Capa minimalista limpa com regras de aplicação e horário"
+    layout:
+      numeracao: "QUESTAO_N"
+      letras: "(A)"
+      divisor_colunas: "linha"
+      cabecalho_linha: "simples"
+      rodape_pagina: "centro"
   caracteristicas_prova:
     tipo_predominante: "Múltipla Escolha (5 alternativas: A, B, C, D, E)"
     total_questoes_padrao: 70

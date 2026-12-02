@@ -19,6 +19,12 @@ consulplan:
       esquerda_cm: 1.6
       direita_cm: 1.6
     caixa_instrucoes: "Sem caixa com bordas; capa minimalista com tabela sumária de disciplinas em cabeçalho sombreado e notas explicativas em texto corrido"
+    layout:
+      numeracao: "N."
+      letras: "A)"
+      divisor_colunas: "nenhum"
+      cabecalho_linha: "nenhuma"
+      rodape_pagina: "direita"
   caracteristicas_prova:
     tipo_predominante: "Múltipla Escolha (4 alternativas: A, B, C, D)"
     total_questoes_padrao: 50

@@ -19,6 +19,12 @@ ibfc:
       esquerda_cm: 1.3
       direita_cm: 1.3
     caixa_instrucoes: "Moldura retangular com cabeçalho em grade (órgão, edital, QR Code e cargo), campos do candidato, tarja preta com versão da prova, blocos com ícones e tarjas arredondadas cinza, além de gabarito-rascunho destacável na base"
+    layout:
+      numeracao: "N)"
+      letras: "a)"
+      divisor_colunas: "linha"
+      cabecalho_linha: "simples"
+      rodape_pagina: "direita"
   caracteristicas_prova:
     tipo_predominante: "Múltipla Escolha (5 alternativas: a, b, c, d, e)"
     total_questoes_padrao: 60

@@ -17,6 +17,9 @@ from reportlab.lib import colors
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfgen import canvas
 
+from .layout import LayoutConfig, ler_layout
+from .layout import desenhar_divisor_colunas as desenhar_divisor_layout
+
 
 class BaseBancaStyle(ABC):
     """
@@ -84,8 +87,23 @@ class BaseBancaStyle(ABC):
         self.config = config
         self.nome_oficial = config.get("nome_oficial", "Unnamed Banca")
         self.estilo_visual = config.get("estilo_visual", {})
+        self.layout: LayoutConfig = ler_layout(self.estilo_visual)
         self.caracteristicas_prova = config.get("caracteristicas_prova", {})
         self.estrutura_disciplinas = config.get("estrutura_disciplinas_padrao", [])
+
+    def obter_layout(self) -> LayoutConfig:
+        """Return the structured layout configuration for this banca."""
+        return self.layout
+
+    def desenhar_divisor_colunas(
+        self,
+        canvas_obj: canvas.Canvas,
+        x_centro: float,
+        y_topo: float,
+        y_fundo: float,
+    ) -> None:
+        """Draw the vertical column divider configured in estilo_visual.layout."""
+        desenhar_divisor_layout(canvas_obj, x_centro, y_topo, y_fundo, self.layout.divisor_colunas)
 
     def desenhar_divisor_materia(
         self,
