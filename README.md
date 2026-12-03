@@ -98,7 +98,7 @@ python -m venv .venv
 cp .env.example .env
 ```
 
-Edite o `.env` com o endereço do seu Postgres. As tabelas são criadas na primeira conexão.
+Edite o `.env` com `DATABASE_URL` e `TEST_DATABASE_URL`. Crie os bancos no Postgres antes da primeira conexão (`banco_questoes` e `banco_questoes_test`, no padrão de `.env.example`); as tabelas são criadas automaticamente na primeira conexão.
 
 Fluxo do exemplo do IBGE:
 
@@ -112,14 +112,22 @@ Depois de transcrever as provas com a skill `transcrever-prova` (JSONs em `prova
 .venv/bin/python -m scripts.importar_vinculos_ibge
 ```
 
+Para exportar a pasta de estudo e os simulados em PDF, salve também a apostila em `provas_pdf/ibge_treino/apostila_conhecimentos_tecnicos.pdf` (ela não é baixada por `scripts/baixar_provas_ibge.sh`) e garanta as fontes DejaVu em `/usr/share/fonts/truetype/dejavu/`:
+
 ```bash
 .venv/bin/python -m scripts.exportar_ibge_drive --simulados 5
 ```
 
-Testes (usam o banco de `TEST_DATABASE_URL`):
+App web local (`http://localhost:8000`):
 
 ```bash
-.venv/bin/pytest
+.venv/bin/python -m uvicorn web_api:app --reload
+```
+
+Testes (usam o banco de `TEST_DATABASE_URL`; comando do CI, pulando os casos listados na limitação 12):
+
+```bash
+.venv/bin/pytest --ignore=tests/test_ui_integration.py --deselect tests/test_db.py::test_migration_004_agrupa_variantes_de_materia_e_faz_backfill
 ```
 
 ## Estrutura
@@ -147,7 +155,7 @@ Cada item é um lugar onde dá para ajudar.
 2. **Sem nível de confiança por questão.** O banco não registra de onde veio o gabarito (oficial definitivo, preliminar, agregador, agente) nem quem o conferiu. A auditoria tira a questão do edital, mas ela continua no banco.
 3. **Gabaritos errados em agregadores.** Na auditoria do material do IBGE, 427 de 2.412 questões de Matemática e 61 de 1.293 de Português vindas de um agregador tinham gabarito errado. Uma amostra foi conferida à mão, e o agente estava certo em todas. Tudo que vem de agregador deve entrar como "não verificado".
 4. **Questões com figura, mapa ou tabela são descartadas.** A extração de PDF é só de texto.
-5. **Configuração presa ao primeiro uso.** A lista de provas é fixa em `scripts/exportar_questoes_edital.py`, há casos especiais de concursos do autor, o Postgres é obrigatório e as migrações rodam a cada conexão.
+5. **Configuração presa ao primeiro uso.** A lista de provas é fixa em `scripts/exportar_questoes_edital.py`, há casos especiais de concursos do autor, o Postgres é obrigatório, a criação de tabelas roda em `db.conectar()` e as migrações rodam na primeira conexão de cada processo.
 6. **Nível de dificuldade difícil de acertar.** A ideia de usar um modelo pequeno respondendo "no chute" como medida de dificuldade **não funcionou**: ele acertou 5 de 5 questões oficiais, inclusive a mais difícil, em 3 rodadas. Provavelmente essas provas estão no treino dos modelos. O nível sai de critérios objetivos (`docs/niveis.md`) e, depois, do acerto de pessoas reais. No placar, o método acertou o nível pedido em 53% das questões.
 7. **Placar preliminar.** A rodada 1 usou um único avaliador automático (Claude Sonnet 5.5), sem revisão humana às cegas (20% de cada lado) nem segundo avaliador de outra família. Só cobriu uma rodada, um concurso (IBGE Recenseador) e uma banca (Cesgranrio).
 8. **Questão repetida entre fontes só é detectada se o texto for idêntico.**
